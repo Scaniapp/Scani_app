@@ -1,0 +1,111 @@
+{
+ "ms": 5131,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Bento s grilovaným kuracím mäsom teriyaki",
+  "allergenes": [
+   "pšenica",
+   "vajcia",
+   "sója",
+   "kuracie mäso"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Ohrev v mikrovlnnej rúre 500W",
+      "v": "2 minúty 30 sekúnd"
+     },
+     {
+      "l": "Ohrev v mikrovlnnej rúre 600W",
+      "v": "2 minúty 00 sekúnd"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Upozornenie",
+      "v": "Po ohreve je jedlo horúce, pozor na popálenie"
+     },
+     {
+      "l": "Skladovanie",
+      "v": "Uchovávajte mimo priameho slnečného žiarenia, vysokej teploty a vlhkosti"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Zloženie",
+      "v": "ryža, kuracie mäso, sójová omáčka, cukor, mirin, fermentované dochucovadlo, škrob, rastlinný olej, jarná cibuľka, zázvor, cesnak, soľ, korenie, kvasnicový extrakt, zahusťovadlá, dochucovadlá, karamelové farbivo, regulátor pH"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Obsah balenia",
+      "v": "1 porcia"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energetická hodnota",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Bielkoviny",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Tuky",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Sacharidy",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Cukry",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Vláknina",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Soľ",
+      "v": "2.8 g"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Dátum spotreby",
+      "v": "12. 5. 2024 23:00"
+     },
+     {
+      "l": "Výrobca",
+      "v": "Smile Foods Co., Ltd., Tokio, Čijoda-ku, Niban-čo 8-8"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.351,
+ "depense": 65.27,
+ "jetons2": [
+  443,
+  815
+ ]
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ro"><head><meta charset="utf-8"/>
+<style>
+html,body{margin:0;background:transparent!important;overflow:hidden}
+body{font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}
+svg{display:block;flex-shrink:0}
+.ecran{width:393px;height:852px;position:relative;overflow:hidden;background:#FFFFFF}
+/* la barre du haut des résultats : ✕ / vignette / … (y 59 → 103) */
+.barre{position:absolute;top:59px;left:0;right:0;height:44px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;z-index:6}
+.rond{width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.86);box-shadow:0 0 0 .5px rgba(0,0,0,.06),0 2px 10px rgba(0,0,0,.08)}
+.barre .rond:first-child{margin-inline-start:6px}
+.vignette{width:52px;height:52px;border-radius:13px;object-fit:cover;display:block;position:relative;z-index:6}
+.mention{position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:rgba(28,28,30,.65);white-space:nowrap;z-index:15}
+.pilule-place{position:absolute;left:0;right:0;display:flex;justify-content:center;z-index:8}
+.pilule{height:48px;padding:0 20px;border-radius:24px;background:#017293;color:#FFFFFF;display:flex;align-items:center;gap:6px;
+  font-size:15px;font-weight:600;white-space:nowrap;box-shadow:0 0 0 .5px rgba(255,255,255,.25) inset,0 4px 14px rgba(1,114,147,.25)}
+.pilule.calme{background:rgba(255,255,255,.9);color:#1C1C1E;box-shadow:0 0 0 .5px rgba(0,0,0,.08),0 3px 12px rgba(0,0,0,.10)}
+.pilule .pt{opacity:.6}
+.chiffres{font-variant-numeric:tabular-nums}
+.sans-etat .a-etat{visibility:hidden}
+/* ---- les animations (contrat du site) ---- */
+.a-cell,.a-fade{opacity:.18;transition:opacity .15s ease-out}
+.a-cell.on,.a-fade.on{opacity:1}
+.a-fade{transition-duration:.3s}
+.a-mot{opacity:.18;transition:opacity .3s ease-out}
+.a-mot[data-c]{transition:opacity .08s linear}
+.a-mot.on{opacity:1}
+.puce-rond.on{transition:none}
+.a-monte{transition:translate .5s cubic-bezier(.2,.9,.3,1)}
+.a-monte.bas{translate:0 105%}
+.a-voile{transition:opacity .3s ease-out}
+.a-voile.bas{opacity:0}
+@media (prefers-reduced-motion:reduce){.a-cell,.a-fade,.a-mot,.a-monte,.a-voile{transition:none!important}}
+
+.flux{position:absolute;top:129px;left:20px;right:20px;display:flex;flex-direction:column;align-items:stretch}
+.titre{font-size:26px;font-weight:700;line-height:31px;padding-bottom:10px}
+.alerte{font-size:17px;font-weight:600;line-height:20.3px;color:#B31721;padding-bottom:6px}
+.section{font-size:19px;font-weight:700;line-height:22.7px;padding:18px 0 6px}
+.paragraphe{font-size:17px;line-height:23.3px;padding:4px 0;margin:-1.5px 0}
+.puce{display:flex;gap:10px;font-size:17px;line-height:23.3px;padding:4px 0 4px 4px;margin:-1.5px 0}
+[dir=rtl] .puce{padding:4px 4px 4px 0}
+.puce-texte{flex:1;min-width:0}
+.a-mot.e{font-weight:600}
+</style></head>
+<body><div class="ecran" style="background:#FFFFFF">
+<div class="flux">
+<div class="titre"><span class="a-mot" data-c="0" data-n="6">Cutie </span><span class="a-mot" data-c="6" data-n="3">cu </span><span class="a-mot" data-c="9" data-n="4">pui </span><span class="a-mot" data-c="13" data-n="9">teriyaki </span><span class="a-mot" data-c="22" data-n="6">gătit </span><span class="a-mot" data-c="28" data-n="3">la </span><span class="a-mot" data-c="31" data-n="7">flacără</span></div>
+<div class="alerte"><span class="a-mot" data-c="38" data-n="3">⚠︎ </span><span class="a-mot" data-c="41" data-n="9">Alergeni </span><span class="a-mot" data-c="50" data-n="2">: </span><span class="a-mot" data-c="52" data-n="6">Grâu, </span><span class="a-mot" data-c="58" data-n="5">Ouă, </span><span class="a-mot" data-c="63" data-n="6">Soia, </span><span class="a-mot" data-c="69" data-n="3">Pui</span></div>
+<div class="section"><span class="a-mot" data-c="72" data-n="4">Mod </span><span class="a-mot" data-c="76" data-n="3">de </span><span class="a-mot" data-c="79" data-n="9">utilizare</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="88" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="88" data-n="10">Încălzire </span><span class="a-mot e" data-c="98" data-n="3">la </span><span class="a-mot e" data-c="101" data-n="10">microunde </span><span class="a-mot e" data-c="111" data-n="5">500W </span><span class="a-mot" data-c="116" data-n="2">: </span><span class="a-mot" data-c="118" data-n="2">2 </span><span class="a-mot" data-c="120" data-n="7">minute </span><span class="a-mot" data-c="127" data-n="3">30 </span><span class="a-mot" data-c="130" data-n="7">secunde</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="137" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="137" data-n="10">Încălzire </span><span class="a-mot e" data-c="147" data-n="3">la </span><span class="a-mot e" data-c="150" data-n="10">microunde </span><span class="a-mot e" data-c="160" data-n="5">600W </span><span class="a-mot" data-c="165" data-n="2">: </span><span class="a-mot" data-c="167" data-n="2">2 </span><span class="a-mot" data-c="169" data-n="7">minute </span><span class="a-mot" data-c="176" data-n="3">00 </span><span class="a-mot" data-c="179" data-n="7">secunde</span></span></div>
+<div class="section"><span class="a-mot" data-c="186" data-n="9">Precauții</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="195" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="195" data-n="8">Atenție </span><span class="a-mot" data-c="203" data-n="2">: </span><span class="a-mot" data-c="205" data-n="9">Produsul </span><span class="a-mot" data-c="214" data-n="5">este </span><span class="a-mot" data-c="219" data-n="10">fierbinte </span><span class="a-mot" data-c="229" data-n="5">după </span><span class="a-mot" data-c="234" data-n="11">încălzire, </span><span class="a-mot" data-c="245" data-n="5">risc </span><span class="a-mot" data-c="250" data-n="3">de </span><span class="a-mot" data-c="253" data-n="6">arsuri</span></span></div>
+<div class="section"><span class="a-mot" data-c="259" data-n="10">Compoziție</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="269" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="269" data-n="12">Ingrediente </span><span class="a-mot" data-c="281" data-n="2">: </span><span class="a-mot" data-c="283" data-n="5">Orez </span><span class="a-mot" data-c="288" data-n="9">japonez, </span><span class="a-mot" data-c="297" data-n="5">pui, </span><span class="a-mot" data-c="302" data-n="4">sos </span><span class="a-mot" data-c="306" data-n="3">de </span><span class="a-mot" data-c="309" data-n="6">soia, </span><span class="a-mot" data-c="315" data-n="7">zahăr, </span><span class="a-mot" data-c="322" data-n="7">mirin, </span><span class="a-mot" data-c="329" data-n="11">condimente </span><span class="a-mot" data-c="340" data-n="12">fermentate, </span><span class="a-mot" data-c="352" data-n="8">amidon, </span><span class="a-mot" data-c="360" data-n="5">ulei </span><span class="a-mot" data-c="365" data-n="9">vegetal, </span><span class="a-mot" data-c="374" data-n="6">ceapă </span><span class="a-mot" data-c="380" data-n="7">verde, </span><span class="a-mot" data-c="387" data-n="9">ghimbir, </span><span class="a-mot" data-c="396" data-n="9">usturoi, </span><span class="a-mot" data-c="405" data-n="6">sare, </span><span class="a-mot" data-c="411" data-n="12">condimente, </span><span class="a-mot" data-c="423" data-n="8">extract </span><span class="a-mot" data-c="431" data-n="3">de </span><span class="a-mot" data-c="434" data-n="9">drojdie, </span><span class="a-mot" data-c="443" data-n="7">agenți </span><span class="a-mot" data-c="450" data-n="3">de </span><span class="a-mot" data-c="453" data-n="11">îngroșare, </span><span class="a-mot" data-c="464" data-n="7">arome, </span><span class="a-mot" data-c="471" data-n="9">colorant </span><span class="a-mot" data-c="480" data-n="9">caramel, </span><span class="a-mot" data-c="489" data-n="10">regulator </span><span class="a-mot" data-c="499" data-n="3">de </span><span class="a-mot" data-c="502" data-n="2">pH</span></span></div>
+<div class="section"><span class="a-mot" data-c="504" data-n="8">Conținut</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="512" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="512" data-n="10">Cantitate </span><span class="a-mot e" data-c="522" data-n="5">netă </span><span class="a-mot" data-c="527" data-n="2">: </span><span class="a-mot" data-c="529" data-n="2">1 </span><span class="a-mot" data-c="531" data-n="6">porție</span></span></div>
+<div class="section"><span class="a-mot" data-c="537" data-n="6">Valori</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="543" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="543" data-n="8">Valoare </span><span class="a-mot e" data-c="551" data-n="11">energetică </span><span class="a-mot" data-c="562" data-n="2">: </span><span class="a-mot" data-c="564" data-n="4">680 </span><span class="a-mot" data-c="568" data-n="4">kcal</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="572" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="572" data-n="9">Proteine </span><span class="a-mot" data-c="581" data-n="2">: </span><span class="a-mot" data-c="583" data-n="5">28.4 </span><span class="a-mot" data-c="588" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="589" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="589" data-n="8">Grăsimi </span><span class="a-mot" data-c="597" data-n="2">: </span><span class="a-mot" data-c="599" data-n="5">22.1 </span><span class="a-mot" data-c="604" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="605" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="605" data-n="13">Carbohidrați </span><span class="a-mot" data-c="618" data-n="2">: </span><span class="a-mot" data-c="620" data-n="5">88.7 </span><span class="a-mot" data-c="625" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="626" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="626" data-n="9">Zaharuri </span><span class="a-mot" data-c="635" data-n="2">: </span><span class="a-mot" data-c="637" data-n="5">84.1 </span><span class="a-mot" data-c="642" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="643" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="643" data-n="6">Fibre </span><span class="a-mot" data-c="649" data-n="2">: </span><span class="a-mot" data-c="651" data-n="4">4.6 </span><span class="a-mot" data-c="655" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="656" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="656" data-n="11">Echivalent </span><span class="a-mot e" data-c="667" data-n="5">sare </span><span class="a-mot" data-c="672" data-n="2">: </span><span class="a-mot" data-c="674" data-n="4">2.8 </span><span class="a-mot" data-c="678" data-n="1">g</span></span></div>
+<div class="section"><span class="a-mot" data-c="679" data-n="7">Detalii</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="686" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="686" data-n="5">Data </span><span class="a-mot e" data-c="691" data-n="10">expirării </span><span class="a-mot" data-c="701" data-n="2">: </span><span class="a-mot" data-c="703" data-n="11">12.05.2024 </span><span class="a-mot" data-c="714" data-n="4">ora </span><span class="a-mot" data-c="718" data-n="5">23:00</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="723" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="723" data-n="9">Denumire </span><span class="a-mot" data-c="732" data-n="2">: </span><span class="a-mot" data-c="734" data-n="6">Cutie </span><span class="a-mot" data-c="740" data-n="3">cu </span><span class="a-mot" data-c="743" data-n="7">mâncare</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="750" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="750" data-n="11">Depozitare </span><span class="a-mot" data-c="761" data-n="2">: </span><span class="a-mot" data-c="763" data-n="2">A </span><span class="a-mot" data-c="765" data-n="3">se </span><span class="a-mot" data-c="768" data-n="7">păstra </span><span class="a-mot" data-c="775" data-n="6">ferit </span><span class="a-mot" data-c="781" data-n="3">de </span><span class="a-mot" data-c="784" data-n="7">lumina </span><span class="a-mot" data-c="791" data-n="8">directă </span><span class="a-mot" data-c="799" data-n="2">a </span><span class="a-mot" data-c="801" data-n="10">soarelui, </span><span class="a-mot" data-c="811" data-n="12">temperaturi </span><span class="a-mot" data-c="823" data-n="9">ridicate </span><span class="a-mot" data-c="832" data-n="3">și </span><span class="a-mot" data-c="835" data-n="9">umiditate</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="844" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="844" data-n="11">Producător </span><span class="a-mot" data-c="855" data-n="2">: </span><span class="a-mot" data-c="857" data-n="6">Smile </span><span class="a-mot" data-c="863" data-n="6">Foods </span><span class="a-mot" data-c="869" data-n="5">Co., </span><span class="a-mot" data-c="874" data-n="6">Ltd., </span><span class="a-mot" data-c="880" data-n="7">Tokyo, </span><span class="a-mot" data-c="887" data-n="12">Chiyoda-ku, </span><span class="a-mot" data-c="899" data-n="9">Nibancho </span><span class="a-mot" data-c="908" data-n="3">8-8</span></span></div>
+</div><div class="barre" style=""><div class="rond"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></div><img class="vignette" src="../../img/produit.jpg" alt=""/><div class="rond"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1C1C1E"><circle cx="4.5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19.5" cy="12" r="2"/></svg></div></div><div class="mention" style="background:#FFFFFF">Tradus de AI — poate conține erori</div><div class="a-etat" dir="ltr" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#1C1C1E;z-index:20">
+<div style="position:absolute;top:11px;left:133.5px;width:126px;height:37px;border-radius:19px;background:#000"></div>
+<div style="position:absolute;top:0;left:52px;height:54px;display:flex;align-items:center;font-size:17px;font-weight:600">9:41</div>
+<div style="position:absolute;top:0;right:30px;height:54px;display:flex;align-items:center;gap:6px">
+<svg fill="#1C1C1E" height="12" viewBox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
+<svg fill="#1C1C1E" height="12" viewBox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
+<svg fill="#1C1C1E" height="13" viewBox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#1C1C1E" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
+</div></div>
+<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#1C1C1E;z-index:20"></div>
+</div><script>
+(function () {
+  const Q = s => [...document.querySelectorAll(s)];
+  const V = 520, F = 22;
+  const cells = Q('.a-cell'), fades = Q('.a-fade'), mots = Q('.a-mot'), tete = mots.filter(m => m.dataset.c != null),
+        libres = mots.filter(m => m.dataset.c == null), montes = Q('.a-monte,.a-voile');
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let minuteurs = [], boucle = null;
+  const plus = (el, d) => minuteurs.push(setTimeout(() => el.classList.add('on'), d));
+  const sec = (els, f) => { els.forEach(el => el.style.transition = 'none'); f(); document.body.offsetWidth; els.forEach(el => el.style.transition = ''); };
+  // AU REPOS : l'état final des feuilles (montées), les cellules et le texte en fantômes.
+  function reset() {
+    minuteurs.forEach(clearTimeout); minuteurs = [];
+    if (boucle) cancelAnimationFrame(boucle); boucle = null;
+    sec([...cells, ...fades, ...mots, ...montes], () => { [...cells, ...fades, ...mots].forEach(el => el.classList.remove('on')); montes.forEach(el => el.classList.remove('bas')); });
+  }
+  function jouer() {
+    reset();
+    if (calme) { [...cells, ...fades, ...mots].forEach(el => el.classList.add('on')); return; }
+    let t = 250;
+    if (montes.length) {
+      // la feuille repart d'en bas, puis monte (CarteSocle : ressort 0,3 / 0,9 ; feuille d'iOS)
+      sec(montes, () => montes.forEach(el => el.classList.add('bas')));
+      minuteurs.push(setTimeout(() => montes.forEach(el => el.classList.remove('bas')), 200));
+      t += 450;
+    }
+    cells.forEach((el, i) => plus(el, t + i * 90));
+    t += cells.length * 90;
+    libres.forEach((el, i) => plus(el, t + i * 160));
+    t += libres.length * 160;
+    fades.forEach((el, i) => plus(el, t + i * 300));
+    if (tete.length) {
+      // la tête d'écriture de TexteQuiCoule : chaque mot s'allume quand elle l'atteint, en fondu sur sa longueur + 22
+      const vus = tete.filter(el => el.getBoundingClientRect().top < innerHeight);
+      tete.filter(el => !vus.includes(el)).forEach(el => el.classList.add('on'));
+      vus.forEach(el => { if (!el.classList.contains('puce-rond')) el.style.transitionDuration = ((+el.dataset.n + F) / V).toFixed(3) + 's'; });
+      let i = 0; const t0 = performance.now() + 250;
+      const pas = now => {
+        const h = (now - t0) / 1000 * V;
+        while (i < vus.length && +vus[i].dataset.c <= h) vus[i++].classList.add('on');
+        boucle = i < vus.length ? requestAnimationFrame(pas) : null;
+      };
+      boucle = requestAnimationFrame(pas);
+    }
+  }
+  addEventListener('message', e => { if (e.data === 'jouer') jouer(); if (e.data === 'reset') reset(); });
+  parent.postMessage({pret: location.pathname}, '*');
+})();
+</script></body></html>

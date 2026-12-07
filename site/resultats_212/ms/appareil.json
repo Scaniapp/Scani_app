@@ -1,0 +1,91 @@
+{
+ "ms": 3035,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Alat kawalan jauh penyaman udara",
+  "commandes": [
+   {
+    "o": "冷房",
+    "t": "Mod penyejukan"
+   },
+   {
+    "o": "27°C",
+    "t": "Tetapan suhu"
+   },
+   {
+    "o": "風量",
+    "t": "Kelajuan kipas"
+   },
+   {
+    "o": "風向",
+    "t": "Arah aliran udara"
+   },
+   {
+    "o": "12:00",
+    "t": "Paparan jam"
+   },
+   {
+    "o": "運転/停止",
+    "t": "Hidup atau mati"
+   },
+   {
+    "o": "暖房",
+    "t": "Mod pemanasan"
+   },
+   {
+    "o": "除湿",
+    "t": "Mod penyahlembapan"
+   },
+   {
+    "o": "送風",
+    "t": "Mod kipas sahaja"
+   },
+   {
+    "o": "温度",
+    "t": "Larasan suhu"
+   },
+   {
+    "o": "スイング",
+    "t": "Ayunan bilah udara"
+   },
+   {
+    "o": "タイマー",
+    "t": "Tetapan masa"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Pemasa hidup"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Pemasa mati"
+   },
+   {
+    "o": "取消",
+    "t": "Batal tetapan"
+   },
+   {
+    "o": "メニュー",
+    "t": "Menu pilihan"
+   },
+   {
+    "o": "快適",
+    "t": "Mod keselesaan"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Pembersihan dalaman tekan dua saat"
+   }
+  ],
+  "notes": [
+   "Pastikan bateri mencukupi untuk fungsi kawalan",
+   "Gunakan butang pembersihan dalaman secara berkala untuk kebersihan unit"
+  ]
+ },
+ "yen": 0.203,
+ "depense": 44.61,
+ "jetons2": [
+  174,
+  547
+ ]
+}

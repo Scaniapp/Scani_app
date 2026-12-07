@@ -1,0 +1,41 @@
+{
+ "ms": 3256,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Parkeerverbod in Osaka",
+  "sections": [
+   {
+    "t": "Regels parkeerverbod",
+    "l": [
+     "Parkeren is verboden in dit gebied.",
+     "Illegaal parkeren leidt tot handhaving.",
+     "Voertuigen kunnen worden weggesleept."
+    ]
+   },
+   {
+    "t": "Tijden en uitzonderingen",
+    "l": [
+     "Tijden: 8:00 tot 20:00",
+     "Geen verbod op zondagen en feestdagen",
+     "Laden en lossen: maximaal 30 minuten",
+     "Gehandicaptenvoertuigen met vergunning en sticker",
+     "Taxi's voor passagiers: maximaal 3 minuten"
+    ]
+   },
+   {
+    "t": "Contactgegevens",
+    "l": [
+     "Osaka City Construction Bureau",
+     "Nishi Ward Civil Engineering Office",
+     "Telefoonnummer: 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.159,
+ "depense": 50.99,
+ "jetons2": [
+  254,
+  268
+ ]
+}

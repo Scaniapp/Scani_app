@@ -1,0 +1,111 @@
+{
+ "ms": 4317,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Bento au poulet teriyaki grillé à la flamme",
+  "allergenes": [
+   "blé",
+   "œuf",
+   "soja",
+   "poulet"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "500W",
+      "v": "2 minutes 30 secondes"
+     },
+     {
+      "l": "600W",
+      "v": "2 minutes 00 seconde"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Attention",
+      "v": "Le produit est chaud après chauffage, risque de brûlure"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Ingrédients",
+      "v": "Riz non gluant (Japon), poulet, sauce soja, sucre, mirin, assaisonnement fermenté, amidon, huile végétale, oignon vert, gingembre, ail, sel, épices, extrait de levure, épaississants (amidon transformé, xanthane), assaisonnements (acides aminés), colorant caramel, correcteur de pH"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Contenu",
+      "v": "1 portion"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Date limite de consommation",
+      "v": "12 mai 2024, 23h00"
+     },
+     {
+      "l": "Conservation",
+      "v": "Éviter la lumière directe du soleil, les températures élevées et l'humidité"
+     },
+     {
+      "l": "Fabricant",
+      "v": "Smile Foods Co., Ltd., 8-8 Nibancho, Chiyoda-ku, Tokyo"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Énergie",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Protéines",
+      "v": "28,4 g"
+     },
+     {
+      "l": "Lipides",
+      "v": "22,1 g"
+     },
+     {
+      "l": "Glucides",
+      "v": "88,7 g"
+     },
+     {
+      "l": "Sucres",
+      "v": "84,1 g"
+     },
+     {
+      "l": "Fibres alimentaires",
+      "v": "4,6 g"
+     },
+     {
+      "l": "Équivalent en sel",
+      "v": "2,8 g"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.334,
+ "depense": 18.73,
+ "jetons2": [
+  443,
+  744
+ ]
+}

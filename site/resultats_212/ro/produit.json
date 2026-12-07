@@ -1,0 +1,115 @@
+{
+ "ms": 4994,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Cutie cu pui teriyaki gătit la flacără",
+  "allergenes": [
+   "Grâu",
+   "Ouă",
+   "Soia",
+   "Pui"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Încălzire la microunde 500W",
+      "v": "2 minute 30 secunde"
+     },
+     {
+      "l": "Încălzire la microunde 600W",
+      "v": "2 minute 00 secunde"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Atenție",
+      "v": "Produsul este fierbinte după încălzire, risc de arsuri"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Ingrediente",
+      "v": "Orez japonez, pui, sos de soia, zahăr, mirin, condimente fermentate, amidon, ulei vegetal, ceapă verde, ghimbir, usturoi, sare, condimente, extract de drojdie, agenți de îngroșare, arome, colorant caramel, regulator de pH"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Cantitate netă",
+      "v": "1 porție"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Denumire",
+      "v": "Cutie cu mâncare"
+     },
+     {
+      "l": "Data expirării",
+      "v": "12.05.2024 ora 23:00"
+     },
+     {
+      "l": "Depozitare",
+      "v": "A se păstra ferit de lumina directă a soarelui, temperaturi ridicate și umiditate"
+     },
+     {
+      "l": "Producător",
+      "v": "Smile Foods Co., Ltd., Tokyo, Chiyoda-ku, Nibancho 8-8"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Valoare energetică",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Proteine",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Grăsimi",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Carbohidrați",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Zaharuri",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Fibre",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Echivalent sare",
+      "v": "2.8 g"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.351,
+ "depense": 61.78,
+ "jetons2": [
+  443,
+  814
+ ]
+}

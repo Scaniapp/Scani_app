@@ -1,0 +1,83 @@
+{
+ "ms": 3298,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Dálkový ovladač klimatizace",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "zapnutí a vypnutí přístroje"
+   },
+   {
+    "o": "冷房",
+    "t": "režim chlazení"
+   },
+   {
+    "o": "暖房",
+    "t": "režim vytápění"
+   },
+   {
+    "o": "除湿",
+    "t": "režim odvlhčování"
+   },
+   {
+    "o": "送風",
+    "t": "režim ventilátoru"
+   },
+   {
+    "o": "温度",
+    "t": "nastavení teploty"
+   },
+   {
+    "o": "風向",
+    "t": "směr proudění vzduchu"
+   },
+   {
+    "o": "風量",
+    "t": "intenzita proudění vzduchu"
+   },
+   {
+    "o": "スイング",
+    "t": "pohyb lamel"
+   },
+   {
+    "o": "タイマー",
+    "t": "nastavení časovače"
+   },
+   {
+    "o": "入タイマー",
+    "t": "časovač zapnutí"
+   },
+   {
+    "o": "切タイマー",
+    "t": "časovač vypnutí"
+   },
+   {
+    "o": "取消",
+    "t": "zrušení nastavení"
+   },
+   {
+    "o": "メニュー",
+    "t": "otevření nabídky"
+   },
+   {
+    "o": "快適",
+    "t": "komfortní režim"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "čištění vnitřku přístroje dlouhým stiskem"
+   }
+  ],
+  "notes": [
+   "Tlačítko pro čištění vyžaduje podržení po dobu dvou sekund.",
+   "Displej zobrazuje aktuální nastavení teploty a režimu."
+  ]
+ },
+ "yen": 0.197,
+ "depense": 8.63,
+ "jetons2": [
+  174,
+  521
+ ]
+}

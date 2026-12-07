@@ -1,0 +1,44 @@
+{
+ "ms": 3166,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Zakaz parkowania",
+  "sections": [
+   {
+    "t": "Zasady parkowania",
+    "l": [
+     "Obowiązuje całkowity zakaz parkowania.",
+     "Nielegalne parkowanie grozi odholowaniem pojazdu."
+    ]
+   },
+   {
+    "t": "Godziny obowiązywania",
+    "l": [
+     "8:00 - 20:00",
+     "Z wyłączeniem niedziel i świąt"
+    ]
+   },
+   {
+    "t": "Dozwolone pojazdy",
+    "l": [
+     "Pojazdy rozładowujące towar do 30 minut",
+     "Pojazdy osób niepełnosprawnych z wymaganym oznaczeniem",
+     "Taksówki wysadzające pasażerów do 3 minut"
+    ]
+   },
+   {
+    "t": "Kontakt",
+    "l": [
+     "Biuro Inżynierii Lądowej Dzielnicy Nishi",
+     "Numer telefonu 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.163,
+ "depense": 56.33,
+ "jetons2": [
+  254,
+  285
+ ]
+}

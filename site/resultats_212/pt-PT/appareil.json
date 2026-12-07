@@ -1,0 +1,83 @@
+{
+ "ms": 4207,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Comando de ar condicionado",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "Ligar ou desligar o aparelho"
+   },
+   {
+    "o": "冷房",
+    "t": "Modo de arrefecimento"
+   },
+   {
+    "o": "暖房",
+    "t": "Modo de aquecimento"
+   },
+   {
+    "o": "除湿",
+    "t": "Modo de desumidificação"
+   },
+   {
+    "o": "送風",
+    "t": "Modo de ventilação"
+   },
+   {
+    "o": "温度",
+    "t": "Ajustar a temperatura"
+   },
+   {
+    "o": "風向",
+    "t": "Ajustar a direção do ar"
+   },
+   {
+    "o": "風量",
+    "t": "Ajustar a velocidade da ventoinha"
+   },
+   {
+    "o": "スイング",
+    "t": "Oscilação das abas"
+   },
+   {
+    "o": "タイマー",
+    "t": "Configurar temporizador"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Programar hora de ligar"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Programar hora de desligar"
+   },
+   {
+    "o": "取消",
+    "t": "Cancelar seleção"
+   },
+   {
+    "o": "メニュー",
+    "t": "Abrir menu de opções"
+   },
+   {
+    "o": "快適",
+    "t": "Modo de conforto"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Limpeza interna ao premir dois segundos"
+   }
+  ],
+  "notes": [
+   "O botão de limpeza interna requer pressão prolongada de dois segundos",
+   "Certifique-se de que o comando aponta diretamente para a unidade interior"
+  ]
+ },
+ "yen": 0.196,
+ "depense": 60.25,
+ "jetons2": [
+  179,
+  519
+ ]
+}

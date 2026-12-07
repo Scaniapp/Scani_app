@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="gu"><head><meta charset="utf-8"/>
+<style>
+html,body{margin:0;background:transparent!important;overflow:hidden}
+body{font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}
+svg{display:block;flex-shrink:0}
+.ecran{width:393px;height:852px;position:relative;overflow:hidden;background:#FFFFFF}
+/* la barre du haut des résultats : ✕ / vignette / … (y 59 → 103) */
+.barre{position:absolute;top:59px;left:0;right:0;height:44px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;z-index:6}
+.rond{width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.86);box-shadow:0 0 0 .5px rgba(0,0,0,.06),0 2px 10px rgba(0,0,0,.08)}
+.barre .rond:first-child{margin-inline-start:6px}
+.vignette{width:52px;height:52px;border-radius:13px;object-fit:cover;display:block;position:relative;z-index:6}
+.mention{position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:rgba(28,28,30,.65);white-space:nowrap;z-index:15}
+.pilule-place{position:absolute;left:0;right:0;display:flex;justify-content:center;z-index:8}
+.pilule{height:48px;padding:0 20px;border-radius:24px;background:#017293;color:#FFFFFF;display:flex;align-items:center;gap:6px;
+  font-size:15px;font-weight:600;white-space:nowrap;box-shadow:0 0 0 .5px rgba(255,255,255,.25) inset,0 4px 14px rgba(1,114,147,.25)}
+.pilule.calme{background:rgba(255,255,255,.9);color:#1C1C1E;box-shadow:0 0 0 .5px rgba(0,0,0,.08),0 3px 12px rgba(0,0,0,.10)}
+.pilule .pt{opacity:.6}
+.chiffres{font-variant-numeric:tabular-nums}
+.sans-etat .a-etat{visibility:hidden}
+/* ---- les animations (contrat du site) ---- */
+.a-cell,.a-fade{opacity:.18;transition:opacity .15s ease-out}
+.a-cell.on,.a-fade.on{opacity:1}
+.a-fade{transition-duration:.3s}
+.a-mot{opacity:.18;transition:opacity .3s ease-out}
+.a-mot[data-c]{transition:opacity .08s linear}
+.a-mot.on{opacity:1}
+.puce-rond.on{transition:none}
+.a-monte{transition:translate .5s cubic-bezier(.2,.9,.3,1)}
+.a-monte.bas{translate:0 105%}
+.a-voile{transition:opacity .3s ease-out}
+.a-voile.bas{opacity:0}
+@media (prefers-reduced-motion:reduce){.a-cell,.a-fade,.a-mot,.a-monte,.a-voile{transition:none!important}}
+
+.flux{position:absolute;top:129px;left:20px;right:20px;display:flex;flex-direction:column;align-items:stretch}
+.titre{font-size:26px;font-weight:700;line-height:31px;padding-bottom:10px}
+.alerte{font-size:17px;font-weight:600;line-height:20.3px;color:#B31721;padding-bottom:6px}
+.section{font-size:19px;font-weight:700;line-height:22.7px;padding:18px 0 6px}
+.paragraphe{font-size:17px;line-height:23.3px;padding:4px 0;margin:-1.5px 0}
+.puce{display:flex;gap:10px;font-size:17px;line-height:23.3px;padding:4px 0 4px 4px;margin:-1.5px 0}
+[dir=rtl] .puce{padding:4px 4px 4px 0}
+.puce-texte{flex:1;min-width:0}
+.a-mot.e{font-weight:600}
+</style></head>
+<body><div class="ecran" style="background:#FFFFFF">
+<div class="flux">
+<div class="titre"><span class="a-mot" data-c="0" data-n="5">સીધી </span><span class="a-mot" data-c="5" data-n="6">જ્યોત </span><span class="a-mot" data-c="11" data-n="3">પર </span><span class="a-mot" data-c="14" data-n="8">શેકેલું </span><span class="a-mot" data-c="22" data-n="5">ચિકન </span><span class="a-mot" data-c="27" data-n="9">તેરિયાકી </span><span class="a-mot" data-c="36" data-n="4">લંચ </span><span class="a-mot" data-c="40" data-n="5">બોક્સ</span></div>
+<div class="alerte"><span class="a-mot" data-c="45" data-n="3">⚠︎ </span><span class="a-mot" data-c="48" data-n="7">એલર્જન </span><span class="a-mot" data-c="55" data-n="2">: </span><span class="a-mot" data-c="57" data-n="5">ઘઉં, </span><span class="a-mot" data-c="62" data-n="6">ઈંડા, </span><span class="a-mot" data-c="68" data-n="9">સોયાબીન, </span><span class="a-mot" data-c="77" data-n="4">ચિકન</span></div>
+<div class="section"><span class="a-mot" data-c="81" data-n="5">ઉપયોગ</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="86" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="86" data-n="11">માઇક્રોવેવ </span><span class="a-mot e" data-c="97" data-n="4">ગરમ </span><span class="a-mot e" data-c="101" data-n="7">કરવાનો </span><span class="a-mot e" data-c="108" data-n="4">સમય </span><span class="a-mot" data-c="112" data-n="2">: </span><span class="a-mot" data-c="114" data-n="5">500W </span><span class="a-mot" data-c="119" data-n="2">2 </span><span class="a-mot" data-c="121" data-n="6">મિનિટ </span><span class="a-mot" data-c="127" data-n="3">30 </span><span class="a-mot" data-c="130" data-n="8">સેકન્ડ, </span><span class="a-mot" data-c="138" data-n="5">600W </span><span class="a-mot" data-c="143" data-n="2">2 </span><span class="a-mot" data-c="145" data-n="6">મિનિટ </span><span class="a-mot" data-c="151" data-n="3">00 </span><span class="a-mot" data-c="154" data-n="6">સેકન્ડ</span></span></div>
+<div class="section"><span class="a-mot" data-c="160" data-n="7">સાવચેતી</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="167" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="167" data-n="8">સાવચેતી </span><span class="a-mot" data-c="175" data-n="2">: </span><span class="a-mot" data-c="177" data-n="4">ગરમ </span><span class="a-mot" data-c="181" data-n="6">કર્યા </span><span class="a-mot" data-c="187" data-n="4">પછી </span><span class="a-mot" data-c="191" data-n="3">તે </span><span class="a-mot" data-c="194" data-n="4">ગરમ </span><span class="a-mot" data-c="198" data-n="3">થઈ </span><span class="a-mot" data-c="201" data-n="5">જશે, </span><span class="a-mot" data-c="206" data-n="5">તેથી </span><span class="a-mot" data-c="211" data-n="5">દાઝી </span><span class="a-mot" data-c="216" data-n="2">ન </span><span class="a-mot" data-c="218" data-n="5">જવાય </span><span class="a-mot" data-c="223" data-n="6">તેનું </span><span class="a-mot" data-c="229" data-n="6">ધ્યાન </span><span class="a-mot" data-c="235" data-n="4">રાખો</span></span></div>
+<div class="section"><span class="a-mot" data-c="239" data-n="4">રચના</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="243" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="243" data-n="5">ઘટકો </span><span class="a-mot" data-c="248" data-n="2">: </span><span class="a-mot" data-c="250" data-n="5">ચોખા </span><span class="a-mot" data-c="255" data-n="11">(જાપાનીઝ), </span><span class="a-mot" data-c="266" data-n="6">ચિકન, </span><span class="a-mot" data-c="272" data-n="5">સોયા </span><span class="a-mot" data-c="277" data-n="5">સોસ, </span><span class="a-mot" data-c="282" data-n="6">ખાંડ, </span><span class="a-mot" data-c="288" data-n="7">મિરિન, </span><span class="a-mot" data-c="295" data-n="4">આથો </span><span class="a-mot" data-c="299" data-n="6">લાવેલ </span><span class="a-mot" data-c="305" data-n="7">મસાલા, </span><span class="a-mot" data-c="312" data-n="9">સ્ટાર્ચ, </span><span class="a-mot" data-c="321" data-n="8">વનસ્પતિ </span><span class="a-mot" data-c="329" data-n="5">તેલ, </span><span class="a-mot" data-c="334" data-n="5">લીલી </span><span class="a-mot" data-c="339" data-n="8">ડુંગળી, </span><span class="a-mot" data-c="347" data-n="5">આદુ, </span><span class="a-mot" data-c="352" data-n="5">લસણ, </span><span class="a-mot" data-c="357" data-n="7">મીઠું, </span><span class="a-mot" data-c="364" data-n="7">મસાલા, </span><span class="a-mot" data-c="371" data-n="6">યીસ્ટ </span><span class="a-mot" data-c="377" data-n="5">અર્ક </span><span class="a-mot" data-c="382" data-n="2">/ </span><span class="a-mot" data-c="384" data-n="5">ઘટ્ટ </span><span class="a-mot" data-c="389" data-n="6">કરનાર </span><span class="a-mot" data-c="395" data-n="11">(પ્રોસેસ્ડ </span><span class="a-mot" data-c="406" data-n="9">સ્ટાર્ચ, </span><span class="a-mot" data-c="415" data-n="9">ઝેન્થન), </span><span class="a-mot" data-c="424" data-n="8">સીઝનિંગ </span><span class="a-mot" data-c="432" data-n="7">(એમિનો </span><span class="a-mot" data-c="439" data-n="6">એસિડ, </span><span class="a-mot" data-c="445" data-n="8">વગેરે), </span><span class="a-mot" data-c="453" data-n="8">કારામેલ </span><span class="a-mot" data-c="461" data-n="5">રંગ, </span><span class="a-mot" data-c="466" data-n="3">pH </span><span class="a-mot" data-c="469" data-n="7">એડજસ્ટર</span></span></div>
+<div class="section"><span class="a-mot" data-c="476" data-n="7">પેકમાં </span><span class="a-mot" data-c="483" data-n="4">શું </span><span class="a-mot" data-c="487" data-n="2">છે</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="489" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="489" data-n="8">સામગ્રી </span><span class="a-mot" data-c="497" data-n="2">: </span><span class="a-mot" data-c="499" data-n="2">1 </span><span class="a-mot" data-c="501" data-n="4">ભોજન</span></span></div>
+<div class="section"><span class="a-mot" data-c="505" data-n="6">મૂલ્યો</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="511" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="511" data-n="6">કેલરી </span><span class="a-mot" data-c="517" data-n="2">: </span><span class="a-mot" data-c="519" data-n="4">680 </span><span class="a-mot" data-c="523" data-n="4">kcal</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="527" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="527" data-n="8">પ્રોટીન </span><span class="a-mot" data-c="535" data-n="2">: </span><span class="a-mot" data-c="537" data-n="5">28.4 </span><span class="a-mot" data-c="542" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="543" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="543" data-n="5">ચરબી </span><span class="a-mot" data-c="548" data-n="2">: </span><span class="a-mot" data-c="550" data-n="5">22.1 </span><span class="a-mot" data-c="555" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="556" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="556" data-n="15">કાર્બોહાઇડ્રેટ </span><span class="a-mot" data-c="571" data-n="2">: </span><span class="a-mot" data-c="573" data-n="5">88.7 </span><span class="a-mot" data-c="578" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="579" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="579" data-n="5">ખાંડ </span><span class="a-mot" data-c="584" data-n="2">: </span><span class="a-mot" data-c="586" data-n="5">84.1 </span><span class="a-mot" data-c="591" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="592" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="592" data-n="5">આહાર </span><span class="a-mot e" data-c="597" data-n="6">ફાઇબર </span><span class="a-mot" data-c="603" data-n="2">: </span><span class="a-mot" data-c="605" data-n="4">4.6 </span><span class="a-mot" data-c="609" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="610" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="610" data-n="7">મીઠાની </span><span class="a-mot e" data-c="617" data-n="7">સમકક્ષ </span><span class="a-mot" data-c="624" data-n="2">: </span><span class="a-mot" data-c="626" data-n="4">2.8 </span><span class="a-mot" data-c="630" data-n="1">g</span></span></div>
+<div class="section"><span class="a-mot" data-c="631" data-n="5">વિગતો</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="636" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="636" data-n="8">વપરાશની </span><span class="a-mot e" data-c="644" data-n="8">સમયસીમા </span><span class="a-mot" data-c="652" data-n="2">: </span><span class="a-mot" data-c="654" data-n="6">2024. </span><span class="a-mot" data-c="660" data-n="3">5. </span><span class="a-mot" data-c="663" data-n="3">12 </span><span class="a-mot" data-c="666" data-n="7">રાત્રે </span><span class="a-mot" data-c="673" data-n="3">11 </span><span class="a-mot" data-c="676" data-n="7">વાગ્યા </span><span class="a-mot" data-c="683" data-n="4">સુધી</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="687" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="687" data-n="7">સંગ્રહ </span><span class="a-mot e" data-c="694" data-n="7">પદ્ધતિ </span><span class="a-mot" data-c="701" data-n="2">: </span><span class="a-mot" data-c="703" data-n="5">સીધો </span><span class="a-mot" data-c="708" data-n="13">સૂર્યપ્રકાશ, </span><span class="a-mot" data-c="721" data-n="5">ઉચ્ચ </span><span class="a-mot" data-c="726" data-n="7">તાપમાન </span><span class="a-mot" data-c="733" data-n="4">અને </span><span class="a-mot" data-c="737" data-n="4">ભેજ </span><span class="a-mot" data-c="741" data-n="4">ટાળો</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="745" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="745" data-n="8">ઉત્પાદક </span><span class="a-mot" data-c="753" data-n="2">: </span><span class="a-mot" data-c="755" data-n="7">સ્માઈલ </span><span class="a-mot" data-c="762" data-n="6">ફૂડ્સ </span><span class="a-mot" data-c="768" data-n="5">કો., </span><span class="a-mot" data-c="773" data-n="5">લિ., </span><span class="a-mot" data-c="778" data-n="8">ટોક્યો, </span><span class="a-mot" data-c="786" data-n="11">ચિયોડા-કુ, </span><span class="a-mot" data-c="797" data-n="8">નિબાનચો </span><span class="a-mot" data-c="805" data-n="3">8-8</span></span></div>
+</div><div class="barre" style=""><div class="rond"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></div><img class="vignette" src="../../img/produit.jpg" alt=""/><div class="rond"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1C1C1E"><circle cx="4.5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19.5" cy="12" r="2"/></svg></div></div><div class="mention" style="background:#FFFFFF">AI-અનુવાદિત — તેમાં ભૂલો હોઈ શકે</div><div class="a-etat" dir="ltr" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#1C1C1E;z-index:20">
+<div style="position:absolute;top:11px;left:133.5px;width:126px;height:37px;border-radius:19px;background:#000"></div>
+<div style="position:absolute;top:0;left:52px;height:54px;display:flex;align-items:center;font-size:17px;font-weight:600">9:41</div>
+<div style="position:absolute;top:0;right:30px;height:54px;display:flex;align-items:center;gap:6px">
+<svg fill="#1C1C1E" height="12" viewBox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
+<svg fill="#1C1C1E" height="12" viewBox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
+<svg fill="#1C1C1E" height="13" viewBox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#1C1C1E" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
+</div></div>
+<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#1C1C1E;z-index:20"></div>
+</div><script>
+(function () {
+  const Q = s => [...document.querySelectorAll(s)];
+  const V = 520, F = 22;
+  const cells = Q('.a-cell'), fades = Q('.a-fade'), mots = Q('.a-mot'), tete = mots.filter(m => m.dataset.c != null),
+        libres = mots.filter(m => m.dataset.c == null), montes = Q('.a-monte,.a-voile');
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let minuteurs = [], boucle = null;
+  const plus = (el, d) => minuteurs.push(setTimeout(() => el.classList.add('on'), d));
+  const sec = (els, f) => { els.forEach(el => el.style.transition = 'none'); f(); document.body.offsetWidth; els.forEach(el => el.style.transition = ''); };
+  // AU REPOS : l'état final des feuilles (montées), les cellules et le texte en fantômes.
+  function reset() {
+    minuteurs.forEach(clearTimeout); minuteurs = [];
+    if (boucle) cancelAnimationFrame(boucle); boucle = null;
+    sec([...cells, ...fades, ...mots, ...montes], () => { [...cells, ...fades, ...mots].forEach(el => el.classList.remove('on')); montes.forEach(el => el.classList.remove('bas')); });
+  }
+  function jouer() {
+    reset();
+    if (calme) { [...cells, ...fades, ...mots].forEach(el => el.classList.add('on')); return; }
+    let t = 250;
+    if (montes.length) {
+      // la feuille repart d'en bas, puis monte (CarteSocle : ressort 0,3 / 0,9 ; feuille d'iOS)
+      sec(montes, () => montes.forEach(el => el.classList.add('bas')));
+      minuteurs.push(setTimeout(() => montes.forEach(el => el.classList.remove('bas')), 200));
+      t += 450;
+    }
+    cells.forEach((el, i) => plus(el, t + i * 90));
+    t += cells.length * 90;
+    libres.forEach((el, i) => plus(el, t + i * 160));
+    t += libres.length * 160;
+    fades.forEach((el, i) => plus(el, t + i * 300));
+    if (tete.length) {
+      // la tête d'écriture de TexteQuiCoule : chaque mot s'allume quand elle l'atteint, en fondu sur sa longueur + 22
+      const vus = tete.filter(el => el.getBoundingClientRect().top < innerHeight);
+      tete.filter(el => !vus.includes(el)).forEach(el => el.classList.add('on'));
+      vus.forEach(el => { if (!el.classList.contains('puce-rond')) el.style.transitionDuration = ((+el.dataset.n + F) / V).toFixed(3) + 's'; });
+      let i = 0; const t0 = performance.now() + 250;
+      const pas = now => {
+        const h = (now - t0) / 1000 * V;
+        while (i < vus.length && +vus[i].dataset.c <= h) vus[i++].classList.add('on');
+        boucle = i < vus.length ? requestAnimationFrame(pas) : null;
+      };
+      boucle = requestAnimationFrame(pas);
+    }
+  }
+  addEventListener('message', e => { if (e.data === 'jouer') jouer(); if (e.data === 'reset') reset(); });
+  parent.postMessage({pret: location.pathname}, '*');
+})();
+</script></body></html>

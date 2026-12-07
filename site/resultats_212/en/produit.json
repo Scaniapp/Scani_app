@@ -1,0 +1,115 @@
+{
+ "ms": 4626,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Flame-grilled teriyaki chicken bento",
+  "allergenes": [
+   "Wheat",
+   "Egg",
+   "Soybean",
+   "Chicken"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Microwave heating 500W",
+      "v": "2 minutes 30 seconds"
+     },
+     {
+      "l": "Microwave heating 600W",
+      "v": "2 minutes 00 seconds"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Warning",
+      "v": "Be careful of burns as it will be hot after heating"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Ingredients",
+      "v": "Non-glutinous rice (domestic), chicken, soy sauce, sugar, mirin, fermented seasoning, starch, vegetable oil, green onion, ginger, garlic, salt, spices, yeast extract / thickener (processed starch, xanthan), seasoning (amino acids, etc.), caramel pigment, pH adjuster"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Name",
+      "v": "Bento"
+     },
+     {
+      "l": "Content",
+      "v": "1 serving"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Expiration date",
+      "v": "2024. 5. 12 11:00 PM"
+     },
+     {
+      "l": "Storage",
+      "v": "Avoid direct sunlight, high temperature and high humidity"
+     },
+     {
+      "l": "Manufacturer",
+      "v": "Smile Foods Co., Ltd., 8-8 Nibancho, Chiyoda-ku, Tokyo"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energy",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Protein",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Fat",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Carbohydrate",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Sugar",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Dietary fiber",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Salt equivalent",
+      "v": "2.8 g"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.331,
+ "depense": 4.12,
+ "jetons2": [
+  443,
+  732
+ ]
+}

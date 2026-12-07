@@ -1,0 +1,310 @@
+{
+ "ms": 6843,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Ajánlatok",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Napi halszelet-válogatás",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Szezonális hal carpaccio",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Marhahús tataki",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Japán omlett",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Szezonális tempura-válogatás",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Sültek",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Sült csirke",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Sült polip",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Sült porc",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Sült krumpli",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Sült osztriga",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Sült fattyúmakréla",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Csirke tempura",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Sült tofu",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Rizs és tészta",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Tenger gyümölcsei rizságyon",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Tonhal rizságyon",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Csirkés-tojásos rizs",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Grillezett rizsgolyó (2 db)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Rizs teában (szilva, lazac, tőkehalikra)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Hideg hajdina tészta",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Meleg udon tészta",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Sült tészta",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Előételek",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Edamame bab",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Hideg paradicsom",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Zúzott uborka",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Fűszeres káposzta",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Cápaporc szilvával",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Pácolt tintahal",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Hideg tofu",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Savanyúság-válogatás",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Grill ételek",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Grillezett csirkecomb sóval",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Csirkehúsgombóc (szósz vagy só)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Grillezett marhahús",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Grillezett makréla sóval",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Grillezett lepényhal",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Szárított tintahal",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Grillezett rájaúszó",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Vajas gomba",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Desszertek",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Vanília fagylalt",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Matcha fagylalt",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Fekete szezámmag fagylalt",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Warabi mochi",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Matcha warabi mochi",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Házi puding",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Italok",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Csapolt sör",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Üveges sör",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Szaké",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Shochu (burgonya vagy árpa)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Highball",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Citromos koktél",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Oolong tea koktél",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Zöld tea koktél",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Üdítőitalok",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "yen": 0.654,
+ "depense": 26.44,
+ "jetons2": [
+  520,
+  1914
+ ]
+}

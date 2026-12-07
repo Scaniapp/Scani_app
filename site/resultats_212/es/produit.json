@@ -1,0 +1,115 @@
+{
+ "ms": 5313,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Bento de pollo teriyaki a la parrilla",
+  "allergenes": [
+   "Trigo",
+   "Huevo",
+   "Soja",
+   "Pollo"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Calentamiento en microondas 500W",
+      "v": "2 minutos 30 segundos"
+     },
+     {
+      "l": "Calentamiento en microondas 600W",
+      "v": "2 minutos 00 segundos"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Advertencia",
+      "v": "Cuidado con las quemaduras después de calentar"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Ingredientes",
+      "v": "Arroz no glutinoso (Japón), pollo, salsa de soja, azúcar, mirin, condimento fermentado, almidón, aceite vegetal, cebolleta, jengibre, ajo, sal, especias, extracto de levadura, espesantes (almidón procesado, xantana), condimentos (aminoácidos), colorante caramelo, regulador de pH"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Nombre",
+      "v": "Bento"
+     },
+     {
+      "l": "Contenido neto",
+      "v": "1 porción"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energía",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Proteínas",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Grasas",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Carbohidratos",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Azúcares",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Fibra alimentaria",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Equivalente de sal",
+      "v": "2.8 g"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Fecha de caducidad",
+      "v": "2024. 5. 12 23:00"
+     },
+     {
+      "l": "Conservación",
+      "v": "Evitar la luz solar directa, altas temperaturas y humedad"
+     },
+     {
+      "l": "Fabricante",
+      "v": "Smile Foods Co., Ltd., 8-8 Nibancho, Chiyoda-ku, Tokio"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.344,
+ "depense": 15.32,
+ "jetons2": [
+  443,
+  786
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "ms": 4186,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Marmita de frango teriyaki grelhado",
+  "allergenes": [
+   "Trigo",
+   "Ovo",
+   "Soja",
+   "Frango"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Aquecimento no micro-ondas 500W",
+      "v": "2 minutos 30 segundos"
+     },
+     {
+      "l": "Aquecimento no micro-ondas 600W",
+      "v": "2 minutos 00 segundos"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Aviso",
+      "v": "Cuidado com queimaduras após o aquecimento"
+     },
+     {
+      "l": "Conservação",
+      "v": "Evitar luz solar direta, altas temperaturas e humidade"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Ingredientes",
+      "v": "Arroz japonês, frango, molho de soja, açúcar, mirin, tempero fermentado, amido, óleo vegetal, cebolinha, gengibre, alho, sal, especiarias, extrato de levedura, espessantes, temperos, corante de caramelo, regulador de pH"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energia",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Proteínas",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Lípidos",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Hidratos de carbono",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Açúcares",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Fibra alimentar",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Sal",
+      "v": "2.8 g"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Quantidade",
+      "v": "1 refeição"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Data de validade",
+      "v": "12 de maio de 2024, 23:00"
+     },
+     {
+      "l": "Fabricante",
+      "v": "Smile Foods Co., Ltd., Chiyoda-ku, Tóquio"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.331,
+ "depense": 60.06,
+ "jetons2": [
+  448,
+  734
+ ]
+}

@@ -1,79 +1,127 @@
 <!DOCTYPE html>
 <html lang="te"><head><meta charset="utf-8"/>
-<style>body{margin:0;font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}svg{display:block}
-.ligne{font-family:-apple-system,"SF Pro Display",system-ui,sans-serif;font-size:40px;font-weight:800;letter-spacing:-1px;line-height:1.08;white-space:nowrap;overflow:hidden}</style><style>
-html,body{background:transparent!important;overflow:hidden}
-.a-cell{opacity:.18;translate:0 8px;transition:opacity .3s ease-out,translate .3s ease-out}
-.a-cell.on{opacity:1;translate:0 0}
-.a-fade{opacity:.18;transition:opacity .35s ease-out}
-.a-fade.on{opacity:1}
-/* la phrase au serveur : chaque morceau devient net, au rythme des cellules (pas de translate sur du texte en ligne) */
-.a-mot{opacity:.18;filter:blur(6px);transition:opacity .45s cubic-bezier(.2,.8,.2,1),filter .45s cubic-bezier(.2,.8,.2,1)}
-.a-mot.on{opacity:1;filter:blur(0)}
-/* dans le bloc restaurant, la coque porte une barre d'état fixe : celle de l'écran s'efface */
+<style>
+html,body{margin:0;background:transparent!important;overflow:hidden}
+body{font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}
+svg{display:block;flex-shrink:0}
+.ecran{width:393px;height:852px;position:relative;overflow:hidden;background:#FFFFFF}
+/* la barre du haut des résultats : ✕ / vignette / … (y 59 → 103) */
+.barre{position:absolute;top:59px;left:0;right:0;height:44px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;z-index:6}
+.rond{width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.86);box-shadow:0 0 0 .5px rgba(0,0,0,.06),0 2px 10px rgba(0,0,0,.08)}
+.barre .rond:first-child{margin-inline-start:6px}
+.vignette{width:52px;height:52px;border-radius:13px;object-fit:cover;display:block;position:relative;z-index:6}
+.mention{position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:rgba(28,28,30,.65);white-space:nowrap;z-index:15}
+.pilule-place{position:absolute;left:0;right:0;display:flex;justify-content:center;z-index:8}
+.pilule{height:48px;padding:0 20px;border-radius:24px;background:#017293;color:#FFFFFF;display:flex;align-items:center;gap:6px;
+  font-size:15px;font-weight:600;white-space:nowrap;box-shadow:0 0 0 .5px rgba(255,255,255,.25) inset,0 4px 14px rgba(1,114,147,.25)}
+.pilule.calme{background:rgba(255,255,255,.9);color:#1C1C1E;box-shadow:0 0 0 .5px rgba(0,0,0,.08),0 3px 12px rgba(0,0,0,.10)}
+.pilule .pt{opacity:.6}
+.chiffres{font-variant-numeric:tabular-nums}
 .sans-etat .a-etat{visibility:hidden}
-.a-voile{opacity:0;transition:opacity .4s ease-out}
-.a-voile.on{opacity:1}
-.a-sheet{translate:0 105%;transition:translate .5s cubic-bezier(.2,.9,.3,1)}
-.a-sheet.on{translate:0 0}
-@media (prefers-reduced-motion:reduce){.a-cell,.a-mot,.a-fade,.a-voile,.a-sheet{transition:none!important}.a-shutter{animation:none}}
+/* ---- les animations (contrat du site) ---- */
+.a-cell,.a-fade{opacity:.18;transition:opacity .15s ease-out}
+.a-cell.on,.a-fade.on{opacity:1}
+.a-fade{transition-duration:.3s}
+.a-mot{opacity:.18;transition:opacity .3s ease-out}
+.a-mot[data-c]{transition:opacity .08s linear}
+.a-mot.on{opacity:1}
+.puce-rond.on{transition:none}
+.a-monte{transition:translate .5s cubic-bezier(.2,.9,.3,1)}
+.a-monte.bas{translate:0 105%}
+.a-voile{transition:opacity .3s ease-out}
+.a-voile.bas{opacity:0}
+@media (prefers-reduced-motion:reduce){.a-cell,.a-fade,.a-mot,.a-monte,.a-voile{transition:none!important}}
+
+.flux{position:absolute;top:129px;left:20px;right:20px;display:flex;flex-direction:column;align-items:stretch}
+.titre{font-size:26px;font-weight:700;line-height:31px;padding-bottom:10px}
+.alerte{font-size:17px;font-weight:600;line-height:20.3px;color:#B31721;padding-bottom:6px}
+.section{font-size:19px;font-weight:700;line-height:22.7px;padding:18px 0 6px}
+.paragraphe{font-size:17px;line-height:23.3px;padding:4px 0;margin:-1.5px 0}
+.puce{display:flex;gap:10px;font-size:17px;line-height:23.3px;padding:4px 0 4px 4px;margin:-1.5px 0}
+[dir=rtl] .puce{padding:4px 4px 4px 0}
+.puce-texte{flex:1;min-width:0}
+.a-mot.e{font-weight:600}
 </style></head>
-<body><div style="width:393px;height:852px;position:relative;overflow:hidden;background:#F8FBFC;">
-<div style="position:absolute;top:59px;left:8px;width:377px;height:44px">
-<div style="position:absolute;top:0;left:0;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><svg fill="none" height="22" stroke="#1C1C1E" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24" width="22"><path d="M6 6l12 12M18 6 6 18"></path></svg></div>
-<div style="position:absolute;top:3px;left:134.5px;width:108px;height:38px;border-radius:19px;background:#E7E7E8">
-<div style="position:absolute;top:3px;left:3px;width:48px;height:32px;border-radius:16px;background:#F8FBFC;box-shadow:0 1px 2px rgba(0,0,0,.10)"></div>
-<div style="position:absolute;top:0;left:0;width:54px;height:38px;display:flex;align-items:center;justify-content:center"><svg fill="none" height="16" stroke="#1C1C1E" stroke-linecap="round" stroke-width="2.4" viewbox="0 0 24 24" width="16"><path d="M9 6h11M9 12h11M9 18h11"></path><circle cx="4" cy="6" fill="#1C1C1E" r="1.4" stroke="none"></circle><circle cx="4" cy="12" fill="#1C1C1E" r="1.4" stroke="none"></circle><circle cx="4" cy="18" fill="#1C1C1E" r="1.4" stroke="none"></circle></svg></div>
-<div style="position:absolute;top:0;left:54px;width:54px;height:38px;display:flex;align-items:center;justify-content:center"><svg fill="none" height="16" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="16"><rect height="15" rx="2.5" width="18" x="3" y="4.5"></rect><circle cx="8.5" cy="9.5" r="1.6"></circle><path d="m21 16-5-5-9 8.5"></path></svg></div>
-</div>
-<div style="position:absolute;top:0;right:0;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><svg fill="#1C1C1E" height="22" viewbox="0 0 24 24" width="22"><circle cx="5" cy="12" r="1.7"></circle><circle cx="12" cy="12" r="1.7"></circle><circle cx="19" cy="12" r="1.7"></circle></svg></div>
-</div><div style="position:absolute;top:103px;left:0;width:393px;height:44px;box-sizing:border-box;padding:0 16px;display:flex;align-items:center;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">చికెన్ టెరియాకి రైస్ బాక్స్</div><div style="position:absolute;top:147px;left:0;width:393px;display:flex;flex-direction:column"><div class="a-cell" style="padding:8px 16px 4px 16px"><div style="background:#F2F2F6;border-radius:12px;padding:14px 12px;display:flex;align-items:flex-start;gap:8px"><svg height="14" style="margin-top:1.5px;flex-shrink:0" viewbox="0 0 24 24" width="14"><circle cx="12" cy="12" fill="rgba(28,28,30,0.65)" r="11"></circle><path d="M12 11v6" stroke="#F2F2F6" stroke-linecap="round" stroke-width="2.6"></path><circle cx="12" cy="7.3" fill="#F2F2F6" r="1.6"></circle></svg>
-<div style="flex-grow:1;min-width:0;font-size:13px;line-height:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">గడువు తేదీ: 2024 మే 12, రాత్రి 11 గంటలు · శక్తి: 680 కిలో కేలరీలు</div><svg fill="none" height="12" stroke="rgba(28,28,30,0.45)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" style="margin-top:3px;flex-shrink:0" viewbox="0 0 24 24" width="12"><path d="m6 9 6 6 6-6"></path></svg></div></div><div class="a-cell" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:12px">
-<div style="width:44px;height:44px;flex-shrink:0;border-radius:6px;background:#E7E7E8;display:flex;align-items:center;justify-content:center"><svg fill="none" height="19" stroke="#B31721" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="19"><path d="M10.3 4.3 2.6 17.6A2 2 0 0 0 4.3 20.6h15.4a2 2 0 0 0 1.7-3L13.7 4.3a2 2 0 0 0-3.4 0Z"></path><path d="M12 9.5v4M12 17h.01"></path></svg></div>
-<div style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:4px"><div style="font-size:15px;font-weight:600">అలర్జెన్లు</div><div style="font-size:15px;line-height:20px;color:#B31721">గోధుమలు, గుడ్లు, సోయా, చికెన్</div></div>
-<div style="position:absolute;left:72px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:12px">
-<div style="width:44px;height:44px;flex-shrink:0;border-radius:6px;background:#E7E7E8;display:flex;align-items:center;justify-content:center"><svg fill="none" height="18" stroke="rgba(28,28,30,0.65)" stroke-linecap="round" stroke-width="2.2" viewbox="0 0 24 24" width="18"><path d="M9 6h11M9 12h11M9 18h11"></path><circle cx="4" cy="6" fill="rgba(28,28,30,0.65)" r="1.3" stroke="none"></circle><circle cx="4" cy="12" fill="rgba(28,28,30,0.65)" r="1.3" stroke="none"></circle><circle cx="4" cy="18" fill="rgba(28,28,30,0.65)" r="1.3" stroke="none"></circle></svg></div>
-<div style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:4px"><div style="font-size:15px;font-weight:600">పదార్థాలు</div><div style="font-size:15px;line-height:20px;color:rgba(28,28,30,.65)">బియ్యం, చికెన్, సోయా సాస్, చక్కెర, మిరిన్, పులియబెట్టిన మసాలా, స్టార్చ్, వృక్ష నూనె, ఉల్లికాడలు, అల్లం, వెల్లుల్లి, ఉప్పు, మసాలా దినుసులు, ఈస్ట్ ఎక్స్‌ట్రాక్ట్</div></div>
-<div style="position:absolute;left:72px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:12px">
-<div style="width:44px;height:44px;flex-shrink:0;border-radius:6px;background:#E7E7E8;display:flex;align-items:center;justify-content:center"><svg fill="none" height="19" stroke="rgba(28,28,30,0.65)" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="19"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5.5M12 7.8h.01"></path></svg></div>
-<div style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:4px"><div style="font-size:15px;font-weight:600">వివరాలు</div><div style="font-size:15px;line-height:20px;color:rgba(28,28,30,.65)">పరిమాణం: 1 భోజనం</div><div style="font-size:15px;line-height:20px;color:rgba(28,28,30,.65)">500W మైక్రోవేవ్‌లో 2 నిమిషాల 30 సెకన్లు వేడి చేయండి</div><div style="font-size:15px;line-height:20px;color:rgba(28,28,30,.65)">600W మైక్రోవేవ్‌లో 2 నిమిషాలు వేడి చేయండి</div><div style="font-size:15px;line-height:20px;color:rgba(28,28,30,.65)">నేరుగా సూర్యరశ్మి మరియు తేమ లేని చోట నిల్వ చేయండి</div></div>
-<div style="position:absolute;left:72px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:12px">
-<div style="width:44px;height:44px;flex-shrink:0;border-radius:6px;background:#E7E7E8;display:flex;align-items:center;justify-content:center"><svg fill="none" height="19" stroke="rgba(28,28,30,0.65)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="19"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3Z"></path></svg></div>
-<div style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:4px"><div style="font-size:15px;font-weight:600">సలహాలు</div><div style="font-size:15px;line-height:20px;color:rgba(28,28,30,.65)">వేడి చేసిన తర్వాత జాగ్రత్తగా తీయండి, ఇది చాలా వేడిగా ఉంటుంది</div></div>
-<div style="position:absolute;left:72px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div></div><div class="a-etat" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#1C1C1E">
+<body><div class="ecran" style="background:#FFFFFF">
+<div class="flux">
+<div class="titre"><span class="a-mot" data-c="0" data-n="7">నేరుగా </span><span class="a-mot" data-c="7" data-n="6">మంటపై </span><span class="a-mot" data-c="13" data-n="8">కాల్చిన </span><span class="a-mot" data-c="21" data-n="7">చికెన్ </span><span class="a-mot" data-c="28" data-n="9">టెరియాకి </span><span class="a-mot" data-c="37" data-n="5">లంచ్ </span><span class="a-mot" data-c="42" data-n="6">బాక్స్</span></div>
+<div class="alerte"><span class="a-mot" data-c="48" data-n="3">⚠︎ </span><span class="a-mot" data-c="51" data-n="11">అలర్జెన్లు </span><span class="a-mot" data-c="62" data-n="2">: </span><span class="a-mot" data-c="64" data-n="9">గోధుమలు, </span><span class="a-mot" data-c="73" data-n="8">గుడ్లు, </span><span class="a-mot" data-c="81" data-n="6">సోయా, </span><span class="a-mot" data-c="87" data-n="6">చికెన్</span></div>
+<div class="section"><span class="a-mot" data-c="93" data-n="6">కూర్పు</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="99" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="99" data-n="5">ముడి </span><span class="a-mot e" data-c="104" data-n="10">పదార్థాలు </span><span class="a-mot" data-c="114" data-n="2">: </span><span class="a-mot" data-c="116" data-n="7">బియ్యం </span><span class="a-mot" data-c="123" data-n="9">(జపాన్), </span><span class="a-mot" data-c="132" data-n="8">చికెన్, </span><span class="a-mot" data-c="140" data-n="5">సోయా </span><span class="a-mot" data-c="145" data-n="6">సాస్, </span><span class="a-mot" data-c="151" data-n="8">చక్కెర, </span><span class="a-mot" data-c="159" data-n="8">మిరిన్, </span><span class="a-mot" data-c="167" data-n="13">పులియబెట్టిన </span><span class="a-mot" data-c="180" data-n="7">మసాలా, </span><span class="a-mot" data-c="187" data-n="10">స్టార్చ్, </span><span class="a-mot" data-c="197" data-n="8">కూరగాయల </span><span class="a-mot" data-c="205" data-n="6">నూనె, </span><span class="a-mot" data-c="211" data-n="12">ఉల్లిపాయలు, </span><span class="a-mot" data-c="223" data-n="7">అల్లం, </span><span class="a-mot" data-c="230" data-n="12">వెల్లుల్లి, </span><span class="a-mot" data-c="242" data-n="7">ఉప్పు, </span><span class="a-mot" data-c="249" data-n="6">మసాలా </span><span class="a-mot" data-c="255" data-n="10">దినుసులు, </span><span class="a-mot" data-c="265" data-n="6">ఈస్ట్ </span><span class="a-mot" data-c="271" data-n="15">ఎక్స్‌ట్రాక్ట్ </span><span class="a-mot" data-c="286" data-n="2">/ </span><span class="a-mot" data-c="288" data-n="9">చిక్కదనం </span><span class="a-mot" data-c="297" data-n="8">పెంచేవి </span><span class="a-mot" data-c="305" data-n="10">(ప్రాసెస్ </span><span class="a-mot" data-c="315" data-n="6">చేసిన </span><span class="a-mot" data-c="321" data-n="10">స్టార్చ్, </span><span class="a-mot" data-c="331" data-n="11">క్సాంతన్), </span><span class="a-mot" data-c="342" data-n="6">మసాలా </span><span class="a-mot" data-c="348" data-n="7">(అమినో </span><span class="a-mot" data-c="355" data-n="11">యాసిడ్స్), </span><span class="a-mot" data-c="366" data-n="9">కారామెల్ </span><span class="a-mot" data-c="375" data-n="6">రంగు, </span><span class="a-mot" data-c="381" data-n="3">pH </span><span class="a-mot" data-c="384" data-n="10">సర్దుబాటు </span><span class="a-mot" data-c="394" data-n="5">కారకం</span></span></div>
+<div class="section"><span class="a-mot" data-c="399" data-n="6">ఉపయోగం</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="405" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="405" data-n="11">మైక్రోవేవ్ </span><span class="a-mot e" data-c="416" data-n="5">వేడి </span><span class="a-mot e" data-c="421" data-n="5">చేసే </span><span class="a-mot e" data-c="426" data-n="5">సమయం </span><span class="a-mot" data-c="431" data-n="2">: </span><span class="a-mot" data-c="433" data-n="5">500W </span><span class="a-mot" data-c="438" data-n="2">2 </span><span class="a-mot" data-c="440" data-n="8">నిమిషాల </span><span class="a-mot" data-c="448" data-n="3">30 </span><span class="a-mot" data-c="451" data-n="9">సెకన్లు, </span><span class="a-mot" data-c="460" data-n="5">600W </span><span class="a-mot" data-c="465" data-n="2">2 </span><span class="a-mot" data-c="467" data-n="8">నిమిషాల </span><span class="a-mot" data-c="475" data-n="3">00 </span><span class="a-mot" data-c="478" data-n="7">సెకన్లు</span></span></div>
+<div class="section"><span class="a-mot" data-c="485" data-n="10">జాగ్రత్తలు</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="495" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="495" data-n="9">హెచ్చరిక </span><span class="a-mot" data-c="504" data-n="2">: </span><span class="a-mot" data-c="506" data-n="5">వేడి </span><span class="a-mot" data-c="511" data-n="6">చేసిన </span><span class="a-mot" data-c="517" data-n="7">తర్వాత </span><span class="a-mot" data-c="524" data-n="7">వేడిగా </span><span class="a-mot" data-c="531" data-n="9">ఉంటుంది, </span><span class="a-mot" data-c="540" data-n="6">కాలిన </span><span class="a-mot" data-c="546" data-n="7">గాయాలు </span><span class="a-mot" data-c="553" data-n="8">కాకుండా </span><span class="a-mot" data-c="561" data-n="9">జాగ్రత్త </span><span class="a-mot" data-c="570" data-n="8">వహించండి</span></span></div>
+<div class="section"><span class="a-mot" data-c="578" data-n="7">విలువలు</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="585" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="585" data-n="6">శక్తి </span><span class="a-mot" data-c="591" data-n="2">: </span><span class="a-mot" data-c="593" data-n="4">680 </span><span class="a-mot" data-c="597" data-n="4">kcal</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="601" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="601" data-n="9">ప్రోటీన్ </span><span class="a-mot" data-c="610" data-n="2">: </span><span class="a-mot" data-c="612" data-n="5">28.4 </span><span class="a-mot" data-c="617" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="618" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="618" data-n="7">కొవ్వు </span><span class="a-mot" data-c="625" data-n="2">: </span><span class="a-mot" data-c="627" data-n="5">22.1 </span><span class="a-mot" data-c="632" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="633" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="633" data-n="17">కార్బోహైడ్రేట్లు </span><span class="a-mot" data-c="650" data-n="2">: </span><span class="a-mot" data-c="652" data-n="5">88.7 </span><span class="a-mot" data-c="657" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="658" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="658" data-n="9">చక్కెరలు </span><span class="a-mot" data-c="667" data-n="2">: </span><span class="a-mot" data-c="669" data-n="5">84.1 </span><span class="a-mot" data-c="674" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="675" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="675" data-n="5">పీచు </span><span class="a-mot e" data-c="680" data-n="8">పదార్థం </span><span class="a-mot" data-c="688" data-n="2">: </span><span class="a-mot" data-c="690" data-n="4">4.6 </span><span class="a-mot" data-c="694" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="695" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="695" data-n="6">ఉప్పు </span><span class="a-mot e" data-c="701" data-n="10">సమానమైనది </span><span class="a-mot" data-c="711" data-n="2">: </span><span class="a-mot" data-c="713" data-n="4">2.8 </span><span class="a-mot" data-c="717" data-n="1">g</span></span></div>
+<div class="section"><span class="a-mot" data-c="718" data-n="10">ప్యాక్‌లో </span><span class="a-mot" data-c="728" data-n="6">ఉన్నవి</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="734" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="734" data-n="5">నికర </span><span class="a-mot e" data-c="739" data-n="8">పరిమాణం </span><span class="a-mot" data-c="747" data-n="2">: </span><span class="a-mot" data-c="749" data-n="2">1 </span><span class="a-mot" data-c="751" data-n="5">భోజనం</span></span></div>
+<div class="section"><span class="a-mot" data-c="756" data-n="7">వివరాలు</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="763" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="763" data-n="6">గడువు </span><span class="a-mot e" data-c="769" data-n="5">తేదీ </span><span class="a-mot" data-c="774" data-n="2">: </span><span class="a-mot" data-c="776" data-n="6">2024. </span><span class="a-mot" data-c="782" data-n="3">5. </span><span class="a-mot" data-c="785" data-n="3">12 </span><span class="a-mot" data-c="788" data-n="7">రాత్రి </span><span class="a-mot" data-c="795" data-n="3">11 </span><span class="a-mot" data-c="798" data-n="5">గంటలు</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="803" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="803" data-n="5">పేరు </span><span class="a-mot" data-c="808" data-n="2">: </span><span class="a-mot" data-c="810" data-n="5">లంచ్ </span><span class="a-mot" data-c="815" data-n="6">బాక్స్</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="821" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="821" data-n="6">నిల్వ </span><span class="a-mot e" data-c="827" data-n="5">చేసే </span><span class="a-mot e" data-c="832" data-n="7">పద్ధతి </span><span class="a-mot" data-c="839" data-n="2">: </span><span class="a-mot" data-c="841" data-n="7">నేరుగా </span><span class="a-mot" data-c="848" data-n="12">సూర్యకాంతి, </span><span class="a-mot" data-c="860" data-n="5">అధిక </span><span class="a-mot" data-c="865" data-n="10">ఉష్ణోగ్రత </span><span class="a-mot" data-c="875" data-n="6">మరియు </span><span class="a-mot" data-c="881" data-n="6">తేమకు </span><span class="a-mot" data-c="887" data-n="7">దూరంగా </span><span class="a-mot" data-c="894" data-n="6">ఉంచండి</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="900" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="900" data-n="10">తయారీదారు </span><span class="a-mot" data-c="910" data-n="2">: </span><span class="a-mot" data-c="912" data-n="7">స్మైల్ </span><span class="a-mot" data-c="919" data-n="7">ఫుడ్స్ </span><span class="a-mot" data-c="926" data-n="5">కో., </span><span class="a-mot" data-c="931" data-n="10">లిమిటెడ్, </span><span class="a-mot" data-c="941" data-n="8">టోక్యో, </span><span class="a-mot" data-c="949" data-n="11">చియోడా-కు, </span><span class="a-mot" data-c="960" data-n="9">నిబాన్చో </span><span class="a-mot" data-c="969" data-n="3">8-8</span></span></div>
+</div><div class="barre" style=""><div class="rond"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></div><img class="vignette" src="../../img/produit.jpg" alt=""/><div class="rond"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1C1C1E"><circle cx="4.5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19.5" cy="12" r="2"/></svg></div></div><div class="mention" style="background:#FFFFFF">AI అనువదించింది — తప్పులు ఉండవచ్చు</div><div class="a-etat" dir="ltr" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#1C1C1E;z-index:20">
 <div style="position:absolute;top:11px;left:133.5px;width:126px;height:37px;border-radius:19px;background:#000"></div>
 <div style="position:absolute;top:0;left:52px;height:54px;display:flex;align-items:center;font-size:17px;font-weight:600">9:41</div>
 <div style="position:absolute;top:0;right:30px;height:54px;display:flex;align-items:center;gap:6px">
-<svg fill="#1C1C1E" height="12" viewbox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
-<svg fill="#1C1C1E" height="12" viewbox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
-<svg fill="#1C1C1E" height="13" viewbox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#1C1C1E" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
+<svg fill="#1C1C1E" height="12" viewBox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
+<svg fill="#1C1C1E" height="12" viewBox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
+<svg fill="#1C1C1E" height="13" viewBox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#1C1C1E" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
 </div></div>
-<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#1C1C1E"></div>
+<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#1C1C1E;z-index:20"></div>
 </div><script>
 (function () {
   const Q = s => [...document.querySelectorAll(s)];
-  const tous = Q('.a-cell,.a-mot,.a-fade,.a-voile,.a-sheet');
+  const V = 520, F = 22;
+  const cells = Q('.a-cell'), fades = Q('.a-fade'), mots = Q('.a-mot'), tete = mots.filter(m => m.dataset.c != null),
+        libres = mots.filter(m => m.dataset.c == null), montes = Q('.a-monte,.a-voile');
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let minuteurs = [];
-  function montre(el, d) { minuteurs.push(setTimeout(() => el.classList.add('on'), d)); }
+  let minuteurs = [], boucle = null;
+  const plus = (el, d) => minuteurs.push(setTimeout(() => el.classList.add('on'), d));
+  const sec = (els, f) => { els.forEach(el => el.style.transition = 'none'); f(); document.body.offsetWidth; els.forEach(el => el.style.transition = ''); };
+  // AU REPOS : l'état final des feuilles (montées), les cellules et le texte en fantômes.
   function reset() {
     minuteurs.forEach(clearTimeout); minuteurs = [];
-    tous.forEach(el => { el.style.transition = 'none'; el.classList.remove('on'); });
-    document.body.offsetWidth;
-    tous.forEach(el => el.style.transition = '');
+    if (boucle) cancelAnimationFrame(boucle); boucle = null;
+    sec([...cells, ...fades, ...mots, ...montes], () => { [...cells, ...fades, ...mots].forEach(el => el.classList.remove('on')); montes.forEach(el => el.classList.remove('bas')); });
   }
   function jouer() {
     reset();
-    if (calme) { tous.forEach(el => el.classList.add('on')); return; }
+    if (calme) { [...cells, ...fades, ...mots].forEach(el => el.classList.add('on')); return; }
     let t = 250;
-    const avant = Q('.a-voile,.a-sheet');
-    avant.forEach(el => montre(el, 120));
-    if (avant.length) t += 380;
-    Q('.a-cell').forEach((el, i) => montre(el, t + i * 110));
-    t += Q('.a-cell').length * 110;
-    Q('.a-mot').forEach((el, i) => montre(el, t + i * 160));
-    t += Q('.a-mot').length * 160;
-    Q('.a-fade').forEach((el, i) => montre(el, t + i * 320));
+    if (montes.length) {
+      // la feuille repart d'en bas, puis monte (CarteSocle : ressort 0,3 / 0,9 ; feuille d'iOS)
+      sec(montes, () => montes.forEach(el => el.classList.add('bas')));
+      minuteurs.push(setTimeout(() => montes.forEach(el => el.classList.remove('bas')), 200));
+      t += 450;
+    }
+    cells.forEach((el, i) => plus(el, t + i * 90));
+    t += cells.length * 90;
+    libres.forEach((el, i) => plus(el, t + i * 160));
+    t += libres.length * 160;
+    fades.forEach((el, i) => plus(el, t + i * 300));
+    if (tete.length) {
+      // la tête d'écriture de TexteQuiCoule : chaque mot s'allume quand elle l'atteint, en fondu sur sa longueur + 22
+      const vus = tete.filter(el => el.getBoundingClientRect().top < innerHeight);
+      tete.filter(el => !vus.includes(el)).forEach(el => el.classList.add('on'));
+      vus.forEach(el => { if (!el.classList.contains('puce-rond')) el.style.transitionDuration = ((+el.dataset.n + F) / V).toFixed(3) + 's'; });
+      let i = 0; const t0 = performance.now() + 250;
+      const pas = now => {
+        const h = (now - t0) / 1000 * V;
+        while (i < vus.length && +vus[i].dataset.c <= h) vus[i++].classList.add('on');
+        boucle = i < vus.length ? requestAnimationFrame(pas) : null;
+      };
+      boucle = requestAnimationFrame(pas);
+    }
   }
   addEventListener('message', e => { if (e.data === 'jouer') jouer(); if (e.data === 'reset') reset(); });
   parent.postMessage({pret: location.pathname}, '*');

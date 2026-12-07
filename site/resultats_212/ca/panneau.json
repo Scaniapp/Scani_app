@@ -1,0 +1,44 @@
+{
+ "ms": 3542,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Prohibició d'estacionament",
+  "sections": [
+   {
+    "t": "Normes generals",
+    "l": [
+     "Està prohibit aparcar en aquesta zona.",
+     "Els vehicles mal aparcats seran sancionats o retirats amb grua."
+    ]
+   },
+   {
+    "t": "Horari restringit",
+    "l": [
+     "De 8:00 a 20:00",
+     "Excepte diumenges i festius"
+    ]
+   },
+   {
+    "t": "Excepcions permeses",
+    "l": [
+     "Càrrega i descàrrega de mercaderies (màxim 30 minuts)",
+     "Vehicles amb permís per a persones amb discapacitat (cal mostrar l'identificatiu)",
+     "Taxis per pujar o baixar passatgers (màxim 3 minuts)"
+    ]
+   },
+   {
+    "t": "Contacte oficial",
+    "l": [
+     "Oficina d'obres públiques del districte de Nishi",
+     "Telèfon 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.167,
+ "depense": 6.32,
+ "jetons2": [
+  254,
+  303
+ ]
+}

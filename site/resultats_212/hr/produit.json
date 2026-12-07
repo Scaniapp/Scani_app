@@ -1,0 +1,107 @@
+{
+ "ms": 4260,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Bento s piletinom teriyaki pečenom na otvorenoj vatri",
+  "allergenes": [
+   "pšenica",
+   "jaja",
+   "soja",
+   "piletina"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Zagrijavanje u mikrovalnoj pećnici",
+      "v": "500W 2 minute 30 sekundi, 600W 2 minute 00 sekundi"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Upozorenje",
+      "v": "Nakon zagrijavanja proizvod je vruć, pazite da se ne opečete"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Sastojci",
+      "v": "Riža (domaća), piletina, soja umak, šećer, mirin, fermentirani začini, škrob, biljno ulje, mladi luk, đumbir, češnjak, sol, začini, ekstrakt kvasca, zgušnjivači (prerađeni škrob, ksantan), začini (aminokiseline), karamel boja, regulator pH"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Količina",
+      "v": "1 obrok"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Rok trajanja",
+      "v": "12. 5. 2024. 23:00"
+     },
+     {
+      "l": "Upute za čuvanje",
+      "v": "Čuvati dalje od izravne sunčeve svjetlosti, visoke temperature i vlage"
+     },
+     {
+      "l": "Proizvođač",
+      "v": "Smile Foods Co., Ltd., 8-8 Nibancho, Chiyoda-ku, Tokio"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energetska vrijednost",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Bjelančevine",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Masti",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Ugljikohidrati",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Šećeri",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Dijetalna vlakna",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Ekvivalent soli",
+      "v": "2.8 g"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.345,
+ "depense": 25.58,
+ "jetons2": [
+  443,
+  790
+ ]
+}

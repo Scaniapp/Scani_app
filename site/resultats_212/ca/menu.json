@@ -1,0 +1,312 @@
+{
+ "ms": 7602,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Recomanacions",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Assortiment de sashimi del dia",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Carpaccio de peix de temporada",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Wagyu a la planxa lleugera",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Truita japonesa amb brou",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Assortiment de tempura de temporada",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Fregits",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Pollastre fregit",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Pop fregit",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Cartílag de pollastre fregit",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Patates fregides",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Ostres fregides",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Peix cavalla fregit",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Tempura de pollastre",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Tofu fregit amb brou",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Arròs i fideus",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Bol d'arròs amb marisc",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Bol d'arròs amb tonyina",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Bol d'arròs amb pollastre i ou",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Boles d'arròs a la brasa (2 unitats)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Arròs amb te (pruna, salmó o ous de bacallà)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Fideus de blat sarraí freds",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Fideus udon en brou",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Fideus saltats",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Entrants",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Soja verda",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Tomàquet fred",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Cogombre picat",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Col amanida",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Cartílag de tauró amb pruna",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Calamars petits marinats",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Tofu fred",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Assortiment de verdures en vinagre",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "A la brasa",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Cuixa de pollastre a la sal",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Mandonguilles de pollastre (salsa o sal)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Diafragma de vedella a la brasa",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Verat a la sal",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Peix obert a la brasa",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Calamar sec a la brasa",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Aleta de rajada a la brasa",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Bolets shiitake a la mantega",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Postres",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Gelat de vainilla",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Gelat de te verd",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Gelat de sèsam negre",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Pastís de midó de falguera",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Pastís de midó de falguera amb te verd",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Flam casolà",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Begudes",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Cervesa de barril",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Cervesa d'ampolla",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Sake",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Shōchū (patata o ordi)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Highball",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Còctel de llimona",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Shōchū amb te oolong",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Shōchū amb te verd",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Begudes sense alcohol",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Preus en iens."
+  ]
+ },
+ "yen": 0.663,
+ "depense": 5.81,
+ "jetons2": [
+  520,
+  1952
+ ]
+}

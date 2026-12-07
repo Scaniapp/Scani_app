@@ -1,0 +1,310 @@
+{
+ "ms": 6925,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Polecane",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Zestaw sashimi dnia",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Carpaccio z ryb sezonowych",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Tataki z wołowiny wagyu",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Omlet japoński",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Zestaw tempury sezonowej",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Smażone",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Smażony kurczak",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Smażona ośmiornica",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Smażone chrząstki kurczaka",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Frytki",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Smażone ostrygi",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Smażona ryba makrela",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Kurczak w tempurze",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Smażone tofu w bulionie",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Dania główne",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Ryż z owocami morza",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Ryż z tuńczykiem",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Ryż z kurczakiem i jajkiem",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Grillowane kulki ryżowe (2 szt.)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Ryż z herbatą (śliwka, łosoś, ikra)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Makaron gryczany na zimno",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Makaron pszenny w bulionie",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Smażony makaron",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Przystawki",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Edamame",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Schłodzony pomidor",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Rozgnieciony ogórek",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Kapusta z przyprawami",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Chrząstki rekina z morelą",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Marynowane małe kałamarnice",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Zimne tofu",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Zestaw pikli",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Grillowane",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Grillowane udko kurczaka z solą",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Klopsiki z kurczaka (sos lub sól)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Grillowana wołowina",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Grillowana makrela z solą",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Grillowana ryba hokke",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Suszona grillowana kałamarnica",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Grillowana płetwa płaszczki",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Grillowane grzyby shiitake z masłem",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Desery",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Lody waniliowe",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Lody matcha",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Lody z czarnego sezamu",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Ciasteczka warabimochi",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Ciasteczka warabimochi z matchą",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Domowy budyń",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Napoje",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Piwo z nalewaka",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Piwo butelkowe",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Sake",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Shochu (ziemniak lub jęczmień)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Highball",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Sour cytrynowy",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Shochu z herbatą oolong",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Shochu z zieloną herbatą",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Napoje bezalkoholowe",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "yen": 0.663,
+ "depense": 55.81,
+ "jetons2": [
+  520,
+  1950
+ ]
+}

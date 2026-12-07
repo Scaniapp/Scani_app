@@ -1,0 +1,115 @@
+{
+ "ms": 4128,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "tè verde",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "tè verde",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "tè verde",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "polpetta di riso al salmone",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "polpetta di riso al salmone",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "polpetta di riso al tonno e maionese",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "pollo fritto",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "panino all'uovo",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "insalata di pollo",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "noodle istantanei alla soia",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "patatine salate",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "yogurt",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "yogurt",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "banana",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "uova",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "latte",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "caffè freddo senza zucchero",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "gomma da masticare alla menta",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "sacchetto della spesa",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "Pagamento in contanti",
+   "Resto di 347 yen",
+   "Coupon disponibili sull'app"
+  ]
+ },
+ "yen": 0.347,
+ "depense": 30.19,
+ "jetons2": [
+  351,
+  832
+ ]
+}

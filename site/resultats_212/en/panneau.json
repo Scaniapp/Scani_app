@@ -1,0 +1,46 @@
+{
+ "ms": 3739,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Parking restrictions sign",
+  "sections": [
+   {
+    "t": "Parking rules",
+    "l": [
+     "Parking is prohibited in this area.",
+     "Illegal parking will be enforced.",
+     "Vehicles may be towed if left unattended."
+    ]
+   },
+   {
+    "t": "Restricted hours",
+    "l": [
+     "8:00 to 20:00",
+     "Excludes Sundays and public holidays"
+    ]
+   },
+   {
+    "t": "Allowed vehicles",
+    "l": [
+     "Loading and unloading vehicles for 30 minutes maximum",
+     "Vehicles with disability parking permits displayed",
+     "Taxis picking up or dropping off passengers for 3 minutes maximum"
+    ]
+   },
+   {
+    "t": "Contact information",
+    "l": [
+     "Osaka City Construction Bureau",
+     "Nishi Ward Civil Engineering Office",
+     "06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.155,
+ "depense": 3.79,
+ "jetons2": [
+  254,
+  252
+ ]
+}

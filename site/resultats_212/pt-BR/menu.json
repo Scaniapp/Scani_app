@@ -1,0 +1,310 @@
+{
+ "ms": 7021,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Recomendados",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Mix de sashimi do dia",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Carpaccio de peixe da estação",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Tataki de carne wagyu",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Omelete japonês",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Mix de tempurá da estação",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Fritos",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Frango frito",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Polvo frito",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Cartilagem de frango frita",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Batata frita",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Ostras fritas",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Peixe cavala frito",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Tempurá de frango",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Tofu frito no caldo",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Arroz e Macarrão",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Bowl de arroz com frutos do mar",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Bowl de arroz com atum",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Bowl de arroz com frango e ovo",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Bolinho de arroz grelhado (2 unidades)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Arroz com chá (ameixa, salmão ou ovas)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Macarrão de trigo sarraceno frio",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Macarrão udon no caldo",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Macarrão frito",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Entradas",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Edamame",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Tomate gelado",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Pepino temperado",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Repolho temperado",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Cartilagem de tubarão com ameixa",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Lula vaga-lume em conserva",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Tofu frio",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Mix de conservas",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Grelhados",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Coxa de frango grelhada no sal",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Almôndega de frango (molho ou sal)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Fraldinha grelhada no carvão",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Cavala grelhada no sal",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Peixe hokke aberto",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Lula seca",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Barbatana de arraia grelhada",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Cogumelo shiitake na manteiga",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Sobremesas",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Sorvete de baunilha",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Sorvete de chá verde",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Sorvete de gergelim preto",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Mochi de amido de samambaia",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Mochi de chá verde",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Pudim caseiro",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Bebidas",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Chope",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Cerveja em garrafa",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Saquê",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Shochu (batata ou cevada)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Highball",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Sour de limão",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Shochu com chá oolong",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Shochu com chá verde",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Refrigerante",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "yen": 0.65,
+ "depense": 57.53,
+ "jetons2": [
+  520,
+  1898
+ ]
+}

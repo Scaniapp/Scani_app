@@ -1,0 +1,16 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Planche</title>
+<style>
+body{margin:0;background:#ddd;font:12px -apple-system}
+.g{display:flex;flex-wrap:wrap;gap:8px;padding:8px}
+.c{width:393px;height:852px;zoom:.42;background:#fff;position:relative}
+.c iframe{border:0;width:393px;height:852px}
+.c b{position:absolute;top:-30px;left:0;font-size:24px}
+</style></head><body><div class="g" id="g"></div>
+<script>
+const p = new URLSearchParams(location.search);
+const L = p.get('l') || 'en', ns = (p.get('n') || '01,02,03,09,05,10').split(',');
+document.querySelectorAll('style')[0].append(`.c{zoom:${p.get('z') || .42}}`);
+g.innerHTML = ns.map(n => `<div class="c"><iframe src="ecrans/${L}/${n}.html"></iframe></div>`).join('');
+addEventListener('message', e => { if (e.data && e.data.pret && p.get('jouer') !== '0') setTimeout(() => e.source.postMessage('jouer', '*'), 100); });
+</script></body></html>

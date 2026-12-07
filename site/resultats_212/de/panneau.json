@@ -1,0 +1,45 @@
+{
+ "ms": 3542,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Parkverbot in Osaka",
+  "sections": [
+   {
+    "t": "Regeln zum Parken",
+    "l": [
+     "Parken ist verboten.",
+     "Verstöße führen zu Strafen.",
+     "Fahrzeuge werden abgeschleppt."
+    ]
+   },
+   {
+    "t": "Gültige Zeiten",
+    "l": [
+     "8:00 bis 20:00 Uhr",
+     "Außer an Sonntagen und Feiertagen"
+    ]
+   },
+   {
+    "t": "Erlaubte Fahrzeuge",
+    "l": [
+     "Güter be- und entladen: maximal 30 Minuten",
+     "Fahrzeuge mit Behindertenausweis: Ausweis muss sichtbar sein",
+     "Taxi zum Ein- und Aussteigen: maximal 3 Minuten"
+    ]
+   },
+   {
+    "t": "Kontakt bei Fragen",
+    "l": [
+     "Bauamt Osaka, Bezirksamt Nishi",
+     "Telefonnummer: 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.16,
+ "depense": 11.49,
+ "jetons2": [
+  254,
+  275
+ ]
+}

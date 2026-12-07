@@ -1,0 +1,83 @@
+{
+ "ms": 3402,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Klimatska naprava",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "Vklop ali izklop naprave"
+   },
+   {
+    "o": "冷房",
+    "t": "Hlajenje prostora"
+   },
+   {
+    "o": "暖房",
+    "t": "Ogrevanje prostora"
+   },
+   {
+    "o": "除湿",
+    "t": "Razvlaževanje zraka"
+   },
+   {
+    "o": "送風",
+    "t": "Kroženje zraka brez hlajenja"
+   },
+   {
+    "o": "温度",
+    "t": "Nastavitev želene temperature"
+   },
+   {
+    "o": "風向",
+    "t": "Smer pihanja zraka"
+   },
+   {
+    "o": "風量",
+    "t": "Moč pihanja ventilatorja"
+   },
+   {
+    "o": "スイング",
+    "t": "Samodejno premikanje lopute"
+   },
+   {
+    "o": "タイマー",
+    "t": "Nastavitev časovnika"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Čas za samodejni vklop"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Čas za samodejni izklop"
+   },
+   {
+    "o": "取消",
+    "t": "Preklic nastavitev"
+   },
+   {
+    "o": "メニュー",
+    "t": "Glavni meni z nastavitvami"
+   },
+   {
+    "o": "快適",
+    "t": "Samodejno udobno delovanje"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Čiščenje notranjosti z dolgim pritiskom"
+   }
+  ],
+  "notes": [
+   "Za čiščenje notranjosti držite gumb dve sekundi.",
+   "Naprava prikazuje trenutno temperaturo in nastavitve na zaslonu."
+  ]
+ },
+ "yen": 0.204,
+ "depense": 67.21,
+ "jetons2": [
+  174,
+  553
+ ]
+}

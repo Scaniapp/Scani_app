@@ -1,0 +1,82 @@
+{
+ "ms": 3243,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Fjernbetjening til klimaanlæg",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "Tænd eller sluk for maskinen"
+   },
+   {
+    "o": "冷房",
+    "t": "Køling"
+   },
+   {
+    "o": "暖房",
+    "t": "Opvarmning"
+   },
+   {
+    "o": "除湿",
+    "t": "Affugtning"
+   },
+   {
+    "o": "送風",
+    "t": "Ventilator"
+   },
+   {
+    "o": "温度",
+    "t": "Juster temperaturen"
+   },
+   {
+    "o": "風向",
+    "t": "Juster luftretning"
+   },
+   {
+    "o": "風量",
+    "t": "Juster blæserhastighed"
+   },
+   {
+    "o": "スイング",
+    "t": "Aktiver svingfunktion for luft"
+   },
+   {
+    "o": "タイマー",
+    "t": "Indstil timer"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Indstil starttidspunkt"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Indstil sluttidspunkt"
+   },
+   {
+    "o": "取消",
+    "t": "Annuller indstilling"
+   },
+   {
+    "o": "メニュー",
+    "t": "Åbn menu"
+   },
+   {
+    "o": "快適",
+    "t": "Aktiver komforttilstand"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Rens indvendig del ved at holde knappen nede i to sekunder"
+   }
+  ],
+  "notes": [
+   "Hold knappen til intern rengøring nede i to sekunder for at aktivere funktionen."
+  ]
+ },
+ "yen": 0.194,
+ "depense": 10.32,
+ "jetons2": [
+  174,
+  509
+ ]
+}

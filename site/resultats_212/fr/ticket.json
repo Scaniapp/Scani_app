@@ -1,0 +1,115 @@
+{
+ "ms": 4649,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "thé vert 500ml",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "thé vert 500ml",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "thé vert 500ml",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "onigiri au saumon",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "onigiri au saumon",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "onigiri thon mayonnaise",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "poulet frit",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "sandwich aux œufs",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "salade au poulet",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "nouilles instantanées sauce soja",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "chips de pommes de terre salées",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "yaourt bulgare",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "yaourt bulgare",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "banane",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "boîte de 6 œufs",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "lait 1L",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "café glacé sans sucre",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "chewing-gum menthe fraîche",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "sac plastique grand",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "Payé en espèces",
+   "Monnaie rendue 347",
+   "Coupon disponible sur l'application"
+  ]
+ },
+ "yen": 0.349,
+ "depense": 18.24,
+ "jetons2": [
+  351,
+  840
+ ]
+}

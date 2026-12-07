@@ -1,0 +1,116 @@
+{
+ "ms": 4516,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "zöld tea",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "zöld tea",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "zöld tea",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "lazacos rizsgombóc",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "lazacos rizsgombóc",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "tonhalas majonézes rizsgombóc",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "sült csirke",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "tojásos szendvics",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "csirkés saláta",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "szójaszószos instant tészta",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "sós burgonyaszirom",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "joghurt",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "joghurt",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "banán",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "6 darab tojás",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "1 liter tej",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "cukormentes jegeskávé",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "mentolos rágógumi",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "nagy szatyor",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "4000 készpénzzel fizetve",
+   "347 visszajáró",
+   "T-pontgyűjtő kártya használva",
+   "alkalmazásban kuponok érhetők el"
+  ]
+ },
+ "yen": 0.356,
+ "depense": 26.79,
+ "jetons2": [
+  351,
+  868
+ ]
+}

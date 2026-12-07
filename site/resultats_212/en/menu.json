@@ -1,0 +1,310 @@
+{
+ "ms": 7336,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Recommended",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Assorted sashimi of the day",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Seasonal fish carpaccio",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Seared Wagyu beef",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Japanese rolled omelet",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Assorted seasonal tempura",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Fried Food",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Fried chicken",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Fried octopus",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Fried chicken cartilage",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "French fries",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Fried oysters",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Fried horse mackerel",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Chicken tempura",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Deep-fried tofu in broth",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Rice and Noodles",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Seafood rice bowl",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Tuna rice bowl",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Chicken and egg rice bowl",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Grilled rice balls (2 pieces)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Rice in tea (plum, salmon, spicy cod roe)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Cold buckwheat noodles",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Hot wheat noodles in broth",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Stir-fried noodles",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Appetizers",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Edamame",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Chilled tomato",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Smashed cucumber",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Addictive cabbage",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Shark cartilage with plum",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Marinated firefly squid",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Chilled tofu",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Assorted pickles",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Grilled Food",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Grilled chicken thigh with salt",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Chicken meatballs (sauce or salt)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Charcoal-grilled beef skirt steak",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Grilled mackerel with salt",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Grilled dried Atka mackerel",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Grilled dried squid",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Grilled stingray fin",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Grilled shiitake mushrooms with butter",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Desserts",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Vanilla ice cream",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Matcha ice cream",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Black sesame ice cream",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Warabi mochi",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Matcha warabi mochi",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Homemade pudding",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Drinks",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Draft beer",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Bottled beer",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Sake",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Shochu (potato or barley)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Highball",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Lemon sour",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Oolong tea high",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Green tea high",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Soft drinks",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "yen": 0.62,
+ "depense": 4.93,
+ "jetons2": [
+  520,
+  1773
+ ]
+}

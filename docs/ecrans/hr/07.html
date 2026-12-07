@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="hr"><head><meta charset="utf-8"/>
+<style>
+html,body{margin:0;background:transparent!important;overflow:hidden}
+body{font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}
+svg{display:block;flex-shrink:0}
+.ecran{width:393px;height:852px;position:relative;overflow:hidden;background:#FFFFFF}
+/* la barre du haut des résultats : ✕ / vignette / … (y 59 → 103) */
+.barre{position:absolute;top:59px;left:0;right:0;height:44px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;z-index:6}
+.rond{width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.86);box-shadow:0 0 0 .5px rgba(0,0,0,.06),0 2px 10px rgba(0,0,0,.08)}
+.barre .rond:first-child{margin-inline-start:6px}
+.vignette{width:52px;height:52px;border-radius:13px;object-fit:cover;display:block;position:relative;z-index:6}
+.mention{position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:rgba(28,28,30,.65);white-space:nowrap;z-index:15}
+.pilule-place{position:absolute;left:0;right:0;display:flex;justify-content:center;z-index:8}
+.pilule{height:48px;padding:0 20px;border-radius:24px;background:#017293;color:#FFFFFF;display:flex;align-items:center;gap:6px;
+  font-size:15px;font-weight:600;white-space:nowrap;box-shadow:0 0 0 .5px rgba(255,255,255,.25) inset,0 4px 14px rgba(1,114,147,.25)}
+.pilule.calme{background:rgba(255,255,255,.9);color:#1C1C1E;box-shadow:0 0 0 .5px rgba(0,0,0,.08),0 3px 12px rgba(0,0,0,.10)}
+.pilule .pt{opacity:.6}
+.chiffres{font-variant-numeric:tabular-nums}
+.sans-etat .a-etat{visibility:hidden}
+/* ---- les animations (contrat du site) ---- */
+.a-cell,.a-fade{opacity:.18;transition:opacity .15s ease-out}
+.a-cell.on,.a-fade.on{opacity:1}
+.a-fade{transition-duration:.3s}
+.a-mot{opacity:.18;transition:opacity .3s ease-out}
+.a-mot[data-c]{transition:opacity .08s linear}
+.a-mot.on{opacity:1}
+.puce-rond.on{transition:none}
+.a-monte{transition:translate .5s cubic-bezier(.2,.9,.3,1)}
+.a-monte.bas{translate:0 105%}
+.a-voile{transition:opacity .3s ease-out}
+.a-voile.bas{opacity:0}
+@media (prefers-reduced-motion:reduce){.a-cell,.a-fade,.a-mot,.a-monte,.a-voile{transition:none!important}}
+
+.flux{position:absolute;top:129px;left:20px;right:20px;display:flex;flex-direction:column;align-items:stretch}
+.titre{font-size:26px;font-weight:700;line-height:31px;padding-bottom:10px}
+.alerte{font-size:17px;font-weight:600;line-height:20.3px;color:#B31721;padding-bottom:6px}
+.section{font-size:19px;font-weight:700;line-height:22.7px;padding:18px 0 6px}
+.paragraphe{font-size:17px;line-height:23.3px;padding:4px 0;margin:-1.5px 0}
+.puce{display:flex;gap:10px;font-size:17px;line-height:23.3px;padding:4px 0 4px 4px;margin:-1.5px 0}
+[dir=rtl] .puce{padding:4px 4px 4px 0}
+.puce-texte{flex:1;min-width:0}
+.a-mot.e{font-weight:600}
+</style></head>
+<body><div class="ecran" style="background:#FFFFFF">
+<div class="flux">
+<div class="titre"><span class="a-mot" data-c="0" data-n="6">Bento </span><span class="a-mot" data-c="6" data-n="2">s </span><span class="a-mot" data-c="8" data-n="10">piletinom </span><span class="a-mot" data-c="18" data-n="9">teriyaki </span><span class="a-mot" data-c="27" data-n="8">pečenom </span><span class="a-mot" data-c="35" data-n="3">na </span><span class="a-mot" data-c="38" data-n="10">otvorenoj </span><span class="a-mot" data-c="48" data-n="5">vatri</span></div>
+<div class="alerte"><span class="a-mot" data-c="53" data-n="3">⚠︎ </span><span class="a-mot" data-c="56" data-n="9">Alergeni </span><span class="a-mot" data-c="65" data-n="2">: </span><span class="a-mot" data-c="67" data-n="9">pšenica, </span><span class="a-mot" data-c="76" data-n="6">jaja, </span><span class="a-mot" data-c="82" data-n="6">soja, </span><span class="a-mot" data-c="88" data-n="8">piletina</span></div>
+<div class="section"><span class="a-mot" data-c="96" data-n="7">Uporaba</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="103" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="103" data-n="13">Zagrijavanje </span><span class="a-mot e" data-c="116" data-n="2">u </span><span class="a-mot e" data-c="118" data-n="12">mikrovalnoj </span><span class="a-mot e" data-c="130" data-n="8">pećnici </span><span class="a-mot" data-c="138" data-n="2">: </span><span class="a-mot" data-c="140" data-n="5">500W </span><span class="a-mot" data-c="145" data-n="2">2 </span><span class="a-mot" data-c="147" data-n="7">minute </span><span class="a-mot" data-c="154" data-n="3">30 </span><span class="a-mot" data-c="157" data-n="9">sekundi, </span><span class="a-mot" data-c="166" data-n="5">600W </span><span class="a-mot" data-c="171" data-n="2">2 </span><span class="a-mot" data-c="173" data-n="7">minute </span><span class="a-mot" data-c="180" data-n="3">00 </span><span class="a-mot" data-c="183" data-n="7">sekundi</span></span></div>
+<div class="section"><span class="a-mot" data-c="190" data-n="6">Mjere </span><span class="a-mot" data-c="196" data-n="6">opreza</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="202" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="202" data-n="11">Upozorenje </span><span class="a-mot" data-c="213" data-n="2">: </span><span class="a-mot" data-c="215" data-n="6">Nakon </span><span class="a-mot" data-c="221" data-n="13">zagrijavanja </span><span class="a-mot" data-c="234" data-n="9">proizvod </span><span class="a-mot" data-c="243" data-n="3">je </span><span class="a-mot" data-c="246" data-n="6">vruć, </span><span class="a-mot" data-c="252" data-n="7">pazite </span><span class="a-mot" data-c="259" data-n="3">da </span><span class="a-mot" data-c="262" data-n="3">se </span><span class="a-mot" data-c="265" data-n="3">ne </span><span class="a-mot" data-c="268" data-n="7">opečete</span></span></div>
+<div class="section"><span class="a-mot" data-c="275" data-n="6">Sastav</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="281" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="281" data-n="9">Sastojci </span><span class="a-mot" data-c="290" data-n="2">: </span><span class="a-mot" data-c="292" data-n="5">Riža </span><span class="a-mot" data-c="297" data-n="10">(domaća), </span><span class="a-mot" data-c="307" data-n="10">piletina, </span><span class="a-mot" data-c="317" data-n="5">soja </span><span class="a-mot" data-c="322" data-n="6">umak, </span><span class="a-mot" data-c="328" data-n="7">šećer, </span><span class="a-mot" data-c="335" data-n="7">mirin, </span><span class="a-mot" data-c="342" data-n="13">fermentirani </span><span class="a-mot" data-c="355" data-n="8">začini, </span><span class="a-mot" data-c="363" data-n="7">škrob, </span><span class="a-mot" data-c="370" data-n="7">biljno </span><span class="a-mot" data-c="377" data-n="6">ulje, </span><span class="a-mot" data-c="383" data-n="6">mladi </span><span class="a-mot" data-c="389" data-n="5">luk, </span><span class="a-mot" data-c="394" data-n="8">đumbir, </span><span class="a-mot" data-c="402" data-n="9">češnjak, </span><span class="a-mot" data-c="411" data-n="5">sol, </span><span class="a-mot" data-c="416" data-n="8">začini, </span><span class="a-mot" data-c="424" data-n="9">ekstrakt </span><span class="a-mot" data-c="433" data-n="8">kvasca, </span><span class="a-mot" data-c="441" data-n="12">zgušnjivači </span><span class="a-mot" data-c="453" data-n="11">(prerađeni </span><span class="a-mot" data-c="464" data-n="7">škrob, </span><span class="a-mot" data-c="471" data-n="10">ksantan), </span><span class="a-mot" data-c="481" data-n="7">začini </span><span class="a-mot" data-c="488" data-n="17">(aminokiseline), </span><span class="a-mot" data-c="505" data-n="8">karamel </span><span class="a-mot" data-c="513" data-n="6">boja, </span><span class="a-mot" data-c="519" data-n="10">regulator </span><span class="a-mot" data-c="529" data-n="2">pH</span></span></div>
+<div class="section"><span class="a-mot" data-c="531" data-n="7">Sadržaj</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="538" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="538" data-n="9">Količina </span><span class="a-mot" data-c="547" data-n="2">: </span><span class="a-mot" data-c="549" data-n="2">1 </span><span class="a-mot" data-c="551" data-n="5">obrok</span></span></div>
+<div class="section"><span class="a-mot" data-c="556" data-n="11">Vrijednosti</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="567" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="567" data-n="11">Energetska </span><span class="a-mot e" data-c="578" data-n="11">vrijednost </span><span class="a-mot" data-c="589" data-n="2">: </span><span class="a-mot" data-c="591" data-n="4">680 </span><span class="a-mot" data-c="595" data-n="4">kcal</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="599" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="599" data-n="13">Bjelančevine </span><span class="a-mot" data-c="612" data-n="2">: </span><span class="a-mot" data-c="614" data-n="5">28.4 </span><span class="a-mot" data-c="619" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="620" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="620" data-n="6">Masti </span><span class="a-mot" data-c="626" data-n="2">: </span><span class="a-mot" data-c="628" data-n="5">22.1 </span><span class="a-mot" data-c="633" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="634" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="634" data-n="15">Ugljikohidrati </span><span class="a-mot" data-c="649" data-n="2">: </span><span class="a-mot" data-c="651" data-n="5">88.7 </span><span class="a-mot" data-c="656" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="657" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="657" data-n="7">Šećeri </span><span class="a-mot" data-c="664" data-n="2">: </span><span class="a-mot" data-c="666" data-n="5">84.1 </span><span class="a-mot" data-c="671" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="672" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="672" data-n="10">Dijetalna </span><span class="a-mot e" data-c="682" data-n="7">vlakna </span><span class="a-mot" data-c="689" data-n="2">: </span><span class="a-mot" data-c="691" data-n="4">4.6 </span><span class="a-mot" data-c="695" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="696" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="696" data-n="11">Ekvivalent </span><span class="a-mot e" data-c="707" data-n="5">soli </span><span class="a-mot" data-c="712" data-n="2">: </span><span class="a-mot" data-c="714" data-n="4">2.8 </span><span class="a-mot" data-c="718" data-n="1">g</span></span></div>
+<div class="section"><span class="a-mot" data-c="719" data-n="11">Pojedinosti</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="730" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="730" data-n="4">Rok </span><span class="a-mot e" data-c="734" data-n="9">trajanja </span><span class="a-mot" data-c="743" data-n="2">: </span><span class="a-mot" data-c="745" data-n="4">12. </span><span class="a-mot" data-c="749" data-n="3">5. </span><span class="a-mot" data-c="752" data-n="6">2024. </span><span class="a-mot" data-c="758" data-n="5">23:00</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="763" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="763" data-n="6">Upute </span><span class="a-mot e" data-c="769" data-n="3">za </span><span class="a-mot e" data-c="772" data-n="8">čuvanje </span><span class="a-mot" data-c="780" data-n="2">: </span><span class="a-mot" data-c="782" data-n="7">Čuvati </span><span class="a-mot" data-c="789" data-n="6">dalje </span><span class="a-mot" data-c="795" data-n="3">od </span><span class="a-mot" data-c="798" data-n="8">izravne </span><span class="a-mot" data-c="806" data-n="8">sunčeve </span><span class="a-mot" data-c="814" data-n="12">svjetlosti, </span><span class="a-mot" data-c="826" data-n="7">visoke </span><span class="a-mot" data-c="833" data-n="12">temperature </span><span class="a-mot" data-c="845" data-n="2">i </span><span class="a-mot" data-c="847" data-n="5">vlage</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="852" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="852" data-n="11">Proizvođač </span><span class="a-mot" data-c="863" data-n="2">: </span><span class="a-mot" data-c="865" data-n="6">Smile </span><span class="a-mot" data-c="871" data-n="6">Foods </span><span class="a-mot" data-c="877" data-n="5">Co., </span><span class="a-mot" data-c="882" data-n="6">Ltd., </span><span class="a-mot" data-c="888" data-n="4">8-8 </span><span class="a-mot" data-c="892" data-n="10">Nibancho, </span><span class="a-mot" data-c="902" data-n="12">Chiyoda-ku, </span><span class="a-mot" data-c="914" data-n="5">Tokio</span></span></div>
+</div><div class="barre" style=""><div class="rond"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></div><img class="vignette" src="../../img/produit.jpg" alt=""/><div class="rond"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1C1C1E"><circle cx="4.5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19.5" cy="12" r="2"/></svg></div></div><div class="mention" style="background:#FFFFFF">Prevedeno AI-jem — može sadržavati pogreške</div><div class="a-etat" dir="ltr" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#1C1C1E;z-index:20">
+<div style="position:absolute;top:11px;left:133.5px;width:126px;height:37px;border-radius:19px;background:#000"></div>
+<div style="position:absolute;top:0;left:52px;height:54px;display:flex;align-items:center;font-size:17px;font-weight:600">9:41</div>
+<div style="position:absolute;top:0;right:30px;height:54px;display:flex;align-items:center;gap:6px">
+<svg fill="#1C1C1E" height="12" viewBox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
+<svg fill="#1C1C1E" height="12" viewBox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
+<svg fill="#1C1C1E" height="13" viewBox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#1C1C1E" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
+</div></div>
+<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#1C1C1E;z-index:20"></div>
+</div><script>
+(function () {
+  const Q = s => [...document.querySelectorAll(s)];
+  const V = 520, F = 22;
+  const cells = Q('.a-cell'), fades = Q('.a-fade'), mots = Q('.a-mot'), tete = mots.filter(m => m.dataset.c != null),
+        libres = mots.filter(m => m.dataset.c == null), montes = Q('.a-monte,.a-voile');
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let minuteurs = [], boucle = null;
+  const plus = (el, d) => minuteurs.push(setTimeout(() => el.classList.add('on'), d));
+  const sec = (els, f) => { els.forEach(el => el.style.transition = 'none'); f(); document.body.offsetWidth; els.forEach(el => el.style.transition = ''); };
+  // AU REPOS : l'état final des feuilles (montées), les cellules et le texte en fantômes.
+  function reset() {
+    minuteurs.forEach(clearTimeout); minuteurs = [];
+    if (boucle) cancelAnimationFrame(boucle); boucle = null;
+    sec([...cells, ...fades, ...mots, ...montes], () => { [...cells, ...fades, ...mots].forEach(el => el.classList.remove('on')); montes.forEach(el => el.classList.remove('bas')); });
+  }
+  function jouer() {
+    reset();
+    if (calme) { [...cells, ...fades, ...mots].forEach(el => el.classList.add('on')); return; }
+    let t = 250;
+    if (montes.length) {
+      // la feuille repart d'en bas, puis monte (CarteSocle : ressort 0,3 / 0,9 ; feuille d'iOS)
+      sec(montes, () => montes.forEach(el => el.classList.add('bas')));
+      minuteurs.push(setTimeout(() => montes.forEach(el => el.classList.remove('bas')), 200));
+      t += 450;
+    }
+    cells.forEach((el, i) => plus(el, t + i * 90));
+    t += cells.length * 90;
+    libres.forEach((el, i) => plus(el, t + i * 160));
+    t += libres.length * 160;
+    fades.forEach((el, i) => plus(el, t + i * 300));
+    if (tete.length) {
+      // la tête d'écriture de TexteQuiCoule : chaque mot s'allume quand elle l'atteint, en fondu sur sa longueur + 22
+      const vus = tete.filter(el => el.getBoundingClientRect().top < innerHeight);
+      tete.filter(el => !vus.includes(el)).forEach(el => el.classList.add('on'));
+      vus.forEach(el => { if (!el.classList.contains('puce-rond')) el.style.transitionDuration = ((+el.dataset.n + F) / V).toFixed(3) + 's'; });
+      let i = 0; const t0 = performance.now() + 250;
+      const pas = now => {
+        const h = (now - t0) / 1000 * V;
+        while (i < vus.length && +vus[i].dataset.c <= h) vus[i++].classList.add('on');
+        boucle = i < vus.length ? requestAnimationFrame(pas) : null;
+      };
+      boucle = requestAnimationFrame(pas);
+    }
+  }
+  addEventListener('message', e => { if (e.data === 'jouer') jouer(); if (e.data === 'reset') reset(); });
+  parent.postMessage({pret: location.pathname}, '*');
+})();
+</script></body></html>

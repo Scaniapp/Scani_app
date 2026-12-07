@@ -1,0 +1,90 @@
+{
+ "ms": 3283,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Oro kondicionieriaus nuotolinio valdymo pultas",
+  "commandes": [
+   {
+    "o": "冷房",
+    "t": "vėsinimo režimas"
+   },
+   {
+    "o": "27°C",
+    "t": "temperatūros rodmuo"
+   },
+   {
+    "o": "風量",
+    "t": "oro srauto stiprumas"
+   },
+   {
+    "o": "風向",
+    "t": "oro srauto kryptis"
+   },
+   {
+    "o": "12:00",
+    "t": "laikrodžio rodmuo"
+   },
+   {
+    "o": "運転/停止",
+    "t": "įjungimas ir išjungimas"
+   },
+   {
+    "o": "暖房",
+    "t": "šildymo režimas"
+   },
+   {
+    "o": "除湿",
+    "t": "oro sausinimo režimas"
+   },
+   {
+    "o": "送風",
+    "t": "ventiliatoriaus režimas"
+   },
+   {
+    "o": "温度",
+    "t": "temperatūros nustatymas"
+   },
+   {
+    "o": "スイング",
+    "t": "oro srauto svyravimas"
+   },
+   {
+    "o": "タイマー",
+    "t": "laikmačio nustatymas"
+   },
+   {
+    "o": "入タイマー",
+    "t": "įjungimo laikmatis"
+   },
+   {
+    "o": "切タイマー",
+    "t": "išjungimo laikmatis"
+   },
+   {
+    "o": "取消",
+    "t": "atšaukimas"
+   },
+   {
+    "o": "メニュー",
+    "t": "meniu pasirinkimas"
+   },
+   {
+    "o": "快適",
+    "t": "komforto režimas"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "vidinis valymas palaikius 2 sekundes"
+   }
+  ],
+  "notes": [
+   "Palaikykite mygtuką 2 sekundes vidiniam valymui atlikti."
+  ]
+ },
+ "yen": 0.213,
+ "depense": 39.54,
+ "jetons2": [
+  174,
+  588
+ ]
+}

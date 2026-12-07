@@ -1,0 +1,45 @@
+{
+ "ms": 3274,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Parkeringsförbud och regler",
+  "sections": [
+   {
+    "t": "Förbud och konsekvenser",
+    "l": [
+     "Området har parkeringsförbud.",
+     "Olovlig parkering leder till böter.",
+     "Fordon kan flyttas med bärgningsbil."
+    ]
+   },
+   {
+    "t": "Tider för förbud",
+    "l": [
+     "Tid: 8:00 - 20:00",
+     "Gäller ej: Söndagar och helgdagar"
+    ]
+   },
+   {
+    "t": "Tillåtna fordon",
+    "l": [
+     "Lastning och lossning: Max 30 minuter",
+     "Fordon med parkeringstillstånd för funktionsnedsatta: Kräver synligt märke",
+     "Taxi för av- och påstigning: Max 3 minuter"
+    ]
+   },
+   {
+    "t": "Kontaktuppgifter",
+    "l": [
+     "Myndighet: Osakas byggnadsbyrå, Nishi distrikts kontor",
+     "Telefon: 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.168,
+ "depense": 68.37,
+ "jetons2": [
+  254,
+  309
+ ]
+}

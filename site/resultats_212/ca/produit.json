@@ -1,0 +1,115 @@
+{
+ "ms": 4935,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Caixa de dinar de pollastre teriyaki a la brasa",
+  "allergenes": [
+   "blat",
+   "ou",
+   "soja",
+   "pollastre"
+  ],
+  "rubriques": [
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Ingredients",
+      "v": "arròs japonès, pollastre, salsa de soja, sucre, mirin, condiment fermentat, midó, oli vegetal, ceba tendra, gingebre, all, sal, espècies, extracte de llevat, espessidors (midó processat, xantana), condiments (aminoàcids), colorant caramel, regulador de pH"
+     }
+    ]
+   },
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Escalfament microones 500W",
+      "v": "2 minuts 30 segons"
+     },
+     {
+      "l": "Escalfament microones 600W",
+      "v": "2 minuts 00 segons"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Avís",
+      "v": "El producte estarà calent després d'escalfar-lo, aneu amb compte amb les cremades"
+     },
+     {
+      "l": "Conservació",
+      "v": "Eviteu la llum solar directa, les altes temperatures i la humitat"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Valor energètic",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Proteïnes",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Greixos",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Hidrats de carboni",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Sucres",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Fibra alimentària",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Sal",
+      "v": "2.8 g"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Quantitat",
+      "v": "1 ració"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Data de caducitat",
+      "v": "2024. 5. 12 23:00"
+     },
+     {
+      "l": "Fabricant",
+      "v": "Smile Foods Co., Ltd., Chiyoda-ku, Tòquio"
+     },
+     {
+      "l": "Codi de barres",
+      "v": "4 903711 112345"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.351,
+ "depense": 6.67,
+ "jetons2": [
+  443,
+  814
+ ]
+}

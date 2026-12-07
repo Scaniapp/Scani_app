@@ -1,0 +1,310 @@
+{
+ "ms": 7460,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Empfehlungen",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Sashimi-Platte des Tages",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Fisch-Carpaccio der Saison",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Gebratenes Wagyu-Rind",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Japanisches Omelett",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Tempura-Platte der Saison",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Frittiertes",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Frittiertes Hähnchen",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Frittierter Oktopus",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Frittierter Knorpel",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Pommes frites",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Frittierte Austern",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Frittierte Makrele",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Hähnchen-Tempura",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Frittierter Tofu",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Reis und Nudeln",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Meeresfrüchte-Reisschale",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Thunfisch-Reisschale",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Hähnchen-Ei-Reisschale",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Gegrillte Reisbällchen (2 Stück)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Reis mit Tee (Pflaume, Lachs, Dorschrogen)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Kalte Buchweizennudeln",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Warme Weizennudeln",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Gebratene Nudeln",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Vorspeisen",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Edamame",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Gekühlte Tomaten",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Geklopfte Gurken",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Süchtigmachender Kohl",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Hai-Knorpel mit Pflaume",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Eingelegter Leuchtkalmar",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Gekühlter Tofu",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Eingelegtes Gemüse",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Gegrilltes",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Gegrilltes Hähnchenschenkel mit Salz",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Hähnchenbällchen (Soße oder Salz)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Gegrilltes Rinder-Haramifleisch",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Gegrillte Makrele mit Salz",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Gegrillter Hokke-Fisch",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Getrockneter Tintenfisch",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Gegrillte Rochenflosse",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Shiitake-Pilze mit Butter",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Desserts",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Vanilleeis",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Matcha-Eis",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Schwarzes Sesam-Eis",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Warabi-Mochi",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Matcha-Warabi-Mochi",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Hausgemachter Pudding",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Getränke",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Bier vom Fass",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Flaschenbier",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Sake",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Shochu (Kartoffel oder Gerste)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Highball",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Zitronen-Sour",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Oolong-Tee mit Shochu",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Grüner Tee mit Shochu",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Alkoholfreie Getränke",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "yen": 0.659,
+ "depense": 10.98,
+ "jetons2": [
+  520,
+  1935
+ ]
+}

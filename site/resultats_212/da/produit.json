@@ -1,0 +1,111 @@
+{
+ "ms": 4486,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Grillet teriyaki kyllingebento",
+  "allergenes": [
+   "Hvede",
+   "Æg",
+   "Soja",
+   "Kylling"
+  ],
+  "rubriques": [
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Ingredienser",
+      "v": "Ris, kylling, sojasauce, sukker, mirin, fermenteret krydderi, stivelse, vegetabilsk olie, forårsløg, ingefær, hvidløg, salt, krydderier, gærekstrakt, fortykningsmiddel, krydderier, karamelfarve, pH-regulator"
+     }
+    ]
+   },
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Mikrobølgeovn 500W",
+      "v": "2 minutter 30 sekunder"
+     },
+     {
+      "l": "Mikrobølgeovn 600W",
+      "v": "2 minutter 00 sekunder"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Advarsel",
+      "v": "Vær forsigtig med forbrændinger, da produktet er varmt efter opvarmning"
+     },
+     {
+      "l": "Opbevaring",
+      "v": "Undgå direkte sollys, høj temperatur og høj luftfugtighed"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energi",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Protein",
+      "v": "28,4 g"
+     },
+     {
+      "l": "Fedt",
+      "v": "22,1 g"
+     },
+     {
+      "l": "Kulhydrater",
+      "v": "88,7 g"
+     },
+     {
+      "l": "Sukkerarter",
+      "v": "84,1 g"
+     },
+     {
+      "l": "Kostfibre",
+      "v": "4,6 g"
+     },
+     {
+      "l": "Salt",
+      "v": "2,8 g"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Indhold",
+      "v": "1 portion"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Udløbsdato",
+      "v": "2024. 5. 12 kl. 23:00"
+     },
+     {
+      "l": "Producent",
+      "v": "Smile Foods Co., Ltd., Chiyoda-ku, Tokyo"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.337,
+ "depense": 10.13,
+ "jetons2": [
+  443,
+  760
+ ]
+}

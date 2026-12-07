@@ -1,0 +1,83 @@
+{
+ "ms": 3109,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Controle remoto de ar-condicionado",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "Liga e desliga o aparelho"
+   },
+   {
+    "o": "冷房",
+    "t": "Modo de resfriamento"
+   },
+   {
+    "o": "暖房",
+    "t": "Modo de aquecimento"
+   },
+   {
+    "o": "除湿",
+    "t": "Modo de desumidificação"
+   },
+   {
+    "o": "送風",
+    "t": "Modo de ventilação"
+   },
+   {
+    "o": "温度",
+    "t": "Ajusta a temperatura"
+   },
+   {
+    "o": "風向",
+    "t": "Ajusta a direção do ar"
+   },
+   {
+    "o": "風量",
+    "t": "Ajusta a velocidade do vento"
+   },
+   {
+    "o": "スイング",
+    "t": "Movimenta a aleta de ar"
+   },
+   {
+    "o": "タイマー",
+    "t": "Configura o temporizador"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Programar horário para ligar"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Programar horário para desligar"
+   },
+   {
+    "o": "取消",
+    "t": "Cancela a configuração"
+   },
+   {
+    "o": "メニュー",
+    "t": "Abre o menu de opções"
+   },
+   {
+    "o": "快適",
+    "t": "Modo de conforto"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Limpeza interna ao pressionar por dois segundos"
+   }
+  ],
+  "notes": [
+   "O botão de limpeza interna requer manter pressionado por dois segundos",
+   "O visor indica a temperatura atual em graus Celsius e o horário"
+  ]
+ },
+ "yen": 0.197,
+ "depense": 58.57,
+ "jetons2": [
+  179,
+  521
+ ]
+}

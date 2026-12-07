@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"/>
+<style>
+html,body{margin:0;background:transparent!important;overflow:hidden}
+body{font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}
+svg{display:block;flex-shrink:0}
+.ecran{width:393px;height:852px;position:relative;overflow:hidden;background:#FFFFFF}
+/* la barre du haut des résultats : ✕ / vignette / … (y 59 → 103) */
+.barre{position:absolute;top:59px;left:0;right:0;height:44px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;z-index:6}
+.rond{width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.86);box-shadow:0 0 0 .5px rgba(0,0,0,.06),0 2px 10px rgba(0,0,0,.08)}
+.barre .rond:first-child{margin-inline-start:6px}
+.vignette{width:52px;height:52px;border-radius:13px;object-fit:cover;display:block;position:relative;z-index:6}
+.mention{position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:rgba(28,28,30,.65);white-space:nowrap;z-index:15}
+.pilule-place{position:absolute;left:0;right:0;display:flex;justify-content:center;z-index:8}
+.pilule{height:48px;padding:0 20px;border-radius:24px;background:#017293;color:#FFFFFF;display:flex;align-items:center;gap:6px;
+  font-size:15px;font-weight:600;white-space:nowrap;box-shadow:0 0 0 .5px rgba(255,255,255,.25) inset,0 4px 14px rgba(1,114,147,.25)}
+.pilule.calme{background:rgba(255,255,255,.9);color:#1C1C1E;box-shadow:0 0 0 .5px rgba(0,0,0,.08),0 3px 12px rgba(0,0,0,.10)}
+.pilule .pt{opacity:.6}
+.chiffres{font-variant-numeric:tabular-nums}
+.sans-etat .a-etat{visibility:hidden}
+/* ---- les animations (contrat du site) ---- */
+.a-cell,.a-fade{opacity:.18;transition:opacity .15s ease-out}
+.a-cell.on,.a-fade.on{opacity:1}
+.a-fade{transition-duration:.3s}
+.a-mot{opacity:.18;transition:opacity .3s ease-out}
+.a-mot[data-c]{transition:opacity .08s linear}
+.a-mot.on{opacity:1}
+.puce-rond.on{transition:none}
+.a-monte{transition:translate .5s cubic-bezier(.2,.9,.3,1)}
+.a-monte.bas{translate:0 105%}
+.a-voile{transition:opacity .3s ease-out}
+.a-voile.bas{opacity:0}
+@media (prefers-reduced-motion:reduce){.a-cell,.a-fade,.a-mot,.a-monte,.a-voile{transition:none!important}}
+
+.feuille{position:absolute;top:64px;left:0;right:0;bottom:0;background:#FFFFFF;border-radius:24px 24px 0 0;overflow:hidden}
+.poignee{position:absolute;top:5px;left:50%;margin-left:-18px;width:36px;height:5px;border-radius:2.5px;background:rgba(60,60,67,.3)}
+.l-liste{padding-top:24px}
+.l-titre{padding:0 36px 7px;font-size:13px;line-height:18px;color:rgba(60,60,67,.6);text-transform:uppercase}
+.l-groupe{margin:0 16px 24px}
+.l-rang{position:relative;min-height:44px;box-sizing:border-box;padding:8px 20px;display:flex;align-items:center;gap:12px}
+.l-rang:not(.derniere)::after{content:"";position:absolute;left:20px;right:0;bottom:0;height:.33px;background:rgba(60,60,67,.29)}
+.l-noms{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.l-endo{font-size:17px;line-height:22px;color:#000}
+.l-exo{font-size:15px;line-height:20px;color:rgba(60,60,67,.6)}
+</style></head>
+<body><div class="ecran" style="background:#000000">
+
+<div class="feuille a-monte">
+  <div class="poignee"></div>
+  <div class="l-liste"><div class="l-titre">SUGGÉRÉES</div><div class="l-groupe"><div class="l-rang"><div class="l-noms"><div class="l-endo">Français</div></div><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#017293" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 6.5"/></svg></div><div class="l-rang"><div class="l-noms"><div class="l-endo">日本語</div><div class="l-exo">Japonais</div></div></div><div class="l-rang"><div class="l-noms"><div class="l-endo">Español</div><div class="l-exo">Espagnol</div></div></div><div class="l-rang derniere"><div class="l-noms"><div class="l-endo">English</div><div class="l-exo">Anglais</div></div></div></div><div class="l-titre">TOUTES LES LANGUES</div><div class="l-groupe"><div class="l-rang"><div class="l-noms"><div class="l-endo">Deutsch</div><div class="l-exo">Allemand</div></div></div><div class="l-rang"><div class="l-noms"><div class="l-endo">English</div><div class="l-exo">Anglais</div></div></div><div class="l-rang"><div class="l-noms"><div class="l-endo">العربية</div><div class="l-exo">Arabe</div></div></div><div class="l-rang"><div class="l-noms"><div class="l-endo">বাংলা</div><div class="l-exo">Bengali</div></div></div><div class="l-rang"><div class="l-noms"><div class="l-endo">မြန်မာ</div><div class="l-exo">Birman</div></div></div><div class="l-rang"><div class="l-noms"><div class="l-endo">Български</div><div class="l-exo">Bulgare</div></div></div><div class="l-rang"><div class="l-noms"><div class="l-endo">Català</div><div class="l-exo">Catalan</div></div></div><div class="l-rang"><div class="l-noms"><div class="l-endo">简体中文</div><div class="l-exo">Chinois simplifié</div></div></div><div class="l-rang"><div class="l-noms"><div class="l-endo">繁體中文</div><div class="l-exo">Chinois traditionnel</div></div></div><div class="l-rang"><div class="l-noms"><div class="l-endo">한국어</div><div class="l-exo">Coréen</div></div></div><div class="l-rang"><div class="l-noms"><div class="l-endo">Hrvatski</div><div class="l-exo">Croate</div></div></div><div class="l-rang derniere"><div class="l-noms"><div class="l-endo">Dansk</div><div class="l-exo">Danois</div></div></div></div></div>
+</div><div class="a-etat" dir="ltr" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#FFFFFF;z-index:20">
+<div style="position:absolute;top:11px;left:133.5px;width:126px;height:37px;border-radius:19px;background:#000"></div>
+<div style="position:absolute;top:0;left:52px;height:54px;display:flex;align-items:center;font-size:17px;font-weight:600">9:41</div>
+<div style="position:absolute;top:0;right:30px;height:54px;display:flex;align-items:center;gap:6px">
+<svg fill="#FFFFFF" height="12" viewBox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
+<svg fill="#FFFFFF" height="12" viewBox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
+<svg fill="#FFFFFF" height="13" viewBox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#FFFFFF" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
+</div></div>
+<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#FFFFFF;z-index:20"></div>
+</div><script>
+(function () {
+  const Q = s => [...document.querySelectorAll(s)];
+  const V = 520, F = 22;
+  const cells = Q('.a-cell'), fades = Q('.a-fade'), mots = Q('.a-mot'), tete = mots.filter(m => m.dataset.c != null),
+        libres = mots.filter(m => m.dataset.c == null), montes = Q('.a-monte,.a-voile');
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let minuteurs = [], boucle = null;
+  const plus = (el, d) => minuteurs.push(setTimeout(() => el.classList.add('on'), d));
+  const sec = (els, f) => { els.forEach(el => el.style.transition = 'none'); f(); document.body.offsetWidth; els.forEach(el => el.style.transition = ''); };
+  // AU REPOS : l'état final des feuilles (montées), les cellules et le texte en fantômes.
+  function reset() {
+    minuteurs.forEach(clearTimeout); minuteurs = [];
+    if (boucle) cancelAnimationFrame(boucle); boucle = null;
+    sec([...cells, ...fades, ...mots, ...montes], () => { [...cells, ...fades, ...mots].forEach(el => el.classList.remove('on')); montes.forEach(el => el.classList.remove('bas')); });
+  }
+  function jouer() {
+    reset();
+    if (calme) { [...cells, ...fades, ...mots].forEach(el => el.classList.add('on')); return; }
+    let t = 250;
+    if (montes.length) {
+      // la feuille repart d'en bas, puis monte (CarteSocle : ressort 0,3 / 0,9 ; feuille d'iOS)
+      sec(montes, () => montes.forEach(el => el.classList.add('bas')));
+      minuteurs.push(setTimeout(() => montes.forEach(el => el.classList.remove('bas')), 200));
+      t += 450;
+    }
+    cells.forEach((el, i) => plus(el, t + i * 90));
+    t += cells.length * 90;
+    libres.forEach((el, i) => plus(el, t + i * 160));
+    t += libres.length * 160;
+    fades.forEach((el, i) => plus(el, t + i * 300));
+    if (tete.length) {
+      // la tête d'écriture de TexteQuiCoule : chaque mot s'allume quand elle l'atteint, en fondu sur sa longueur + 22
+      const vus = tete.filter(el => el.getBoundingClientRect().top < innerHeight);
+      tete.filter(el => !vus.includes(el)).forEach(el => el.classList.add('on'));
+      vus.forEach(el => { if (!el.classList.contains('puce-rond')) el.style.transitionDuration = ((+el.dataset.n + F) / V).toFixed(3) + 's'; });
+      let i = 0; const t0 = performance.now() + 250;
+      const pas = now => {
+        const h = (now - t0) / 1000 * V;
+        while (i < vus.length && +vus[i].dataset.c <= h) vus[i++].classList.add('on');
+        boucle = i < vus.length ? requestAnimationFrame(pas) : null;
+      };
+      boucle = requestAnimationFrame(pas);
+    }
+  }
+  addEventListener('message', e => { if (e.data === 'jouer') jouer(); if (e.data === 'reset') reset(); });
+  parent.postMessage({pret: location.pathname}, '*');
+})();
+</script></body></html>

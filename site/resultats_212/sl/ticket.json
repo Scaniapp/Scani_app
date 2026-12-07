@@ -1,0 +1,115 @@
+{
+ "ms": 4429,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "zeleni čaj 500ml",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "zeleni čaj 500ml",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "zeleni čaj 500ml",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "rižev trikotnik z lososom",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "rižev trikotnik z lososom",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "rižev trikotnik s tuno in majonezo",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "ocvrt piščanec",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "jajčni sendvič",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "piščančja solata",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "instant juha z rezanci",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "slani čips",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "jogurt",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "jogurt",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "banana",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "6 jajc",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "mleko 1L",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "ledena kava brez sladkorja",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "žvečilni gumi z meto",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "velika nakupovalna vrečka",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "Plačano z gotovino",
+   "Vračilo 347 jenov",
+   "Uporabljena kartica zvestobe"
+  ]
+ },
+ "yen": 0.356,
+ "depense": 66.48,
+ "jetons2": [
+  351,
+  869
+ ]
+}

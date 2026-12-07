@@ -1,0 +1,44 @@
+{
+ "ms": 4025,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Zákaz parkování",
+  "sections": [
+   {
+    "t": "Pravidla zákazu",
+    "l": [
+     "Zde je zakázáno parkovat.",
+     "Nelegální parkování vede k pokutě nebo odtažení vozidla."
+    ]
+   },
+   {
+    "t": "Časové omezení",
+    "l": [
+     "8:00 – 20:00",
+     "Kromě nedělí a svátků"
+    ]
+   },
+   {
+    "t": "Povolená vozidla",
+    "l": [
+     "Nákladní vozidla při nakládce a vykládce do 30 minut",
+     "Vozidla s povolením pro osoby se zdravotním postižením a viditelným označením",
+     "Taxi pro nástup a výstup cestujících do 3 minut"
+    ]
+   },
+   {
+    "t": "Kontakt",
+    "l": [
+     "Stavební úřad města Ósaka, pobočka Nishi",
+     "Telefon 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.166,
+ "depense": 8.08,
+ "jetons2": [
+  254,
+  297
+ ]
+}

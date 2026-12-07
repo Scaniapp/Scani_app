@@ -1,0 +1,83 @@
+{
+ "ms": 3328,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "klima uređaj",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "uključivanje i isključivanje uređaja"
+   },
+   {
+    "o": "冷房",
+    "t": "hlađenje prostora"
+   },
+   {
+    "o": "暖房",
+    "t": "grijanje prostora"
+   },
+   {
+    "o": "除湿",
+    "t": "odvlaživanje zraka"
+   },
+   {
+    "o": "送風",
+    "t": "ventilacija bez hlađenja"
+   },
+   {
+    "o": "温度",
+    "t": "podešavanje željene temperature"
+   },
+   {
+    "o": "風向",
+    "t": "usmjeravanje strujanja zraka"
+   },
+   {
+    "o": "風量",
+    "t": "podešavanje brzine ventilatora"
+   },
+   {
+    "o": "スイング",
+    "t": "automatsko pomicanje krilaca"
+   },
+   {
+    "o": "タイマー",
+    "t": "postavke vremenskog uključivanja"
+   },
+   {
+    "o": "入タイマー",
+    "t": "vrijeme automatskog paljenja"
+   },
+   {
+    "o": "切タイマー",
+    "t": "vrijeme automatskog gašenja"
+   },
+   {
+    "o": "取消",
+    "t": "poništavanje odabranih postavki"
+   },
+   {
+    "o": "メニュー",
+    "t": "izbornik dodatnih opcija"
+   },
+   {
+    "o": "快適",
+    "t": "automatski ugodan način rada"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "čišćenje unutrašnjosti uređaja dugim pritiskom"
+   }
+  ],
+  "notes": [
+   "Funkcija čišćenja zahtijeva držanje tipke dvije sekunde.",
+   "Uređaj prikazuje trenutnu temperaturu i postavke na zaslonu."
+  ]
+ },
+ "yen": 0.206,
+ "depense": 25.78,
+ "jetons2": [
+  174,
+  561
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "ms": 4306,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "vihreä tee",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "vihreä tee",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "vihreä tee",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "lohiriisipallo",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "lohiriisipallo",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "tonnikalariisipallo",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "paistettu kana",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "kananmunavoileipä",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "kanasalaatti",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "nuudelikeitto",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "perunalastut",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "jogurtti",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "jogurtti",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "banaani",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "kananmunia",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "maito",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "jääkahvi",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "purukumi",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "muovikassi",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "Kanta-asiakaskortti T1234567890123 käytetty",
+   "Maksettu käteisellä 4000 jeniä, vaihtoraha 347 jeniä"
+  ]
+ },
+ "yen": 0.35,
+ "depense": 16.52,
+ "jetons2": [
+  351,
+  842
+ ]
+}

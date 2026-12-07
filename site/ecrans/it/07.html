@@ -1,79 +1,127 @@
 <!DOCTYPE html>
 <html lang="it"><head><meta charset="utf-8"/>
-<style>body{margin:0;font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}svg{display:block}
-.ligne{font-family:-apple-system,"SF Pro Display",system-ui,sans-serif;font-size:40px;font-weight:800;letter-spacing:-1px;line-height:1.08;white-space:nowrap;overflow:hidden}</style><style>
-html,body{background:transparent!important;overflow:hidden}
-.a-cell{opacity:.18;translate:0 8px;transition:opacity .3s ease-out,translate .3s ease-out}
-.a-cell.on{opacity:1;translate:0 0}
-.a-fade{opacity:.18;transition:opacity .35s ease-out}
-.a-fade.on{opacity:1}
-/* la phrase au serveur : chaque morceau devient net, au rythme des cellules (pas de translate sur du texte en ligne) */
-.a-mot{opacity:.18;filter:blur(6px);transition:opacity .45s cubic-bezier(.2,.8,.2,1),filter .45s cubic-bezier(.2,.8,.2,1)}
-.a-mot.on{opacity:1;filter:blur(0)}
-/* dans le bloc restaurant, la coque porte une barre d'état fixe : celle de l'écran s'efface */
+<style>
+html,body{margin:0;background:transparent!important;overflow:hidden}
+body{font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}
+svg{display:block;flex-shrink:0}
+.ecran{width:393px;height:852px;position:relative;overflow:hidden;background:#FFFFFF}
+/* la barre du haut des résultats : ✕ / vignette / … (y 59 → 103) */
+.barre{position:absolute;top:59px;left:0;right:0;height:44px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;z-index:6}
+.rond{width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.86);box-shadow:0 0 0 .5px rgba(0,0,0,.06),0 2px 10px rgba(0,0,0,.08)}
+.barre .rond:first-child{margin-inline-start:6px}
+.vignette{width:52px;height:52px;border-radius:13px;object-fit:cover;display:block;position:relative;z-index:6}
+.mention{position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:rgba(28,28,30,.65);white-space:nowrap;z-index:15}
+.pilule-place{position:absolute;left:0;right:0;display:flex;justify-content:center;z-index:8}
+.pilule{height:48px;padding:0 20px;border-radius:24px;background:#017293;color:#FFFFFF;display:flex;align-items:center;gap:6px;
+  font-size:15px;font-weight:600;white-space:nowrap;box-shadow:0 0 0 .5px rgba(255,255,255,.25) inset,0 4px 14px rgba(1,114,147,.25)}
+.pilule.calme{background:rgba(255,255,255,.9);color:#1C1C1E;box-shadow:0 0 0 .5px rgba(0,0,0,.08),0 3px 12px rgba(0,0,0,.10)}
+.pilule .pt{opacity:.6}
+.chiffres{font-variant-numeric:tabular-nums}
 .sans-etat .a-etat{visibility:hidden}
-.a-voile{opacity:0;transition:opacity .4s ease-out}
-.a-voile.on{opacity:1}
-.a-sheet{translate:0 105%;transition:translate .5s cubic-bezier(.2,.9,.3,1)}
-.a-sheet.on{translate:0 0}
-@media (prefers-reduced-motion:reduce){.a-cell,.a-mot,.a-fade,.a-voile,.a-sheet{transition:none!important}.a-shutter{animation:none}}
+/* ---- les animations (contrat du site) ---- */
+.a-cell,.a-fade{opacity:.18;transition:opacity .15s ease-out}
+.a-cell.on,.a-fade.on{opacity:1}
+.a-fade{transition-duration:.3s}
+.a-mot{opacity:.18;transition:opacity .3s ease-out}
+.a-mot[data-c]{transition:opacity .08s linear}
+.a-mot.on{opacity:1}
+.puce-rond.on{transition:none}
+.a-monte{transition:translate .5s cubic-bezier(.2,.9,.3,1)}
+.a-monte.bas{translate:0 105%}
+.a-voile{transition:opacity .3s ease-out}
+.a-voile.bas{opacity:0}
+@media (prefers-reduced-motion:reduce){.a-cell,.a-fade,.a-mot,.a-monte,.a-voile{transition:none!important}}
+
+.flux{position:absolute;top:129px;left:20px;right:20px;display:flex;flex-direction:column;align-items:stretch}
+.titre{font-size:26px;font-weight:700;line-height:31px;padding-bottom:10px}
+.alerte{font-size:17px;font-weight:600;line-height:20.3px;color:#B31721;padding-bottom:6px}
+.section{font-size:19px;font-weight:700;line-height:22.7px;padding:18px 0 6px}
+.paragraphe{font-size:17px;line-height:23.3px;padding:4px 0;margin:-1.5px 0}
+.puce{display:flex;gap:10px;font-size:17px;line-height:23.3px;padding:4px 0 4px 4px;margin:-1.5px 0}
+[dir=rtl] .puce{padding:4px 4px 4px 0}
+.puce-texte{flex:1;min-width:0}
+.a-mot.e{font-weight:600}
 </style></head>
-<body><div style="width:393px;height:852px;position:relative;overflow:hidden;background:#F8FBFC;">
-<div style="position:absolute;top:59px;left:8px;width:377px;height:44px">
-<div style="position:absolute;top:0;left:0;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><svg fill="none" height="22" stroke="#1C1C1E" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24" width="22"><path d="M6 6l12 12M18 6 6 18"></path></svg></div>
-<div style="position:absolute;top:3px;left:134.5px;width:108px;height:38px;border-radius:19px;background:#E7E7E8">
-<div style="position:absolute;top:3px;left:3px;width:48px;height:32px;border-radius:16px;background:#F8FBFC;box-shadow:0 1px 2px rgba(0,0,0,.10)"></div>
-<div style="position:absolute;top:0;left:0;width:54px;height:38px;display:flex;align-items:center;justify-content:center"><svg fill="none" height="16" stroke="#1C1C1E" stroke-linecap="round" stroke-width="2.4" viewbox="0 0 24 24" width="16"><path d="M9 6h11M9 12h11M9 18h11"></path><circle cx="4" cy="6" fill="#1C1C1E" r="1.4" stroke="none"></circle><circle cx="4" cy="12" fill="#1C1C1E" r="1.4" stroke="none"></circle><circle cx="4" cy="18" fill="#1C1C1E" r="1.4" stroke="none"></circle></svg></div>
-<div style="position:absolute;top:0;left:54px;width:54px;height:38px;display:flex;align-items:center;justify-content:center"><svg fill="none" height="16" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="16"><rect height="15" rx="2.5" width="18" x="3" y="4.5"></rect><circle cx="8.5" cy="9.5" r="1.6"></circle><path d="m21 16-5-5-9 8.5"></path></svg></div>
-</div>
-<div style="position:absolute;top:0;right:0;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><svg fill="#1C1C1E" height="22" viewbox="0 0 24 24" width="22"><circle cx="5" cy="12" r="1.7"></circle><circle cx="12" cy="12" r="1.7"></circle><circle cx="19" cy="12" r="1.7"></circle></svg></div>
-</div><div style="position:absolute;top:103px;left:0;width:393px;height:44px;box-sizing:border-box;padding:0 16px;display:flex;align-items:center;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Bento di pollo teriyaki grigliato</div><div style="position:absolute;top:147px;left:0;width:393px;display:flex;flex-direction:column"><div class="a-cell" style="padding:8px 16px 4px 16px"><div style="background:#F2F2F6;border-radius:12px;padding:14px 12px;display:flex;align-items:flex-start;gap:8px"><svg height="14" style="margin-top:1.5px;flex-shrink:0" viewbox="0 0 24 24" width="14"><circle cx="12" cy="12" fill="rgba(28,28,30,0.65)" r="11"></circle><path d="M12 11v6" stroke="#F2F2F6" stroke-linecap="round" stroke-width="2.6"></path><circle cx="12" cy="7.3" fill="#F2F2F6" r="1.6"></circle></svg>
-<div style="flex-grow:1;min-width:0;font-size:13px;line-height:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Valore energetico: 680 kcal per confezione · Prodotto da Smile Foods Co., Ltd., Tokyo</div><svg fill="none" height="12" stroke="rgba(28,28,30,0.45)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" style="margin-top:3px;flex-shrink:0" viewbox="0 0 24 24" width="12"><path d="m6 9 6 6 6-6"></path></svg></div></div><div class="a-cell" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:12px">
-<div style="width:44px;height:44px;flex-shrink:0;border-radius:6px;background:#E7E7E8;display:flex;align-items:center;justify-content:center"><svg fill="none" height="19" stroke="#B31721" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="19"><path d="M10.3 4.3 2.6 17.6A2 2 0 0 0 4.3 20.6h15.4a2 2 0 0 0 1.7-3L13.7 4.3a2 2 0 0 0-3.4 0Z"></path><path d="M12 9.5v4M12 17h.01"></path></svg></div>
-<div style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:4px"><div style="font-size:15px;font-weight:600">Allergeni</div><div style="font-size:15px;line-height:20px;color:#B31721">Grano, Uova, Soia, Pollo</div></div>
-<div style="position:absolute;left:72px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:12px">
-<div style="width:44px;height:44px;flex-shrink:0;border-radius:6px;background:#E7E7E8;display:flex;align-items:center;justify-content:center"><svg fill="none" height="18" stroke="rgba(28,28,30,0.65)" stroke-linecap="round" stroke-width="2.2" viewbox="0 0 24 24" width="18"><path d="M9 6h11M9 12h11M9 18h11"></path><circle cx="4" cy="6" fill="rgba(28,28,30,0.65)" r="1.3" stroke="none"></circle><circle cx="4" cy="12" fill="rgba(28,28,30,0.65)" r="1.3" stroke="none"></circle><circle cx="4" cy="18" fill="rgba(28,28,30,0.65)" r="1.3" stroke="none"></circle></svg></div>
-<div style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:4px"><div style="font-size:15px;font-weight:600">Ingredienti</div><div style="font-size:15px;line-height:20px;color:rgba(28,28,30,.65)">Riso, Pollo, Salsa di soia, Zucchero, Mirin, Condimento fermentato, Amido, Olio vegetale, Cipollotto, Zenzero, Aglio, Sale, Spezie, Estratto di lievito</div></div>
-<div style="position:absolute;left:72px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:12px">
-<div style="width:44px;height:44px;flex-shrink:0;border-radius:6px;background:#E7E7E8;display:flex;align-items:center;justify-content:center"><svg fill="none" height="19" stroke="rgba(28,28,30,0.65)" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="19"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5.5M12 7.8h.01"></path></svg></div>
-<div style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:4px"><div style="font-size:15px;font-weight:600">Dettagli</div><div style="font-size:15px;line-height:20px;color:rgba(28,28,30,.65)">Peso: 1 porzione</div><div style="font-size:15px;line-height:20px;color:rgba(28,28,30,.65)">Riscaldare 2 minuti e 30 secondi a 500W o 2 minuti a 600W</div><div style="font-size:15px;line-height:20px;color:rgba(28,28,30,.65)">Conservare lontano da luce solare diretta, calore e umidità</div><div style="font-size:15px;line-height:20px;color:rgba(28,28,30,.65)">Scadenza: 12 maggio 2024, ore 23:00</div></div>
-<div style="position:absolute;left:72px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:12px">
-<div style="width:44px;height:44px;flex-shrink:0;border-radius:6px;background:#E7E7E8;display:flex;align-items:center;justify-content:center"><svg fill="none" height="19" stroke="rgba(28,28,30,0.65)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="19"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3Z"></path></svg></div>
-<div style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:4px"><div style="font-size:15px;font-weight:600">Consigli</div><div style="font-size:15px;line-height:20px;color:rgba(28,28,30,.65)">Fare attenzione a non scottarsi dopo il riscaldamento</div></div>
-<div style="position:absolute;left:72px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div></div><div class="a-etat" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#1C1C1E">
+<body><div class="ecran" style="background:#FFFFFF">
+<div class="flux">
+<div class="titre"><span class="a-mot" data-c="0" data-n="6">Bento </span><span class="a-mot" data-c="6" data-n="3">di </span><span class="a-mot" data-c="9" data-n="6">pollo </span><span class="a-mot" data-c="15" data-n="9">teriyaki </span><span class="a-mot" data-c="24" data-n="9">grigliato</span></div>
+<div class="alerte"><span class="a-mot" data-c="33" data-n="3">⚠︎ </span><span class="a-mot" data-c="36" data-n="10">Allergeni </span><span class="a-mot" data-c="46" data-n="2">: </span><span class="a-mot" data-c="48" data-n="7">Grano, </span><span class="a-mot" data-c="55" data-n="6">Uova, </span><span class="a-mot" data-c="61" data-n="6">Soia, </span><span class="a-mot" data-c="67" data-n="5">Pollo</span></div>
+<div class="section"><span class="a-mot" data-c="72" data-n="12">Composizione</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="84" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="84" data-n="12">Ingredienti </span><span class="a-mot" data-c="96" data-n="2">: </span><span class="a-mot" data-c="98" data-n="5">Riso </span><span class="a-mot" data-c="103" data-n="4">non </span><span class="a-mot" data-c="107" data-n="10">glutinoso </span><span class="a-mot" data-c="117" data-n="12">(Giappone), </span><span class="a-mot" data-c="129" data-n="7">pollo, </span><span class="a-mot" data-c="136" data-n="6">salsa </span><span class="a-mot" data-c="142" data-n="3">di </span><span class="a-mot" data-c="145" data-n="6">soia, </span><span class="a-mot" data-c="151" data-n="10">zucchero, </span><span class="a-mot" data-c="161" data-n="7">mirin, </span><span class="a-mot" data-c="168" data-n="11">condimento </span><span class="a-mot" data-c="179" data-n="12">fermentato, </span><span class="a-mot" data-c="191" data-n="7">amido, </span><span class="a-mot" data-c="198" data-n="5">olio </span><span class="a-mot" data-c="203" data-n="10">vegetale, </span><span class="a-mot" data-c="213" data-n="12">cipollotto, </span><span class="a-mot" data-c="225" data-n="9">zenzero, </span><span class="a-mot" data-c="234" data-n="7">aglio, </span><span class="a-mot" data-c="241" data-n="6">sale, </span><span class="a-mot" data-c="247" data-n="8">spezie, </span><span class="a-mot" data-c="255" data-n="9">estratto </span><span class="a-mot" data-c="264" data-n="3">di </span><span class="a-mot" data-c="267" data-n="9">lievito, </span><span class="a-mot" data-c="276" data-n="11">addensanti </span><span class="a-mot" data-c="287" data-n="7">(amido </span><span class="a-mot" data-c="294" data-n="10">lavorato, </span><span class="a-mot" data-c="304" data-n="6">gomma </span><span class="a-mot" data-c="310" data-n="3">di </span><span class="a-mot" data-c="313" data-n="10">xantano), </span><span class="a-mot" data-c="323" data-n="11">condimenti </span><span class="a-mot" data-c="334" data-n="14">(aminoacidi), </span><span class="a-mot" data-c="348" data-n="10">colorante </span><span class="a-mot" data-c="358" data-n="11">caramello, </span><span class="a-mot" data-c="369" data-n="11">regolatore </span><span class="a-mot" data-c="380" data-n="3">di </span><span class="a-mot" data-c="383" data-n="2">pH</span></span></div>
+<div class="section"><span class="a-mot" data-c="385" data-n="5">Modo </span><span class="a-mot" data-c="390" data-n="5">d&#x27;uso</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="395" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="395" data-n="14">Riscaldamento </span><span class="a-mot e" data-c="409" data-n="10">microonde </span><span class="a-mot e" data-c="419" data-n="5">500W </span><span class="a-mot" data-c="424" data-n="2">: </span><span class="a-mot" data-c="426" data-n="2">2 </span><span class="a-mot" data-c="428" data-n="7">minuti </span><span class="a-mot" data-c="435" data-n="3">30 </span><span class="a-mot" data-c="438" data-n="7">secondi</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="445" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="445" data-n="14">Riscaldamento </span><span class="a-mot e" data-c="459" data-n="10">microonde </span><span class="a-mot e" data-c="469" data-n="5">600W </span><span class="a-mot" data-c="474" data-n="2">: </span><span class="a-mot" data-c="476" data-n="2">2 </span><span class="a-mot" data-c="478" data-n="7">minuti </span><span class="a-mot" data-c="485" data-n="3">00 </span><span class="a-mot" data-c="488" data-n="7">secondi</span></span></div>
+<div class="section"><span class="a-mot" data-c="495" data-n="11">Precauzioni</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="506" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="506" data-n="11">Attenzione </span><span class="a-mot" data-c="517" data-n="2">: </span><span class="a-mot" data-c="519" data-n="3">Il </span><span class="a-mot" data-c="522" data-n="9">prodotto </span><span class="a-mot" data-c="531" data-n="2">è </span><span class="a-mot" data-c="533" data-n="6">caldo </span><span class="a-mot" data-c="539" data-n="5">dopo </span><span class="a-mot" data-c="544" data-n="3">il </span><span class="a-mot" data-c="547" data-n="15">riscaldamento, </span><span class="a-mot" data-c="562" data-n="5">fare </span><span class="a-mot" data-c="567" data-n="11">attenzione </span><span class="a-mot" data-c="578" data-n="5">alle </span><span class="a-mot" data-c="583" data-n="7">ustioni</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="590" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="590" data-n="14">Conservazione </span><span class="a-mot" data-c="604" data-n="2">: </span><span class="a-mot" data-c="606" data-n="8">Evitare </span><span class="a-mot" data-c="614" data-n="5">luce </span><span class="a-mot" data-c="619" data-n="7">solare </span><span class="a-mot" data-c="626" data-n="9">diretta, </span><span class="a-mot" data-c="635" data-n="5">alte </span><span class="a-mot" data-c="640" data-n="12">temperature </span><span class="a-mot" data-c="652" data-n="2">e </span><span class="a-mot" data-c="654" data-n="7">umidità</span></span></div>
+<div class="section"><span class="a-mot" data-c="661" data-n="6">Valori</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="667" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="667" data-n="8">Energia </span><span class="a-mot" data-c="675" data-n="2">: </span><span class="a-mot" data-c="677" data-n="4">680 </span><span class="a-mot" data-c="681" data-n="4">kcal</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="685" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="685" data-n="9">Proteine </span><span class="a-mot" data-c="694" data-n="2">: </span><span class="a-mot" data-c="696" data-n="5">28.4 </span><span class="a-mot" data-c="701" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="702" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="702" data-n="7">Grassi </span><span class="a-mot" data-c="709" data-n="2">: </span><span class="a-mot" data-c="711" data-n="5">22.1 </span><span class="a-mot" data-c="716" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="717" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="717" data-n="12">Carboidrati </span><span class="a-mot" data-c="729" data-n="2">: </span><span class="a-mot" data-c="731" data-n="5">88.7 </span><span class="a-mot" data-c="736" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="737" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="737" data-n="9">Zuccheri </span><span class="a-mot" data-c="746" data-n="2">: </span><span class="a-mot" data-c="748" data-n="5">84.1 </span><span class="a-mot" data-c="753" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="754" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="754" data-n="6">Fibre </span><span class="a-mot" data-c="760" data-n="2">: </span><span class="a-mot" data-c="762" data-n="4">4.6 </span><span class="a-mot" data-c="766" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="767" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="767" data-n="5">Sale </span><span class="a-mot" data-c="772" data-n="2">: </span><span class="a-mot" data-c="774" data-n="4">2.8 </span><span class="a-mot" data-c="778" data-n="1">g</span></span></div>
+<div class="section"><span class="a-mot" data-c="779" data-n="9">Contenuto</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="788" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="788" data-n="9">Quantità </span><span class="a-mot" data-c="797" data-n="2">: </span><span class="a-mot" data-c="799" data-n="2">1 </span><span class="a-mot" data-c="801" data-n="8">porzione</span></span></div>
+<div class="section"><span class="a-mot" data-c="809" data-n="8">Dettagli</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="817" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="817" data-n="9">Scadenza </span><span class="a-mot" data-c="826" data-n="2">: </span><span class="a-mot" data-c="828" data-n="3">12 </span><span class="a-mot" data-c="831" data-n="7">maggio </span><span class="a-mot" data-c="838" data-n="5">2024 </span><span class="a-mot" data-c="843" data-n="4">ore </span><span class="a-mot" data-c="847" data-n="5">23:00</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="852" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="852" data-n="11">Produttore </span><span class="a-mot" data-c="863" data-n="2">: </span><span class="a-mot" data-c="865" data-n="6">Smile </span><span class="a-mot" data-c="871" data-n="6">Foods </span><span class="a-mot" data-c="877" data-n="5">Co., </span><span class="a-mot" data-c="882" data-n="6">Ltd., </span><span class="a-mot" data-c="888" data-n="12">Chiyoda-ku, </span><span class="a-mot" data-c="900" data-n="5">Tokyo</span></span></div>
+</div><div class="barre" style=""><div class="rond"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></div><img class="vignette" src="../../img/produit.jpg" alt=""/><div class="rond"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1C1C1E"><circle cx="4.5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19.5" cy="12" r="2"/></svg></div></div><div class="mention" style="background:#FFFFFF">Tradotto da IA — potrebbero esserci errori</div><div class="a-etat" dir="ltr" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#1C1C1E;z-index:20">
 <div style="position:absolute;top:11px;left:133.5px;width:126px;height:37px;border-radius:19px;background:#000"></div>
 <div style="position:absolute;top:0;left:52px;height:54px;display:flex;align-items:center;font-size:17px;font-weight:600">9:41</div>
 <div style="position:absolute;top:0;right:30px;height:54px;display:flex;align-items:center;gap:6px">
-<svg fill="#1C1C1E" height="12" viewbox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
-<svg fill="#1C1C1E" height="12" viewbox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
-<svg fill="#1C1C1E" height="13" viewbox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#1C1C1E" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
+<svg fill="#1C1C1E" height="12" viewBox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
+<svg fill="#1C1C1E" height="12" viewBox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
+<svg fill="#1C1C1E" height="13" viewBox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#1C1C1E" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
 </div></div>
-<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#1C1C1E"></div>
+<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#1C1C1E;z-index:20"></div>
 </div><script>
 (function () {
   const Q = s => [...document.querySelectorAll(s)];
-  const tous = Q('.a-cell,.a-mot,.a-fade,.a-voile,.a-sheet');
+  const V = 520, F = 22;
+  const cells = Q('.a-cell'), fades = Q('.a-fade'), mots = Q('.a-mot'), tete = mots.filter(m => m.dataset.c != null),
+        libres = mots.filter(m => m.dataset.c == null), montes = Q('.a-monte,.a-voile');
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let minuteurs = [];
-  function montre(el, d) { minuteurs.push(setTimeout(() => el.classList.add('on'), d)); }
+  let minuteurs = [], boucle = null;
+  const plus = (el, d) => minuteurs.push(setTimeout(() => el.classList.add('on'), d));
+  const sec = (els, f) => { els.forEach(el => el.style.transition = 'none'); f(); document.body.offsetWidth; els.forEach(el => el.style.transition = ''); };
+  // AU REPOS : l'état final des feuilles (montées), les cellules et le texte en fantômes.
   function reset() {
     minuteurs.forEach(clearTimeout); minuteurs = [];
-    tous.forEach(el => { el.style.transition = 'none'; el.classList.remove('on'); });
-    document.body.offsetWidth;
-    tous.forEach(el => el.style.transition = '');
+    if (boucle) cancelAnimationFrame(boucle); boucle = null;
+    sec([...cells, ...fades, ...mots, ...montes], () => { [...cells, ...fades, ...mots].forEach(el => el.classList.remove('on')); montes.forEach(el => el.classList.remove('bas')); });
   }
   function jouer() {
     reset();
-    if (calme) { tous.forEach(el => el.classList.add('on')); return; }
+    if (calme) { [...cells, ...fades, ...mots].forEach(el => el.classList.add('on')); return; }
     let t = 250;
-    const avant = Q('.a-voile,.a-sheet');
-    avant.forEach(el => montre(el, 120));
-    if (avant.length) t += 380;
-    Q('.a-cell').forEach((el, i) => montre(el, t + i * 110));
-    t += Q('.a-cell').length * 110;
-    Q('.a-mot').forEach((el, i) => montre(el, t + i * 160));
-    t += Q('.a-mot').length * 160;
-    Q('.a-fade').forEach((el, i) => montre(el, t + i * 320));
+    if (montes.length) {
+      // la feuille repart d'en bas, puis monte (CarteSocle : ressort 0,3 / 0,9 ; feuille d'iOS)
+      sec(montes, () => montes.forEach(el => el.classList.add('bas')));
+      minuteurs.push(setTimeout(() => montes.forEach(el => el.classList.remove('bas')), 200));
+      t += 450;
+    }
+    cells.forEach((el, i) => plus(el, t + i * 90));
+    t += cells.length * 90;
+    libres.forEach((el, i) => plus(el, t + i * 160));
+    t += libres.length * 160;
+    fades.forEach((el, i) => plus(el, t + i * 300));
+    if (tete.length) {
+      // la tête d'écriture de TexteQuiCoule : chaque mot s'allume quand elle l'atteint, en fondu sur sa longueur + 22
+      const vus = tete.filter(el => el.getBoundingClientRect().top < innerHeight);
+      tete.filter(el => !vus.includes(el)).forEach(el => el.classList.add('on'));
+      vus.forEach(el => { if (!el.classList.contains('puce-rond')) el.style.transitionDuration = ((+el.dataset.n + F) / V).toFixed(3) + 's'; });
+      let i = 0; const t0 = performance.now() + 250;
+      const pas = now => {
+        const h = (now - t0) / 1000 * V;
+        while (i < vus.length && +vus[i].dataset.c <= h) vus[i++].classList.add('on');
+        boucle = i < vus.length ? requestAnimationFrame(pas) : null;
+      };
+      boucle = requestAnimationFrame(pas);
+    }
   }
   addEventListener('message', e => { if (e.data === 'jouer') jouer(); if (e.data === 'reset') reset(); });
   parent.postMessage({pret: location.pathname}, '*');

@@ -1,0 +1,111 @@
+{
+ "ms": 4842,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Bento di pollo teriyaki grigliato",
+  "allergenes": [
+   "Grano",
+   "Uova",
+   "Soia",
+   "Pollo"
+  ],
+  "rubriques": [
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Ingredienti",
+      "v": "Riso non glutinoso (Giappone), pollo, salsa di soia, zucchero, mirin, condimento fermentato, amido, olio vegetale, cipollotto, zenzero, aglio, sale, spezie, estratto di lievito, addensanti (amido lavorato, gomma di xantano), condimenti (aminoacidi), colorante caramello, regolatore di pH"
+     }
+    ]
+   },
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Riscaldamento microonde 500W",
+      "v": "2 minuti 30 secondi"
+     },
+     {
+      "l": "Riscaldamento microonde 600W",
+      "v": "2 minuti 00 secondi"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Attenzione",
+      "v": "Il prodotto è caldo dopo il riscaldamento, fare attenzione alle ustioni"
+     },
+     {
+      "l": "Conservazione",
+      "v": "Evitare luce solare diretta, alte temperature e umidità"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energia",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Proteine",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Grassi",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Carboidrati",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Zuccheri",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Fibre",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Sale",
+      "v": "2.8 g"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Quantità",
+      "v": "1 porzione"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Scadenza",
+      "v": "12 maggio 2024 ore 23:00"
+     },
+     {
+      "l": "Produttore",
+      "v": "Smile Foods Co., Ltd., Chiyoda-ku, Tokyo"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.336,
+ "depense": 30.69,
+ "jetons2": [
+  443,
+  756
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "ms": 2725,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Zabrana parkiranja",
+  "sections": [
+   {
+    "t": "Pravila parkiranja",
+    "l": [
+     "Parkiranje je zabranjeno.",
+     "Nepropisno parkirana vozila bit će uklonjena vučnom službom."
+    ]
+   },
+   {
+    "t": "Vrijeme zabrane",
+    "l": [
+     "08:00 - 20:00",
+     "Osim nedjeljom i praznicima"
+    ]
+   },
+   {
+    "t": "Dozvoljena vozila",
+    "l": [
+     "Vozila za utovar i istovar robe do 30 minuta",
+     "Vozila osoba s invaliditetom s istaknutom dozvolom",
+     "Taksiji za ukrcaj i iskrcaj putnika do 3 minute"
+    ]
+   },
+   {
+    "t": "Kontakt informacije",
+    "l": [
+     "Ured za građevinarstvo grada Osake",
+     "Ured za javne radove okruga Nishi",
+     "06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.165,
+ "depense": 25.23,
+ "jetons2": [
+  254,
+  293
+ ]
+}

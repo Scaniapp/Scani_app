@@ -1,0 +1,44 @@
+{
+ "ms": 2950,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Parkeringsforbudt skilt",
+  "sections": [
+   {
+    "t": "Regler for parkering",
+    "l": [
+     "Området har parkeringsforbud.",
+     "Ulovlig parkering kan føre til bøter eller at kjøretøyet blir tauet bort."
+    ]
+   },
+   {
+    "t": "Tidspunkter",
+    "l": [
+     "Forbudet gjelder fra 8:00 til 20:00.",
+     "Gjelder ikke søndager og helligdager."
+    ]
+   },
+   {
+    "t": "Tillatte kjøretøy",
+    "l": [
+     "Varelevering i inntil 30 minutter.",
+     "Kjøretøy med tillatelse for funksjonshemmede må vise merke.",
+     "Taxi for av- og påstigning i inntil 3 minutter."
+    ]
+   },
+   {
+    "t": "Kontaktinformasjon",
+    "l": [
+     "Osaka byggekontor, Nishi distrikt",
+     "Telefon 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.166,
+ "depense": 47.58,
+ "jetons2": [
+  260,
+  297
+ ]
+}

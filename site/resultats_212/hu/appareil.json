@@ -1,0 +1,83 @@
+{
+ "ms": 3530,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "légkondicionáló távirányító",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "készülék be- és kikapcsolása"
+   },
+   {
+    "o": "冷房",
+    "t": "hűtés üzemmód"
+   },
+   {
+    "o": "暖房",
+    "t": "fűtés üzemmód"
+   },
+   {
+    "o": "除湿",
+    "t": "párátlanítás üzemmód"
+   },
+   {
+    "o": "送風",
+    "t": "ventilátor üzemmód"
+   },
+   {
+    "o": "温度",
+    "t": "hőmérséklet beállítása"
+   },
+   {
+    "o": "風向",
+    "t": "levegő irányának állítása"
+   },
+   {
+    "o": "風量",
+    "t": "ventilátor sebességének állítása"
+   },
+   {
+    "o": "スイング",
+    "t": "légterelő mozgatása"
+   },
+   {
+    "o": "タイマー",
+    "t": "időzítő beállítása"
+   },
+   {
+    "o": "入タイマー",
+    "t": "bekapcsolás időzítése"
+   },
+   {
+    "o": "切タイマー",
+    "t": "kikapcsolás időzítése"
+   },
+   {
+    "o": "取消",
+    "t": "beállítás törlése"
+   },
+   {
+    "o": "メニュー",
+    "t": "menü megnyitása"
+   },
+   {
+    "o": "快適",
+    "t": "komfort üzemmód"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "belső tisztítás indítása két másodperces nyomva tartással"
+   }
+  ],
+  "notes": [
+   "a 27°C a kijelzőn az aktuális hőmérséklet beállítást mutatja",
+   "a 12:00 a pontos időt jelzi a kijelzőn"
+  ]
+ },
+ "yen": 0.209,
+ "depense": 27.51,
+ "jetons2": [
+  174,
+  571
+ ]
+}

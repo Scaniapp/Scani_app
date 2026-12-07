@@ -1,0 +1,115 @@
+{
+ "ms": 4485,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "te verd",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "te verd",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "te verd",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "bola d'arròs amb salmó",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "bola d'arròs amb salmó",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "bola d'arròs amb tonyina i maionesa",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "pollastre fregit",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "entrepà d'ou",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "amanida de pollastre",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "sopa de fideus instantània",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "patates xips amb sal",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "iogurt",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "iogurt",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "plàtan",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "ous",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "llet",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "cafè amb gel",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "xiclet de menta",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "bossa de plàstic",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "Pagament en efectiu",
+   "Canvi rebut: 347",
+   "Té una aplicació amb cupons"
+  ]
+ },
+ "yen": 0.348,
+ "depense": 6.16,
+ "jetons2": [
+  351,
+  837
+ ]
+}

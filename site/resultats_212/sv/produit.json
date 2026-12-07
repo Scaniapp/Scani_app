@@ -1,0 +1,111 @@
+{
+ "ms": 4598,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Grillad kyckling teriyaki matlåda",
+  "allergenes": [
+   "Vete",
+   "Ägg",
+   "Soja",
+   "Kyckling"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Mikrovågsugn 500W",
+      "v": "2 minuter 30 sekunder"
+     },
+     {
+      "l": "Mikrovågsugn 600W",
+      "v": "2 minuter 00 sekunder"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Varning",
+      "v": "Produkten är varm efter uppvärmning, var försiktig så att du inte bränner dig"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Ingredienser",
+      "v": "Ris, kyckling, soja, socker, mirin, fermenterad krydda, stärkelse, vegetabilisk olja, salladslök, ingefära, vitlök, salt, kryddor, jästextrakt, förtjockningsmedel, kryddor, färgämne, pH-regleringsmedel"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Innehåll",
+      "v": "1 portion"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Sista förbrukningsdag",
+      "v": "2024. 5. 12 kl. 23:00"
+     },
+     {
+      "l": "Förvaring",
+      "v": "Undvik direkt solljus, hög temperatur och hög luftfuktighet"
+     },
+     {
+      "l": "Tillverkare",
+      "v": "Smile Foods Co., Ltd., 8-8 Nibancho, Chiyoda-ku, Tokyo"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energi",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Protein",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Fett",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Kolhydrater",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Sockerarter",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Kostfiber",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Salt",
+      "v": "2.8 g"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.34,
+ "depense": 68.71,
+ "jetons2": [
+  443,
+  772
+ ]
+}

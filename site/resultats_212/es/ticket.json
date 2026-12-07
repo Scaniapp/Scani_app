@@ -1,0 +1,115 @@
+{
+ "ms": 4613,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "té verde",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "té verde",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "té verde",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "bola de arroz con salmón",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "bola de arroz con salmón",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "bola de arroz con atún y mayonesa",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "pollo frito",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "sándwich de huevo",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "ensalada de pollo",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "fideos instantáneos de soja",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "patatas fritas con sal",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "yogur",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "yogur",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "plátano",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "seis huevos",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "leche",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "café helado sin azúcar",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "chicle de menta",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "bolsa de plástico grande",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "Pago en efectivo",
+   "Cambio recibido 347",
+   "Cupón disponible en la aplicación"
+  ]
+ },
+ "yen": 0.344,
+ "depense": 14.81,
+ "jetons2": [
+  351,
+  818
+ ]
+}

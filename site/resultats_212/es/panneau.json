@@ -1,0 +1,44 @@
+{
+ "ms": 3136,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Prohibición de estacionar",
+  "sections": [
+   {
+    "t": "Reglas generales",
+    "l": [
+     "Prohibido estacionar en esta zona.",
+     "Los vehículos mal estacionados serán multados o retirados con grúa."
+    ]
+   },
+   {
+    "t": "Horario restringido",
+    "l": [
+     "8:00 a 20:00",
+     "Excepto domingos y días festivos"
+    ]
+   },
+   {
+    "t": "Excepciones permitidas",
+    "l": [
+     "Carga y descarga de mercancías (máximo 30 minutos)",
+     "Vehículos con permiso para personas con discapacidad (deben mostrar distintivo)",
+     "Taxis para subir o bajar pasajeros (máximo 3 minutos)"
+    ]
+   },
+   {
+    "t": "Contacto oficial",
+    "l": [
+     "Oficina de Obras Públicas del Distrito Nishi",
+     "TEL 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.159,
+ "depense": 14.97,
+ "jetons2": [
+  254,
+  271
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "ms": 4737,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "grøn te",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "grøn te",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "grøn te",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "risbolle med laks",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "risbolle med laks",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "risbolle med tun og mayo",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "stegt kylling",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "æg-sandwich",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "kyllingesalat",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "kopnudler med sojasovs",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "kartoffelchips med salt",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "yoghurt",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "yoghurt",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "banan",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "6 æg",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "mælk",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "is-kaffe uden sukker",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "tyggegummi med mynte",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "bærepose",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "Betalt kontant",
+   "Medlem af loyalitetsprogram"
+  ]
+ },
+ "yen": 0.342,
+ "depense": 9.62,
+ "jetons2": [
+  351,
+  810
+ ]
+}

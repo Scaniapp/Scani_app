@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="kk"><head><meta charset="utf-8"/>
+<style>
+html,body{margin:0;background:transparent!important;overflow:hidden}
+body{font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}
+svg{display:block;flex-shrink:0}
+.ecran{width:393px;height:852px;position:relative;overflow:hidden;background:#FFFFFF}
+/* la barre du haut des résultats : ✕ / vignette / … (y 59 → 103) */
+.barre{position:absolute;top:59px;left:0;right:0;height:44px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;z-index:6}
+.rond{width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.86);box-shadow:0 0 0 .5px rgba(0,0,0,.06),0 2px 10px rgba(0,0,0,.08)}
+.barre .rond:first-child{margin-inline-start:6px}
+.vignette{width:52px;height:52px;border-radius:13px;object-fit:cover;display:block;position:relative;z-index:6}
+.mention{position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:rgba(28,28,30,.65);white-space:nowrap;z-index:15}
+.pilule-place{position:absolute;left:0;right:0;display:flex;justify-content:center;z-index:8}
+.pilule{height:48px;padding:0 20px;border-radius:24px;background:#017293;color:#FFFFFF;display:flex;align-items:center;gap:6px;
+  font-size:15px;font-weight:600;white-space:nowrap;box-shadow:0 0 0 .5px rgba(255,255,255,.25) inset,0 4px 14px rgba(1,114,147,.25)}
+.pilule.calme{background:rgba(255,255,255,.9);color:#1C1C1E;box-shadow:0 0 0 .5px rgba(0,0,0,.08),0 3px 12px rgba(0,0,0,.10)}
+.pilule .pt{opacity:.6}
+.chiffres{font-variant-numeric:tabular-nums}
+.sans-etat .a-etat{visibility:hidden}
+/* ---- les animations (contrat du site) ---- */
+.a-cell,.a-fade{opacity:.18;transition:opacity .15s ease-out}
+.a-cell.on,.a-fade.on{opacity:1}
+.a-fade{transition-duration:.3s}
+.a-mot{opacity:.18;transition:opacity .3s ease-out}
+.a-mot[data-c]{transition:opacity .08s linear}
+.a-mot.on{opacity:1}
+.puce-rond.on{transition:none}
+.a-monte{transition:translate .5s cubic-bezier(.2,.9,.3,1)}
+.a-monte.bas{translate:0 105%}
+.a-voile{transition:opacity .3s ease-out}
+.a-voile.bas{opacity:0}
+@media (prefers-reduced-motion:reduce){.a-cell,.a-fade,.a-mot,.a-monte,.a-voile{transition:none!important}}
+
+.flux{position:absolute;top:129px;left:20px;right:20px;display:flex;flex-direction:column;align-items:stretch}
+.titre{font-size:26px;font-weight:700;line-height:31px;padding-bottom:10px}
+.alerte{font-size:17px;font-weight:600;line-height:20.3px;color:#B31721;padding-bottom:6px}
+.section{font-size:19px;font-weight:700;line-height:22.7px;padding:18px 0 6px}
+.paragraphe{font-size:17px;line-height:23.3px;padding:4px 0;margin:-1.5px 0}
+.puce{display:flex;gap:10px;font-size:17px;line-height:23.3px;padding:4px 0 4px 4px;margin:-1.5px 0}
+[dir=rtl] .puce{padding:4px 4px 4px 0}
+.puce-texte{flex:1;min-width:0}
+.a-mot.e{font-weight:600}
+</style></head>
+<body><div class="ecran" style="background:#FFFFFF">
+<div class="flux">
+<div class="titre"><span class="a-mot" data-c="0" data-n="6">Тауық </span><span class="a-mot" data-c="6" data-n="7">етінен </span><span class="a-mot" data-c="13" data-n="9">жасалған </span><span class="a-mot" data-c="22" data-n="8">терияки </span><span class="a-mot" data-c="30" data-n="5">бенто</span></div>
+<div class="alerte"><span class="a-mot" data-c="35" data-n="3">⚠︎ </span><span class="a-mot" data-c="38" data-n="12">Аллергендер </span><span class="a-mot" data-c="50" data-n="2">: </span><span class="a-mot" data-c="52" data-n="7">бидай, </span><span class="a-mot" data-c="59" data-n="10">жұмыртқа, </span><span class="a-mot" data-c="69" data-n="5">соя, </span><span class="a-mot" data-c="74" data-n="6">тауық </span><span class="a-mot" data-c="80" data-n="3">еті</span></div>
+<div class="section"><span class="a-mot" data-c="83" data-n="10">Қолданылуы</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="93" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="93" data-n="14">Микротолқынды </span><span class="a-mot e" data-c="107" data-n="6">пеште </span><span class="a-mot e" data-c="113" data-n="7">жылыту </span><span class="a-mot" data-c="120" data-n="2">: </span><span class="a-mot" data-c="122" data-n="5">500W </span><span class="a-mot" data-c="127" data-n="2">2 </span><span class="a-mot" data-c="129" data-n="6">минут </span><span class="a-mot" data-c="135" data-n="3">30 </span><span class="a-mot" data-c="138" data-n="8">секунд, </span><span class="a-mot" data-c="146" data-n="5">600W </span><span class="a-mot" data-c="151" data-n="2">2 </span><span class="a-mot" data-c="153" data-n="6">минут </span><span class="a-mot" data-c="159" data-n="3">00 </span><span class="a-mot" data-c="162" data-n="6">секунд</span></span></div>
+<div class="section"><span class="a-mot" data-c="168" data-n="7">Сақтық </span><span class="a-mot" data-c="175" data-n="8">шаралары</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="183" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="183" data-n="8">Ескерту </span><span class="a-mot" data-c="191" data-n="2">: </span><span class="a-mot" data-c="193" data-n="12">Жылытқаннан </span><span class="a-mot" data-c="205" data-n="6">кейін </span><span class="a-mot" data-c="211" data-n="6">ыстық </span><span class="a-mot" data-c="217" data-n="8">болады, </span><span class="a-mot" data-c="225" data-n="6">күйіп </span><span class="a-mot" data-c="231" data-n="8">қалмаңыз</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="239" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="239" data-n="7">Сақтау </span><span class="a-mot e" data-c="246" data-n="9">шарттары </span><span class="a-mot" data-c="255" data-n="2">: </span><span class="a-mot" data-c="257" data-n="8">Тікелей </span><span class="a-mot" data-c="265" data-n="4">күн </span><span class="a-mot" data-c="269" data-n="12">сәулесінен, </span><span class="a-mot" data-c="281" data-n="7">жоғары </span><span class="a-mot" data-c="288" data-n="12">температура </span><span class="a-mot" data-c="300" data-n="4">мен </span><span class="a-mot" data-c="304" data-n="14">ылғалдылықтан </span><span class="a-mot" data-c="318" data-n="6">аулақ </span><span class="a-mot" data-c="324" data-n="7">ұстаңыз</span></span></div>
+<div class="section"><span class="a-mot" data-c="331" data-n="6">Құрамы</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="337" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="337" data-n="7">Құрамы </span><span class="a-mot" data-c="344" data-n="2">: </span><span class="a-mot" data-c="346" data-n="7">Күріш, </span><span class="a-mot" data-c="353" data-n="6">тауық </span><span class="a-mot" data-c="359" data-n="5">еті, </span><span class="a-mot" data-c="364" data-n="4">соя </span><span class="a-mot" data-c="368" data-n="7">соусы, </span><span class="a-mot" data-c="375" data-n="6">қант, </span><span class="a-mot" data-c="381" data-n="7">мирин, </span><span class="a-mot" data-c="388" data-n="10">ашытылған </span><span class="a-mot" data-c="398" data-n="13">дәмдеуіштер, </span><span class="a-mot" data-c="411" data-n="9">крахмал, </span><span class="a-mot" data-c="420" data-n="8">өсімдік </span><span class="a-mot" data-c="428" data-n="6">майы, </span><span class="a-mot" data-c="434" data-n="4">көк </span><span class="a-mot" data-c="438" data-n="6">пияз, </span><span class="a-mot" data-c="444" data-n="8">зімбір, </span><span class="a-mot" data-c="452" data-n="10">сарымсақ, </span><span class="a-mot" data-c="462" data-n="5">тұз, </span><span class="a-mot" data-c="467" data-n="13">дәмдеуіштер, </span><span class="a-mot" data-c="480" data-n="7">ашытқы </span><span class="a-mot" data-c="487" data-n="11">сығындысы, </span><span class="a-mot" data-c="498" data-n="14">қоюлатқыштар, </span><span class="a-mot" data-c="512" data-n="4">дәм </span><span class="a-mot" data-c="516" data-n="14">күшейткіштер, </span><span class="a-mot" data-c="530" data-n="9">карамель </span><span class="a-mot" data-c="539" data-n="7">бояуы, </span><span class="a-mot" data-c="546" data-n="3">pH </span><span class="a-mot" data-c="549" data-n="8">реттегіш</span></span></div>
+<div class="section"><span class="a-mot" data-c="557" data-n="10">Ішіндегісі</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="567" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="567" data-n="5">Таза </span><span class="a-mot e" data-c="572" data-n="8">салмағы </span><span class="a-mot" data-c="580" data-n="2">: </span><span class="a-mot" data-c="582" data-n="2">1 </span><span class="a-mot" data-c="584" data-n="6">порция</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="590" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="590" data-n="11">Жарамдылық </span><span class="a-mot e" data-c="601" data-n="8">мерзімі </span><span class="a-mot" data-c="609" data-n="2">: </span><span class="a-mot" data-c="611" data-n="6">2024. </span><span class="a-mot" data-c="617" data-n="3">5. </span><span class="a-mot" data-c="620" data-n="3">12 </span><span class="a-mot" data-c="623" data-n="6">сағат </span><span class="a-mot" data-c="629" data-n="5">23:00</span></span></div>
+<div class="section"><span class="a-mot" data-c="634" data-n="6">Мәндер</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="640" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="640" data-n="14">Энергетикалық </span><span class="a-mot e" data-c="654" data-n="10">құндылығы </span><span class="a-mot" data-c="664" data-n="2">: </span><span class="a-mot" data-c="666" data-n="4">680 </span><span class="a-mot" data-c="670" data-n="4">kcal</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="674" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="674" data-n="9">Ақуыздар </span><span class="a-mot" data-c="683" data-n="2">: </span><span class="a-mot" data-c="685" data-n="5">28.4 </span><span class="a-mot" data-c="690" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="691" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="691" data-n="7">Майлар </span><span class="a-mot" data-c="698" data-n="2">: </span><span class="a-mot" data-c="700" data-n="5">22.1 </span><span class="a-mot" data-c="705" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="706" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="706" data-n="11">Көмірсулар </span><span class="a-mot" data-c="717" data-n="2">: </span><span class="a-mot" data-c="719" data-n="5">88.7 </span><span class="a-mot" data-c="724" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="725" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="725" data-n="5">Қант </span><span class="a-mot" data-c="730" data-n="2">: </span><span class="a-mot" data-c="732" data-n="5">84.1 </span><span class="a-mot" data-c="737" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="738" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="738" data-n="9">Тағамдық </span><span class="a-mot e" data-c="747" data-n="10">талшықтар </span><span class="a-mot" data-c="757" data-n="2">: </span><span class="a-mot" data-c="759" data-n="4">4.6 </span><span class="a-mot" data-c="763" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="764" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="764" data-n="4">Тұз </span><span class="a-mot e" data-c="768" data-n="9">баламасы </span><span class="a-mot" data-c="777" data-n="2">: </span><span class="a-mot" data-c="779" data-n="4">2.8 </span><span class="a-mot" data-c="783" data-n="1">g</span></span></div>
+<div class="section"><span class="a-mot" data-c="784" data-n="10">Мәліметтер</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="794" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="794" data-n="9">Өндіруші </span><span class="a-mot" data-c="803" data-n="2">: </span><span class="a-mot" data-c="805" data-n="6">Smile </span><span class="a-mot" data-c="811" data-n="6">Foods </span><span class="a-mot" data-c="817" data-n="5">Co., </span><span class="a-mot" data-c="822" data-n="6">Ltd., </span><span class="a-mot" data-c="828" data-n="7">Токио, </span><span class="a-mot" data-c="835" data-n="10">Чиёда-ку, </span><span class="a-mot" data-c="845" data-n="8">Нибанчо </span><span class="a-mot" data-c="853" data-n="3">8-8</span></span></div>
+</div><div class="barre" style=""><div class="rond"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></div><img class="vignette" src="../../img/produit.jpg" alt=""/><div class="rond"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1C1C1E"><circle cx="4.5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19.5" cy="12" r="2"/></svg></div></div><div class="mention" style="background:#FFFFFF">AI аударған — қателер болуы мүмкін</div><div class="a-etat" dir="ltr" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#1C1C1E;z-index:20">
+<div style="position:absolute;top:11px;left:133.5px;width:126px;height:37px;border-radius:19px;background:#000"></div>
+<div style="position:absolute;top:0;left:52px;height:54px;display:flex;align-items:center;font-size:17px;font-weight:600">9:41</div>
+<div style="position:absolute;top:0;right:30px;height:54px;display:flex;align-items:center;gap:6px">
+<svg fill="#1C1C1E" height="12" viewBox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
+<svg fill="#1C1C1E" height="12" viewBox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
+<svg fill="#1C1C1E" height="13" viewBox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#1C1C1E" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
+</div></div>
+<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#1C1C1E;z-index:20"></div>
+</div><script>
+(function () {
+  const Q = s => [...document.querySelectorAll(s)];
+  const V = 520, F = 22;
+  const cells = Q('.a-cell'), fades = Q('.a-fade'), mots = Q('.a-mot'), tete = mots.filter(m => m.dataset.c != null),
+        libres = mots.filter(m => m.dataset.c == null), montes = Q('.a-monte,.a-voile');
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let minuteurs = [], boucle = null;
+  const plus = (el, d) => minuteurs.push(setTimeout(() => el.classList.add('on'), d));
+  const sec = (els, f) => { els.forEach(el => el.style.transition = 'none'); f(); document.body.offsetWidth; els.forEach(el => el.style.transition = ''); };
+  // AU REPOS : l'état final des feuilles (montées), les cellules et le texte en fantômes.
+  function reset() {
+    minuteurs.forEach(clearTimeout); minuteurs = [];
+    if (boucle) cancelAnimationFrame(boucle); boucle = null;
+    sec([...cells, ...fades, ...mots, ...montes], () => { [...cells, ...fades, ...mots].forEach(el => el.classList.remove('on')); montes.forEach(el => el.classList.remove('bas')); });
+  }
+  function jouer() {
+    reset();
+    if (calme) { [...cells, ...fades, ...mots].forEach(el => el.classList.add('on')); return; }
+    let t = 250;
+    if (montes.length) {
+      // la feuille repart d'en bas, puis monte (CarteSocle : ressort 0,3 / 0,9 ; feuille d'iOS)
+      sec(montes, () => montes.forEach(el => el.classList.add('bas')));
+      minuteurs.push(setTimeout(() => montes.forEach(el => el.classList.remove('bas')), 200));
+      t += 450;
+    }
+    cells.forEach((el, i) => plus(el, t + i * 90));
+    t += cells.length * 90;
+    libres.forEach((el, i) => plus(el, t + i * 160));
+    t += libres.length * 160;
+    fades.forEach((el, i) => plus(el, t + i * 300));
+    if (tete.length) {
+      // la tête d'écriture de TexteQuiCoule : chaque mot s'allume quand elle l'atteint, en fondu sur sa longueur + 22
+      const vus = tete.filter(el => el.getBoundingClientRect().top < innerHeight);
+      tete.filter(el => !vus.includes(el)).forEach(el => el.classList.add('on'));
+      vus.forEach(el => { if (!el.classList.contains('puce-rond')) el.style.transitionDuration = ((+el.dataset.n + F) / V).toFixed(3) + 's'; });
+      let i = 0; const t0 = performance.now() + 250;
+      const pas = now => {
+        const h = (now - t0) / 1000 * V;
+        while (i < vus.length && +vus[i].dataset.c <= h) vus[i++].classList.add('on');
+        boucle = i < vus.length ? requestAnimationFrame(pas) : null;
+      };
+      boucle = requestAnimationFrame(pas);
+    }
+  }
+  addEventListener('message', e => { if (e.data === 'jouer') jouer(); if (e.data === 'reset') reset(); });
+  parent.postMessage({pret: location.pathname}, '*');
+})();
+</script></body></html>

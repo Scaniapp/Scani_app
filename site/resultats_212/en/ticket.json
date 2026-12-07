@@ -1,0 +1,114 @@
+{
+ "ms": 4301,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "Green tea 500ml",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "Green tea 500ml",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "Green tea 500ml",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "Salmon rice ball",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "Salmon rice ball",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "Tuna mayo rice ball",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "Fried chicken regular",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "Egg sandwich",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "Chicken salad",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "Soy sauce cup noodles",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "Lightly salted potato chips",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "Bulgaria yogurt",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "Bulgaria yogurt",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "Banana",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "6 eggs",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "1L milk",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "Unsweetened iced coffee",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "Fresh mint gum",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "Large plastic bag",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "Paid 4000, change 347",
+   "Loyalty card used"
+  ]
+ },
+ "yen": 0.34,
+ "depense": 5.27,
+ "jetons2": [
+  351,
+  802
+ ]
+}

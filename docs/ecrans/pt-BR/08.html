@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"/>
+<style>
+html,body{margin:0;background:transparent!important;overflow:hidden}
+body{font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}
+svg{display:block;flex-shrink:0}
+.ecran{width:393px;height:852px;position:relative;overflow:hidden;background:#FFFFFF}
+/* la barre du haut des résultats : ✕ / vignette / … (y 59 → 103) */
+.barre{position:absolute;top:59px;left:0;right:0;height:44px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;z-index:6}
+.rond{width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.86);box-shadow:0 0 0 .5px rgba(0,0,0,.06),0 2px 10px rgba(0,0,0,.08)}
+.barre .rond:first-child{margin-inline-start:6px}
+.vignette{width:52px;height:52px;border-radius:13px;object-fit:cover;display:block;position:relative;z-index:6}
+.mention{position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:rgba(28,28,30,.65);white-space:nowrap;z-index:15}
+.pilule-place{position:absolute;left:0;right:0;display:flex;justify-content:center;z-index:8}
+.pilule{height:48px;padding:0 20px;border-radius:24px;background:#017293;color:#FFFFFF;display:flex;align-items:center;gap:6px;
+  font-size:15px;font-weight:600;white-space:nowrap;box-shadow:0 0 0 .5px rgba(255,255,255,.25) inset,0 4px 14px rgba(1,114,147,.25)}
+.pilule.calme{background:rgba(255,255,255,.9);color:#1C1C1E;box-shadow:0 0 0 .5px rgba(0,0,0,.08),0 3px 12px rgba(0,0,0,.10)}
+.pilule .pt{opacity:.6}
+.chiffres{font-variant-numeric:tabular-nums}
+.sans-etat .a-etat{visibility:hidden}
+/* ---- les animations (contrat du site) ---- */
+.a-cell,.a-fade{opacity:.18;transition:opacity .15s ease-out}
+.a-cell.on,.a-fade.on{opacity:1}
+.a-fade{transition-duration:.3s}
+.a-mot{opacity:.18;transition:opacity .3s ease-out}
+.a-mot[data-c]{transition:opacity .08s linear}
+.a-mot.on{opacity:1}
+.puce-rond.on{transition:none}
+.a-monte{transition:translate .5s cubic-bezier(.2,.9,.3,1)}
+.a-monte.bas{translate:0 105%}
+.a-voile{transition:opacity .3s ease-out}
+.a-voile.bas{opacity:0}
+@media (prefers-reduced-motion:reduce){.a-cell,.a-fade,.a-mot,.a-monte,.a-voile{transition:none!important}}
+
+.flux{position:absolute;top:129px;left:20px;right:20px;display:flex;flex-direction:column;align-items:stretch}
+.titre{font-size:26px;font-weight:700;line-height:31px;padding-bottom:10px}
+.alerte{font-size:17px;font-weight:600;line-height:20.3px;color:#B31721;padding-bottom:6px}
+.section{font-size:19px;font-weight:700;line-height:22.7px;padding:18px 0 6px}
+.paragraphe{font-size:17px;line-height:23.3px;padding:4px 0;margin:-1.5px 0}
+.puce{display:flex;gap:10px;font-size:17px;line-height:23.3px;padding:4px 0 4px 4px;margin:-1.5px 0}
+[dir=rtl] .puce{padding:4px 4px 4px 0}
+.puce-texte{flex:1;min-width:0}
+.a-mot.e{font-weight:600}
+</style></head>
+<body><div class="ecran" style="background:#FFFFFF">
+<div class="flux">
+<div class="titre"><span class="a-mot" data-c="0" data-n="9">Controle </span><span class="a-mot" data-c="9" data-n="7">remoto </span><span class="a-mot" data-c="16" data-n="3">de </span><span class="a-mot" data-c="19" data-n="15">ar-condicionado</span></div>
+<div class="section"><span class="a-mot" data-c="34" data-n="9">Controles</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="43" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="43" data-n="1">運</span><span class="a-mot e" data-c="44" data-n="1">転</span><span class="a-mot e" data-c="45" data-n="1">/</span><span class="a-mot e" data-c="46" data-n="1">停</span><span class="a-mot e" data-c="47" data-n="2">止 </span><span class="a-mot" data-c="49" data-n="2">: </span><span class="a-mot" data-c="51" data-n="5">Liga </span><span class="a-mot" data-c="56" data-n="2">e </span><span class="a-mot" data-c="58" data-n="8">desliga </span><span class="a-mot" data-c="66" data-n="2">o </span><span class="a-mot" data-c="68" data-n="8">aparelho</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="76" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="76" data-n="1">冷</span><span class="a-mot e" data-c="77" data-n="2">房 </span><span class="a-mot" data-c="79" data-n="2">: </span><span class="a-mot" data-c="81" data-n="5">Modo </span><span class="a-mot" data-c="86" data-n="3">de </span><span class="a-mot" data-c="89" data-n="12">resfriamento</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="101" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="101" data-n="1">暖</span><span class="a-mot e" data-c="102" data-n="2">房 </span><span class="a-mot" data-c="104" data-n="2">: </span><span class="a-mot" data-c="106" data-n="5">Modo </span><span class="a-mot" data-c="111" data-n="3">de </span><span class="a-mot" data-c="114" data-n="11">aquecimento</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="125" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="125" data-n="1">除</span><span class="a-mot e" data-c="126" data-n="2">湿 </span><span class="a-mot" data-c="128" data-n="2">: </span><span class="a-mot" data-c="130" data-n="5">Modo </span><span class="a-mot" data-c="135" data-n="3">de </span><span class="a-mot" data-c="138" data-n="15">desumidificação</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="153" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="153" data-n="1">送</span><span class="a-mot e" data-c="154" data-n="2">風 </span><span class="a-mot" data-c="156" data-n="2">: </span><span class="a-mot" data-c="158" data-n="5">Modo </span><span class="a-mot" data-c="163" data-n="3">de </span><span class="a-mot" data-c="166" data-n="10">ventilação</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="176" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="176" data-n="1">温</span><span class="a-mot e" data-c="177" data-n="2">度 </span><span class="a-mot" data-c="179" data-n="2">: </span><span class="a-mot" data-c="181" data-n="7">Ajusta </span><span class="a-mot" data-c="188" data-n="2">a </span><span class="a-mot" data-c="190" data-n="11">temperatura</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="201" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="201" data-n="1">風</span><span class="a-mot e" data-c="202" data-n="2">向 </span><span class="a-mot" data-c="204" data-n="2">: </span><span class="a-mot" data-c="206" data-n="7">Ajusta </span><span class="a-mot" data-c="213" data-n="2">a </span><span class="a-mot" data-c="215" data-n="8">direção </span><span class="a-mot" data-c="223" data-n="3">do </span><span class="a-mot" data-c="226" data-n="2">ar</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="228" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="228" data-n="1">風</span><span class="a-mot e" data-c="229" data-n="2">量 </span><span class="a-mot" data-c="231" data-n="2">: </span><span class="a-mot" data-c="233" data-n="7">Ajusta </span><span class="a-mot" data-c="240" data-n="2">a </span><span class="a-mot" data-c="242" data-n="11">velocidade </span><span class="a-mot" data-c="253" data-n="3">do </span><span class="a-mot" data-c="256" data-n="5">vento</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="261" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="261" data-n="1">ス</span><span class="a-mot e" data-c="262" data-n="1">イ</span><span class="a-mot e" data-c="263" data-n="1">ン</span><span class="a-mot e" data-c="264" data-n="2">グ </span><span class="a-mot" data-c="266" data-n="2">: </span><span class="a-mot" data-c="268" data-n="10">Movimenta </span><span class="a-mot" data-c="278" data-n="2">a </span><span class="a-mot" data-c="280" data-n="6">aleta </span><span class="a-mot" data-c="286" data-n="3">de </span><span class="a-mot" data-c="289" data-n="2">ar</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="291" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="291" data-n="1">タ</span><span class="a-mot e" data-c="292" data-n="1">イ</span><span class="a-mot e" data-c="293" data-n="1">マ</span><span class="a-mot e" data-c="294" data-n="2">ー </span><span class="a-mot" data-c="296" data-n="2">: </span><span class="a-mot" data-c="298" data-n="10">Configura </span><span class="a-mot" data-c="308" data-n="2">o </span><span class="a-mot" data-c="310" data-n="12">temporizador</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="322" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="322" data-n="1">入</span><span class="a-mot e" data-c="323" data-n="1">タ</span><span class="a-mot e" data-c="324" data-n="1">イ</span><span class="a-mot e" data-c="325" data-n="1">マ</span><span class="a-mot e" data-c="326" data-n="2">ー </span><span class="a-mot" data-c="328" data-n="2">: </span><span class="a-mot" data-c="330" data-n="10">Programar </span><span class="a-mot" data-c="340" data-n="8">horário </span><span class="a-mot" data-c="348" data-n="5">para </span><span class="a-mot" data-c="353" data-n="5">ligar</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="358" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="358" data-n="1">切</span><span class="a-mot e" data-c="359" data-n="1">タ</span><span class="a-mot e" data-c="360" data-n="1">イ</span><span class="a-mot e" data-c="361" data-n="1">マ</span><span class="a-mot e" data-c="362" data-n="2">ー </span><span class="a-mot" data-c="364" data-n="2">: </span><span class="a-mot" data-c="366" data-n="10">Programar </span><span class="a-mot" data-c="376" data-n="8">horário </span><span class="a-mot" data-c="384" data-n="5">para </span><span class="a-mot" data-c="389" data-n="8">desligar</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="397" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="397" data-n="1">取</span><span class="a-mot e" data-c="398" data-n="2">消 </span><span class="a-mot" data-c="400" data-n="2">: </span><span class="a-mot" data-c="402" data-n="8">Cancela </span><span class="a-mot" data-c="410" data-n="2">a </span><span class="a-mot" data-c="412" data-n="12">configuração</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="424" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="424" data-n="1">メ</span><span class="a-mot e" data-c="425" data-n="1">ニ</span><span class="a-mot e" data-c="426" data-n="1">ュ</span><span class="a-mot e" data-c="427" data-n="2">ー </span><span class="a-mot" data-c="429" data-n="2">: </span><span class="a-mot" data-c="431" data-n="5">Abre </span><span class="a-mot" data-c="436" data-n="2">o </span><span class="a-mot" data-c="438" data-n="5">menu </span><span class="a-mot" data-c="443" data-n="3">de </span><span class="a-mot" data-c="446" data-n="6">opções</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="452" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="452" data-n="1">快</span><span class="a-mot e" data-c="453" data-n="2">適 </span><span class="a-mot" data-c="455" data-n="2">: </span><span class="a-mot" data-c="457" data-n="5">Modo </span><span class="a-mot" data-c="462" data-n="3">de </span><span class="a-mot" data-c="465" data-n="8">conforto</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="473" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="473" data-n="1">内</span><span class="a-mot e" data-c="474" data-n="1">部</span><span class="a-mot e" data-c="475" data-n="1">ク</span><span class="a-mot e" data-c="476" data-n="1">リ</span><span class="a-mot e" data-c="477" data-n="1">ー</span><span class="a-mot e" data-c="478" data-n="2">ン </span><span class="a-mot e" data-c="480" data-n="2">(2</span><span class="a-mot e" data-c="482" data-n="1">秒</span><span class="a-mot e" data-c="483" data-n="1">押</span><span class="a-mot e" data-c="484" data-n="1">し</span><span class="a-mot e" data-c="485" data-n="2">) </span><span class="a-mot" data-c="487" data-n="2">: </span><span class="a-mot" data-c="489" data-n="8">Limpeza </span><span class="a-mot" data-c="497" data-n="8">interna </span><span class="a-mot" data-c="505" data-n="3">ao </span><span class="a-mot" data-c="508" data-n="11">pressionar </span><span class="a-mot" data-c="519" data-n="4">por </span><span class="a-mot" data-c="523" data-n="5">dois </span><span class="a-mot" data-c="528" data-n="8">segundos</span></span></div>
+</div><div class="barre" style=""><div class="rond"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></div><img class="vignette" src="../../img/appareil.jpg" alt=""/><div class="rond"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1C1C1E"><circle cx="4.5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19.5" cy="12" r="2"/></svg></div></div><div class="mention" style="background:#FFFFFF">Traduzido por IA — pode conter erros</div><div class="a-etat" dir="ltr" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#1C1C1E;z-index:20">
+<div style="position:absolute;top:11px;left:133.5px;width:126px;height:37px;border-radius:19px;background:#000"></div>
+<div style="position:absolute;top:0;left:52px;height:54px;display:flex;align-items:center;font-size:17px;font-weight:600">9:41</div>
+<div style="position:absolute;top:0;right:30px;height:54px;display:flex;align-items:center;gap:6px">
+<svg fill="#1C1C1E" height="12" viewBox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
+<svg fill="#1C1C1E" height="12" viewBox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
+<svg fill="#1C1C1E" height="13" viewBox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#1C1C1E" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
+</div></div>
+<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#1C1C1E;z-index:20"></div>
+</div><script>
+(function () {
+  const Q = s => [...document.querySelectorAll(s)];
+  const V = 520, F = 22;
+  const cells = Q('.a-cell'), fades = Q('.a-fade'), mots = Q('.a-mot'), tete = mots.filter(m => m.dataset.c != null),
+        libres = mots.filter(m => m.dataset.c == null), montes = Q('.a-monte,.a-voile');
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let minuteurs = [], boucle = null;
+  const plus = (el, d) => minuteurs.push(setTimeout(() => el.classList.add('on'), d));
+  const sec = (els, f) => { els.forEach(el => el.style.transition = 'none'); f(); document.body.offsetWidth; els.forEach(el => el.style.transition = ''); };
+  // AU REPOS : l'état final des feuilles (montées), les cellules et le texte en fantômes.
+  function reset() {
+    minuteurs.forEach(clearTimeout); minuteurs = [];
+    if (boucle) cancelAnimationFrame(boucle); boucle = null;
+    sec([...cells, ...fades, ...mots, ...montes], () => { [...cells, ...fades, ...mots].forEach(el => el.classList.remove('on')); montes.forEach(el => el.classList.remove('bas')); });
+  }
+  function jouer() {
+    reset();
+    if (calme) { [...cells, ...fades, ...mots].forEach(el => el.classList.add('on')); return; }
+    let t = 250;
+    if (montes.length) {
+      // la feuille repart d'en bas, puis monte (CarteSocle : ressort 0,3 / 0,9 ; feuille d'iOS)
+      sec(montes, () => montes.forEach(el => el.classList.add('bas')));
+      minuteurs.push(setTimeout(() => montes.forEach(el => el.classList.remove('bas')), 200));
+      t += 450;
+    }
+    cells.forEach((el, i) => plus(el, t + i * 90));
+    t += cells.length * 90;
+    libres.forEach((el, i) => plus(el, t + i * 160));
+    t += libres.length * 160;
+    fades.forEach((el, i) => plus(el, t + i * 300));
+    if (tete.length) {
+      // la tête d'écriture de TexteQuiCoule : chaque mot s'allume quand elle l'atteint, en fondu sur sa longueur + 22
+      const vus = tete.filter(el => el.getBoundingClientRect().top < innerHeight);
+      tete.filter(el => !vus.includes(el)).forEach(el => el.classList.add('on'));
+      vus.forEach(el => { if (!el.classList.contains('puce-rond')) el.style.transitionDuration = ((+el.dataset.n + F) / V).toFixed(3) + 's'; });
+      let i = 0; const t0 = performance.now() + 250;
+      const pas = now => {
+        const h = (now - t0) / 1000 * V;
+        while (i < vus.length && +vus[i].dataset.c <= h) vus[i++].classList.add('on');
+        boucle = i < vus.length ? requestAnimationFrame(pas) : null;
+      };
+      boucle = requestAnimationFrame(pas);
+    }
+  }
+  addEventListener('message', e => { if (e.data === 'jouer') jouer(); if (e.data === 'reset') reset(); });
+  parent.postMessage({pret: location.pathname}, '*');
+})();
+</script></body></html>

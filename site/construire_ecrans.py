@@ -133,7 +133,7 @@ for L in LANGUES:
         script = s.new_tag('script'); script.string = JS; s.body.append(script)
         open(f'{ICI}/ecrans/{L}/{nom}.html', 'w').write(str(s))
 
-    # Les textes de la page dans cette langue : titres des captures, phrases du site, les 9 types
+    # Les textes de la page dans cette langue : titres des captures, phrases du site, les 10 types
     c = chaines(L)
     t = TITRES[L]
     TEXTES[L] = {
@@ -145,7 +145,8 @@ for L in LANGUES:
         'site': SITE[L],
         # le haut du site : la page 3 de l'onboarding (déjà traduite et mesurée dans l'app)
         'promesse': [c['onb_promesse_titre'], c['onb_promesse_accent'], c['onb_promesse_sous']],
-        'types': [[c['onb_type_' + k], c['onb_type_' + k + '_detail']] for k in TYPES],
+        # les 9 types de l'onboarding, puis Photo (2.1 : la photo sans texte, nom repris de l'app)
+        'types': [[c['onb_type_' + k], c['onb_type_' + k + '_detail']] for k in TYPES] + [[c['photo_title'], '']],
     }
     print(L, len(CARTES[L]), 'photos')
 

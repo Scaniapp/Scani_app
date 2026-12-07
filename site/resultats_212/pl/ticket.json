@@ -1,0 +1,115 @@
+{
+ "ms": 4849,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "zielona herbata 500ml",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "zielona herbata 500ml",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "zielona herbata 500ml",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "ryżowa kulka z łososiem",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "ryżowa kulka z łososiem",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "ryżowa kulka z tuńczykiem i majonezem",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "smażony kurczak",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "kanapka z jajkiem",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "sałatka z kurczakiem",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "zupka chińska sojowa",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "chipsy solone",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "jogurt",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "jogurt",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "banan",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "jajka 6 sztuk",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "mleko 1 litr",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "kawa mrożona bez cukru",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "guma do żucia miętowa",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "duża torba foliowa",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "płatność gotówką",
+   "reszta 347 jenów",
+   "dostępne kupony w aplikacji"
+  ]
+ },
+ "yen": 0.356,
+ "depense": 56.17,
+ "jetons2": [
+  351,
+  870
+ ]
+}

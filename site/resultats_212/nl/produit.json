@@ -1,0 +1,111 @@
+{
+ "ms": 5047,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Gegrilde kip teriyaki bento",
+  "allergenes": [
+   "tarwe",
+   "ei",
+   "soja",
+   "kip"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Magnetron 500W",
+      "v": "2 minuten 30 seconden"
+     },
+     {
+      "l": "Magnetron 600W",
+      "v": "2 minuten 00 seconden"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Waarschuwing",
+      "v": "Na opwarming is het product heet, pas op voor brandwonden"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Ingrediënten",
+      "v": "Rijst, kip, sojasaus, suiker, mirin, gefermenteerde kruiden, zetmeel, plantaardige olie, lente-ui, gember, knoflook, zout, specerijen, gistextract, verdikkingsmiddel, smaakversterker, karamelkleurstof, pH-regelaar"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Inhoud",
+      "v": "1 portie"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Houdbaarheidsdatum",
+      "v": "12 mei 2024 23:00 uur"
+     },
+     {
+      "l": "Bewaaradvies",
+      "v": "Buiten direct zonlicht, op een koele en droge plaats bewaren"
+     },
+     {
+      "l": "Fabrikant",
+      "v": "Smile Foods Co., Ltd., Chiyoda-ku, Tokio"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energie",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Eiwitten",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Vetten",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Koolhydraten",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Suikers",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Voedingsvezels",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Zout",
+      "v": "2.8 g"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.335,
+ "depense": 51.32,
+ "jetons2": [
+  443,
+  748
+ ]
+}

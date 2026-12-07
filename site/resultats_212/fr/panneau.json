@@ -1,0 +1,44 @@
+{
+ "ms": 3336,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Interdiction de stationnement",
+  "sections": [
+   {
+    "t": "Règles générales",
+    "l": [
+     "Le stationnement est interdit dans cette zone.",
+     "Tout véhicule mal garé sera verbalisé ou remorqué."
+    ]
+   },
+   {
+    "t": "Horaires d'application",
+    "l": [
+     "8:00 à 20:00",
+     "Sauf les dimanches et jours fériés"
+    ]
+   },
+   {
+    "t": "Véhicules autorisés",
+    "l": [
+     "Livraison de marchandises : 30 minutes maximum",
+     "Personnes en situation de handicap avec macaron : stationnement autorisé",
+     "Taxis pour montée ou descente de passagers : 3 minutes maximum"
+    ]
+   },
+   {
+    "t": "Contact",
+    "l": [
+     "Bureau des travaux publics de l'arrondissement de Nishi",
+     "Téléphone : 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.159,
+ "depense": 18.4,
+ "jetons2": [
+  254,
+  270
+ ]
+}

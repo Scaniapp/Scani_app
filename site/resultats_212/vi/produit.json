@@ -1,0 +1,111 @@
+{
+ "ms": 4400,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Cơm hộp gà nướng sốt Teriyaki",
+  "allergenes": [
+   "Lúa mì",
+   "Trứng",
+   "Đậu nành",
+   "Thịt gà"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Làm nóng bằng lò vi sóng 500W",
+      "v": "2 phút 30 giây"
+     },
+     {
+      "l": "Làm nóng bằng lò vi sóng 600W",
+      "v": "2 phút 00 giây"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Cảnh báo",
+      "v": "Cẩn thận bị bỏng sau khi làm nóng"
+     },
+     {
+      "l": "Bảo quản",
+      "v": "Tránh ánh nắng trực tiếp, nhiệt độ cao và độ ẩm cao"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Thành phần",
+      "v": "Gạo tẻ (Nhật Bản), thịt gà, nước tương, đường, rượu mirin, gia vị lên men, tinh bột, dầu thực vật, hành lá, gừng, tỏi, muối, gia vị, chiết xuất men, chất làm dày (tinh bột biến tính, xanthan), gia vị (axit amin), màu caramel, chất điều chỉnh độ pH"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Khối lượng tịnh",
+      "v": "1 suất"
+     },
+     {
+      "l": "Hạn sử dụng",
+      "v": "2024. 5. 12 23:00"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Năng lượng",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Protein",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Chất béo",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Carbohydrate",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Đường",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Chất xơ",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Lượng muối tương đương",
+      "v": "2.8 g"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Nhà sản xuất",
+      "v": "Smile Foods Co., Ltd., 8-8 Nibancho, Chiyoda-ku, Tokyo"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.341,
+ "depense": 80.73,
+ "jetons2": [
+  443,
+  773
+ ]
+}

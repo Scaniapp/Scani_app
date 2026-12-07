@@ -1,0 +1,90 @@
+{
+ "ms": 3690,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Air conditioner remote control",
+  "commandes": [
+   {
+    "o": "冷房",
+    "t": "Cooling mode"
+   },
+   {
+    "o": "27°C",
+    "t": "Temperature setting"
+   },
+   {
+    "o": "風量",
+    "t": "Fan speed"
+   },
+   {
+    "o": "風向",
+    "t": "Airflow direction"
+   },
+   {
+    "o": "12:00",
+    "t": "Clock display"
+   },
+   {
+    "o": "運転/停止",
+    "t": "Power on or off"
+   },
+   {
+    "o": "暖房",
+    "t": "Heating mode"
+   },
+   {
+    "o": "除湿",
+    "t": "Dehumidify mode"
+   },
+   {
+    "o": "送風",
+    "t": "Fan only mode"
+   },
+   {
+    "o": "温度",
+    "t": "Temperature adjustment"
+   },
+   {
+    "o": "スイング",
+    "t": "Oscillating airflow"
+   },
+   {
+    "o": "タイマー",
+    "t": "Timer settings"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Timer start"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Timer stop"
+   },
+   {
+    "o": "取消",
+    "t": "Cancel setting"
+   },
+   {
+    "o": "メニュー",
+    "t": "Menu options"
+   },
+   {
+    "o": "快適",
+    "t": "Comfort mode"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Internal cleaning by holding for two seconds"
+   }
+  ],
+  "notes": [
+   "Hold the internal cleaning button for two seconds to activate."
+  ]
+ },
+ "yen": 0.192,
+ "depense": 4.31,
+ "jetons2": [
+  174,
+  502
+ ]
+}

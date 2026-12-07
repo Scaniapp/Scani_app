@@ -1,0 +1,114 @@
+{
+ "ms": 4893,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "zeleni čaj 500ml",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "zeleni čaj 500ml",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "zeleni čaj 500ml",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "rižina kuglica s lososom",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "rižina kuglica s lososom",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "rižina kuglica s tunom i majonezom",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "pržena piletina",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "sendvič s jajima",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "salata s piletinom",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "instant juha s rezancima",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "slani čips",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "jogurt",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "jogurt",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "banana",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "6 jaja",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "mlijeko 1L",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "ledena kava bez šećera",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "žvakaće gume s mentom",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "velika vrećica",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "Plaćeno gotovinom, ostatak 347",
+   "Dostupni kuponi u aplikaciji"
+  ]
+ },
+ "yen": 0.354,
+ "depense": 25.07,
+ "jetons2": [
+  351,
+  859
+ ]
+}

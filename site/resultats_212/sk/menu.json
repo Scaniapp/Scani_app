@@ -1,0 +1,310 @@
+{
+ "ms": 6867,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Odporúčané",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Dnešný výber surových rýb",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Sezónne rybie carpaccio",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Tatársky biftek z hovädzieho wagyu",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Japonská vaječná omeleta",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Sezónna vyprážaná zelenina a ryby",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Vyprážané jedlá",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Vyprážané kuracie kúsky",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Vyprážaná chobotnica",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Vyprážané kuracie chrupavky",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Hranolky",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Vyprážané ustrice",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Vyprážaná makrela",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Kuracie tempura",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Vyprážané tofu v omáčke",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Ryža a rezance",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Misa s ryžou a morskými plodmi",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Misa s ryžou a tuniakom",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Misa s kuracím mäsom a vajcom",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Grilovaná ryžová guľka (2 ks)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Ryža v čaji (slivka, losos, ikry)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Studené pohánkové rezance",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Udon rezance v polievke",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Vyprážané rezance",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Predjedlá",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Edamame sójové bôby",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Chladené paradajky",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Drvená uhorka",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Návyková kapusta",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Chrupavky so slivkou",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Solené svetluškové kalamáre",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Studené tofu",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Výber nakladanej zeleniny",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Grilované jedlá",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Grilované kuracie stehno so soľou",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Kuracie fašírky (omáčka/soľ)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Grilované hovädzie mäso na drevenom uhlí",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Grilovaná makrela so soľou",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Grilovaná ryba hokke",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Sušený grilovaný kalamár",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Grilovaná račia plutva",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Grilované huby shiitake s maslom",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Dezerty",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Vanilková zmrzlina",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Matcha zmrzlina",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Čierna sezamová zmrzlina",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Warabi mochi koláčik",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Matcha warabi mochi",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Domáci puding",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Nápoje",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Čapované pivo",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Fľaškové pivo",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Saké",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Shochu (zemiak/jačmeň)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Highball",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Citrónový sour",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Oolong čaj s alkoholom",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Zelený čaj s alkoholom",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Nealkoholické nápoje",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "yen": 0.672,
+ "depense": 64.39,
+ "jetons2": [
+  520,
+  1989
+ ]
+}

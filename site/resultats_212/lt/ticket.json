@@ -1,0 +1,114 @@
+{
+ "ms": 4392,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "žalioji arbata",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "žalioji arbata",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "žalioji arbata",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "lašišos ryžių trikampis",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "lašišos ryžių trikampis",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "tunų ir majonezo ryžių trikampis",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "kepta vištiena",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "kiaušinių sumuštinis",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "vištienos salotos",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "makaronai puodelyje",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "sūdyti bulvių traškučiai",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "jogurtas",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "jogurtas",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "bananas",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "kiaušiniai (6 vnt.)",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "pienas",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "šalta kava be cukraus",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "mėtų kramtomoji guma",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "plastikinis maišelis",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "Gauta 4000, grąža 347",
+   "Taikyta lojalumo kortelė"
+  ]
+ },
+ "yen": 0.354,
+ "depense": 38.8,
+ "jetons2": [
+  351,
+  860
+ ]
+}

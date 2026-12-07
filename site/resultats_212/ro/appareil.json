@@ -1,0 +1,83 @@
+{
+ "ms": 3351,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "telecomandă pentru aer condiționat",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "pornește sau oprește aparatul"
+   },
+   {
+    "o": "冷房",
+    "t": "modul de răcire"
+   },
+   {
+    "o": "暖房",
+    "t": "modul de încălzire"
+   },
+   {
+    "o": "除湿",
+    "t": "modul de dezumidificare"
+   },
+   {
+    "o": "送風",
+    "t": "modul de ventilație"
+   },
+   {
+    "o": "温度",
+    "t": "reglează temperatura"
+   },
+   {
+    "o": "風向",
+    "t": "reglează direcția aerului"
+   },
+   {
+    "o": "風量",
+    "t": "reglează puterea ventilatorului"
+   },
+   {
+    "o": "スイング",
+    "t": "activează oscilația fantelor"
+   },
+   {
+    "o": "タイマー",
+    "t": "setări pentru cronometru"
+   },
+   {
+    "o": "入タイマー",
+    "t": "programare pornire automată"
+   },
+   {
+    "o": "切タイマー",
+    "t": "programare oprire automată"
+   },
+   {
+    "o": "取消",
+    "t": "anulează setările curente"
+   },
+   {
+    "o": "メニュー",
+    "t": "deschide meniul de configurare"
+   },
+   {
+    "o": "快適",
+    "t": "modul de confort"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "curățare internă prin apăsare lungă"
+   }
+  ],
+  "notes": [
+   "Butonul de curățare necesită menținerea apăsată timp de două secunde",
+   "Asigurați-vă că telecomanda este îndreptată spre unitatea interioară"
+  ]
+ },
+ "yen": 0.203,
+ "depense": 61.99,
+ "jetons2": [
+  174,
+  547
+ ]
+}

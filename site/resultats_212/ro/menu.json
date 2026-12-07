@@ -1,0 +1,310 @@
+{
+ "ms": 6369,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Recomandări",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Platou cu pește crud al zilei",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Carpaccio de pește de sezon",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Carne de vită Wagyu friptă ușor",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Omletă japoneză cu supă dashi",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Platou cu tempura de sezon",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Prăjeli",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Pui prăjit",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Caracatiță prăjită",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Cartilaj de pui prăjit",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Cartofi prăjiți",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Stridii prăjite",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Macrou prăjit",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Pui tempura",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Tofu prăjit în supă",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Orez și tăiței",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Bol cu fructe de mare și orez",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Bol cu ton și orez",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Bol cu pui, ou și orez",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Orez prăjit (2 bucăți)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Orez cu ceai (prună, somon sau icre)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Tăiței soba reci",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Tăiței udon în supă",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Tăiței prăjiți",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Aperitive",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Edamame",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Roșii reci",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Castraveți zdrobiți",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Varză crocantă",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Cartilaj de rechin cu prună",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Calmar mic marinat",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Tofu rece",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Platou cu murături",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Preparate la grătar",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Pulpe de pui la grătar cu sare",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Chiftele de pui (sos sau sare)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Vită la grătar pe cărbuni",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Macrou la grătar cu sare",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Pește Atka la grătar",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Calamar uscat la soare",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Aripioară de pisică de mare la grătar",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Ciuperci shiitake cu unt",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Deserturi",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Înghețată de vanilie",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Înghețată de ceai verde",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Înghețată de susan negru",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Desert moale din amidon",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Desert moale cu ceai verde",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Budincă de casă",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Băuturi",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Bere la halbă",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Bere la sticlă",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Sake",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Shochu (cartof sau orz)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Highball",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Sour cu lămâie",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Shochu cu ceai oolong",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Shochu cu ceai verde",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Băuturi răcoritoare",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "yen": 0.664,
+ "depense": 60.92,
+ "jetons2": [
+  520,
+  1956
+ ]
+}

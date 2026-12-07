@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"/>
+<style>
+html,body{margin:0;background:transparent!important;overflow:hidden}
+body{font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}
+svg{display:block;flex-shrink:0}
+.ecran{width:393px;height:852px;position:relative;overflow:hidden;background:#FFFFFF}
+/* la barre du haut des résultats : ✕ / vignette / … (y 59 → 103) */
+.barre{position:absolute;top:59px;left:0;right:0;height:44px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;z-index:6}
+.rond{width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.86);box-shadow:0 0 0 .5px rgba(0,0,0,.06),0 2px 10px rgba(0,0,0,.08)}
+.barre .rond:first-child{margin-inline-start:6px}
+.vignette{width:52px;height:52px;border-radius:13px;object-fit:cover;display:block;position:relative;z-index:6}
+.mention{position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:rgba(28,28,30,.65);white-space:nowrap;z-index:15}
+.pilule-place{position:absolute;left:0;right:0;display:flex;justify-content:center;z-index:8}
+.pilule{height:48px;padding:0 20px;border-radius:24px;background:#017293;color:#FFFFFF;display:flex;align-items:center;gap:6px;
+  font-size:15px;font-weight:600;white-space:nowrap;box-shadow:0 0 0 .5px rgba(255,255,255,.25) inset,0 4px 14px rgba(1,114,147,.25)}
+.pilule.calme{background:rgba(255,255,255,.9);color:#1C1C1E;box-shadow:0 0 0 .5px rgba(0,0,0,.08),0 3px 12px rgba(0,0,0,.10)}
+.pilule .pt{opacity:.6}
+.chiffres{font-variant-numeric:tabular-nums}
+.sans-etat .a-etat{visibility:hidden}
+/* ---- les animations (contrat du site) ---- */
+.a-cell,.a-fade{opacity:.18;transition:opacity .15s ease-out}
+.a-cell.on,.a-fade.on{opacity:1}
+.a-fade{transition-duration:.3s}
+.a-mot{opacity:.18;transition:opacity .3s ease-out}
+.a-mot[data-c]{transition:opacity .08s linear}
+.a-mot.on{opacity:1}
+.puce-rond.on{transition:none}
+.a-monte{transition:translate .5s cubic-bezier(.2,.9,.3,1)}
+.a-monte.bas{translate:0 105%}
+.a-voile{transition:opacity .3s ease-out}
+.a-voile.bas{opacity:0}
+@media (prefers-reduced-motion:reduce){.a-cell,.a-fade,.a-mot,.a-monte,.a-voile{transition:none!important}}
+
+.flux{position:absolute;top:129px;left:20px;right:20px;display:flex;flex-direction:column;align-items:stretch}
+.titre{font-size:26px;font-weight:700;line-height:31px;padding-bottom:10px}
+.alerte{font-size:17px;font-weight:600;line-height:20.3px;color:#B31721;padding-bottom:6px}
+.section{font-size:19px;font-weight:700;line-height:22.7px;padding:18px 0 6px}
+.paragraphe{font-size:17px;line-height:23.3px;padding:4px 0;margin:-1.5px 0}
+.puce{display:flex;gap:10px;font-size:17px;line-height:23.3px;padding:4px 0 4px 4px;margin:-1.5px 0}
+[dir=rtl] .puce{padding:4px 4px 4px 0}
+.puce-texte{flex:1;min-width:0}
+.a-mot.e{font-weight:600}
+</style></head>
+<body><div class="ecran" style="background:#FFFFFF">
+<div class="flux">
+<div class="titre"><span class="a-mot" data-c="0" data-n="6">Bento </span><span class="a-mot" data-c="6" data-n="3">de </span><span class="a-mot" data-c="9" data-n="6">pollo </span><span class="a-mot" data-c="15" data-n="9">teriyaki </span><span class="a-mot" data-c="24" data-n="2">a </span><span class="a-mot" data-c="26" data-n="3">la </span><span class="a-mot" data-c="29" data-n="8">parrilla</span></div>
+<div class="alerte"><span class="a-mot" data-c="37" data-n="3">⚠︎ </span><span class="a-mot" data-c="40" data-n="10">Alérgenos </span><span class="a-mot" data-c="50" data-n="2">: </span><span class="a-mot" data-c="52" data-n="7">Trigo, </span><span class="a-mot" data-c="59" data-n="7">Huevo, </span><span class="a-mot" data-c="66" data-n="6">Soja, </span><span class="a-mot" data-c="72" data-n="5">Pollo</span></div>
+<div class="section"><span class="a-mot" data-c="77" data-n="5">Modo </span><span class="a-mot" data-c="82" data-n="3">de </span><span class="a-mot" data-c="85" data-n="6">empleo</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="91" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="91" data-n="14">Calentamiento </span><span class="a-mot e" data-c="105" data-n="3">en </span><span class="a-mot e" data-c="108" data-n="11">microondas </span><span class="a-mot e" data-c="119" data-n="5">500W </span><span class="a-mot" data-c="124" data-n="2">: </span><span class="a-mot" data-c="126" data-n="2">2 </span><span class="a-mot" data-c="128" data-n="8">minutos </span><span class="a-mot" data-c="136" data-n="3">30 </span><span class="a-mot" data-c="139" data-n="8">segundos</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="147" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="147" data-n="14">Calentamiento </span><span class="a-mot e" data-c="161" data-n="3">en </span><span class="a-mot e" data-c="164" data-n="11">microondas </span><span class="a-mot e" data-c="175" data-n="5">600W </span><span class="a-mot" data-c="180" data-n="2">: </span><span class="a-mot" data-c="182" data-n="2">2 </span><span class="a-mot" data-c="184" data-n="8">minutos </span><span class="a-mot" data-c="192" data-n="3">00 </span><span class="a-mot" data-c="195" data-n="8">segundos</span></span></div>
+<div class="section"><span class="a-mot" data-c="203" data-n="12">Precauciones</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="215" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="215" data-n="12">Advertencia </span><span class="a-mot" data-c="227" data-n="2">: </span><span class="a-mot" data-c="229" data-n="8">Cuidado </span><span class="a-mot" data-c="237" data-n="4">con </span><span class="a-mot" data-c="241" data-n="4">las </span><span class="a-mot" data-c="245" data-n="11">quemaduras </span><span class="a-mot" data-c="256" data-n="8">después </span><span class="a-mot" data-c="264" data-n="3">de </span><span class="a-mot" data-c="267" data-n="8">calentar</span></span></div>
+<div class="section"><span class="a-mot" data-c="275" data-n="11">Composición</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="286" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="286" data-n="13">Ingredientes </span><span class="a-mot" data-c="299" data-n="2">: </span><span class="a-mot" data-c="301" data-n="6">Arroz </span><span class="a-mot" data-c="307" data-n="3">no </span><span class="a-mot" data-c="310" data-n="10">glutinoso </span><span class="a-mot" data-c="320" data-n="9">(Japón), </span><span class="a-mot" data-c="329" data-n="7">pollo, </span><span class="a-mot" data-c="336" data-n="6">salsa </span><span class="a-mot" data-c="342" data-n="3">de </span><span class="a-mot" data-c="345" data-n="6">soja, </span><span class="a-mot" data-c="351" data-n="8">azúcar, </span><span class="a-mot" data-c="359" data-n="7">mirin, </span><span class="a-mot" data-c="366" data-n="11">condimento </span><span class="a-mot" data-c="377" data-n="12">fermentado, </span><span class="a-mot" data-c="389" data-n="9">almidón, </span><span class="a-mot" data-c="398" data-n="7">aceite </span><span class="a-mot" data-c="405" data-n="9">vegetal, </span><span class="a-mot" data-c="414" data-n="11">cebolleta, </span><span class="a-mot" data-c="425" data-n="10">jengibre, </span><span class="a-mot" data-c="435" data-n="5">ajo, </span><span class="a-mot" data-c="440" data-n="5">sal, </span><span class="a-mot" data-c="445" data-n="10">especias, </span><span class="a-mot" data-c="455" data-n="9">extracto </span><span class="a-mot" data-c="464" data-n="3">de </span><span class="a-mot" data-c="467" data-n="10">levadura, </span><span class="a-mot" data-c="477" data-n="11">espesantes </span><span class="a-mot" data-c="488" data-n="9">(almidón </span><span class="a-mot" data-c="497" data-n="11">procesado, </span><span class="a-mot" data-c="508" data-n="10">xantana), </span><span class="a-mot" data-c="518" data-n="12">condimentos </span><span class="a-mot" data-c="530" data-n="15">(aminoácidos), </span><span class="a-mot" data-c="545" data-n="10">colorante </span><span class="a-mot" data-c="555" data-n="10">caramelo, </span><span class="a-mot" data-c="565" data-n="10">regulador </span><span class="a-mot" data-c="575" data-n="3">de </span><span class="a-mot" data-c="578" data-n="2">pH</span></span></div>
+<div class="section"><span class="a-mot" data-c="580" data-n="9">Contenido</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="589" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="589" data-n="7">Nombre </span><span class="a-mot" data-c="596" data-n="2">: </span><span class="a-mot" data-c="598" data-n="5">Bento</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="603" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="603" data-n="10">Contenido </span><span class="a-mot e" data-c="613" data-n="5">neto </span><span class="a-mot" data-c="618" data-n="2">: </span><span class="a-mot" data-c="620" data-n="2">1 </span><span class="a-mot" data-c="622" data-n="7">porción</span></span></div>
+<div class="section"><span class="a-mot" data-c="629" data-n="7">Valores</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="636" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="636" data-n="8">Energía </span><span class="a-mot" data-c="644" data-n="2">: </span><span class="a-mot" data-c="646" data-n="4">680 </span><span class="a-mot" data-c="650" data-n="4">kcal</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="654" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="654" data-n="10">Proteínas </span><span class="a-mot" data-c="664" data-n="2">: </span><span class="a-mot" data-c="666" data-n="5">28.4 </span><span class="a-mot" data-c="671" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="672" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="672" data-n="7">Grasas </span><span class="a-mot" data-c="679" data-n="2">: </span><span class="a-mot" data-c="681" data-n="5">22.1 </span><span class="a-mot" data-c="686" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="687" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="687" data-n="14">Carbohidratos </span><span class="a-mot" data-c="701" data-n="2">: </span><span class="a-mot" data-c="703" data-n="5">88.7 </span><span class="a-mot" data-c="708" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="709" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="709" data-n="9">Azúcares </span><span class="a-mot" data-c="718" data-n="2">: </span><span class="a-mot" data-c="720" data-n="5">84.1 </span><span class="a-mot" data-c="725" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="726" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="726" data-n="6">Fibra </span><span class="a-mot e" data-c="732" data-n="12">alimentaria </span><span class="a-mot" data-c="744" data-n="2">: </span><span class="a-mot" data-c="746" data-n="4">4.6 </span><span class="a-mot" data-c="750" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="751" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="751" data-n="12">Equivalente </span><span class="a-mot e" data-c="763" data-n="3">de </span><span class="a-mot e" data-c="766" data-n="4">sal </span><span class="a-mot" data-c="770" data-n="2">: </span><span class="a-mot" data-c="772" data-n="4">2.8 </span><span class="a-mot" data-c="776" data-n="1">g</span></span></div>
+<div class="section"><span class="a-mot" data-c="777" data-n="8">Detalles</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="785" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="785" data-n="6">Fecha </span><span class="a-mot e" data-c="791" data-n="3">de </span><span class="a-mot e" data-c="794" data-n="10">caducidad </span><span class="a-mot" data-c="804" data-n="2">: </span><span class="a-mot" data-c="806" data-n="6">2024. </span><span class="a-mot" data-c="812" data-n="3">5. </span><span class="a-mot" data-c="815" data-n="3">12 </span><span class="a-mot" data-c="818" data-n="5">23:00</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="823" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="823" data-n="13">Conservación </span><span class="a-mot" data-c="836" data-n="2">: </span><span class="a-mot" data-c="838" data-n="7">Evitar </span><span class="a-mot" data-c="845" data-n="3">la </span><span class="a-mot" data-c="848" data-n="4">luz </span><span class="a-mot" data-c="852" data-n="6">solar </span><span class="a-mot" data-c="858" data-n="9">directa, </span><span class="a-mot" data-c="867" data-n="6">altas </span><span class="a-mot" data-c="873" data-n="13">temperaturas </span><span class="a-mot" data-c="886" data-n="2">y </span><span class="a-mot" data-c="888" data-n="7">humedad</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="895" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="895" data-n="11">Fabricante </span><span class="a-mot" data-c="906" data-n="2">: </span><span class="a-mot" data-c="908" data-n="6">Smile </span><span class="a-mot" data-c="914" data-n="6">Foods </span><span class="a-mot" data-c="920" data-n="5">Co., </span><span class="a-mot" data-c="925" data-n="6">Ltd., </span><span class="a-mot" data-c="931" data-n="4">8-8 </span><span class="a-mot" data-c="935" data-n="10">Nibancho, </span><span class="a-mot" data-c="945" data-n="12">Chiyoda-ku, </span><span class="a-mot" data-c="957" data-n="5">Tokio</span></span></div>
+</div><div class="barre" style=""><div class="rond"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></div><img class="vignette" src="../../img/produit.jpg" alt=""/><div class="rond"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1C1C1E"><circle cx="4.5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19.5" cy="12" r="2"/></svg></div></div><div class="mention" style="background:#FFFFFF">Traducido por IA — puede contener errores</div><div class="a-etat" dir="ltr" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#1C1C1E;z-index:20">
+<div style="position:absolute;top:11px;left:133.5px;width:126px;height:37px;border-radius:19px;background:#000"></div>
+<div style="position:absolute;top:0;left:52px;height:54px;display:flex;align-items:center;font-size:17px;font-weight:600">9:41</div>
+<div style="position:absolute;top:0;right:30px;height:54px;display:flex;align-items:center;gap:6px">
+<svg fill="#1C1C1E" height="12" viewBox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
+<svg fill="#1C1C1E" height="12" viewBox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
+<svg fill="#1C1C1E" height="13" viewBox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#1C1C1E" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
+</div></div>
+<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#1C1C1E;z-index:20"></div>
+</div><script>
+(function () {
+  const Q = s => [...document.querySelectorAll(s)];
+  const V = 520, F = 22;
+  const cells = Q('.a-cell'), fades = Q('.a-fade'), mots = Q('.a-mot'), tete = mots.filter(m => m.dataset.c != null),
+        libres = mots.filter(m => m.dataset.c == null), montes = Q('.a-monte,.a-voile');
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let minuteurs = [], boucle = null;
+  const plus = (el, d) => minuteurs.push(setTimeout(() => el.classList.add('on'), d));
+  const sec = (els, f) => { els.forEach(el => el.style.transition = 'none'); f(); document.body.offsetWidth; els.forEach(el => el.style.transition = ''); };
+  // AU REPOS : l'état final des feuilles (montées), les cellules et le texte en fantômes.
+  function reset() {
+    minuteurs.forEach(clearTimeout); minuteurs = [];
+    if (boucle) cancelAnimationFrame(boucle); boucle = null;
+    sec([...cells, ...fades, ...mots, ...montes], () => { [...cells, ...fades, ...mots].forEach(el => el.classList.remove('on')); montes.forEach(el => el.classList.remove('bas')); });
+  }
+  function jouer() {
+    reset();
+    if (calme) { [...cells, ...fades, ...mots].forEach(el => el.classList.add('on')); return; }
+    let t = 250;
+    if (montes.length) {
+      // la feuille repart d'en bas, puis monte (CarteSocle : ressort 0,3 / 0,9 ; feuille d'iOS)
+      sec(montes, () => montes.forEach(el => el.classList.add('bas')));
+      minuteurs.push(setTimeout(() => montes.forEach(el => el.classList.remove('bas')), 200));
+      t += 450;
+    }
+    cells.forEach((el, i) => plus(el, t + i * 90));
+    t += cells.length * 90;
+    libres.forEach((el, i) => plus(el, t + i * 160));
+    t += libres.length * 160;
+    fades.forEach((el, i) => plus(el, t + i * 300));
+    if (tete.length) {
+      // la tête d'écriture de TexteQuiCoule : chaque mot s'allume quand elle l'atteint, en fondu sur sa longueur + 22
+      const vus = tete.filter(el => el.getBoundingClientRect().top < innerHeight);
+      tete.filter(el => !vus.includes(el)).forEach(el => el.classList.add('on'));
+      vus.forEach(el => { if (!el.classList.contains('puce-rond')) el.style.transitionDuration = ((+el.dataset.n + F) / V).toFixed(3) + 's'; });
+      let i = 0; const t0 = performance.now() + 250;
+      const pas = now => {
+        const h = (now - t0) / 1000 * V;
+        while (i < vus.length && +vus[i].dataset.c <= h) vus[i++].classList.add('on');
+        boucle = i < vus.length ? requestAnimationFrame(pas) : null;
+      };
+      boucle = requestAnimationFrame(pas);
+    }
+  }
+  addEventListener('message', e => { if (e.data === 'jouer') jouer(); if (e.data === 'reset') reset(); });
+  parent.postMessage({pret: location.pathname}, '*');
+})();
+</script></body></html>

@@ -1,0 +1,115 @@
+{
+ "ms": 4562,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Grillet teriyaki-kylling matboks",
+  "allergenes": [
+   "hvete",
+   "egg",
+   "soya",
+   "kylling"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Oppvarming i mikrobølgeovn 500W",
+      "v": "2 minutter 30 sekunder"
+     },
+     {
+      "l": "Oppvarming i mikrobølgeovn 600W",
+      "v": "2 minutter 00 sekunder"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Advarsel",
+      "v": "Vær forsiktig så du ikke brenner deg etter oppvarming"
+     },
+     {
+      "l": "Oppbevaring",
+      "v": "Unngå direkte sollys, høy temperatur og høy luftfuktighet"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Ingredienser",
+      "v": "Ris, kylling, soyasaus, sukker, mirin, fermentert krydder, stivelse, vegetabilsk olje, vårløk, ingefær, hvitløk, salt, krydder, gjærekstrakt, fortykningsmiddel, smaksforsterker, karamellfarge, pH-regulator"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Innhold",
+      "v": "1 porsjon"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energi",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Protein",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Fett",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Karbohydrater",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Sukkerarter",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Kostfiber",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Salt",
+      "v": "2.8 g"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Siste forbruksdag",
+      "v": "2024. 5. 12 kl. 23:00"
+     },
+     {
+      "l": "Produsent",
+      "v": "Smile Foods Co., Ltd."
+     },
+     {
+      "l": "Adresse",
+      "v": "8-8 Nibancho, Chiyoda-ku, Tokyo"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.346,
+ "depense": 47.93,
+ "jetons2": [
+  449,
+  793
+ ]
+}

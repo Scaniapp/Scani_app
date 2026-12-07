@@ -1,0 +1,44 @@
+{
+ "ms": 3316,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Quy định cấm đỗ xe",
+  "sections": [
+   {
+    "t": "Thời gian cấm",
+    "l": [
+     "8:00 đến 20:00",
+     "Trừ chủ nhật và ngày lễ"
+    ]
+   },
+   {
+    "t": "Xe được phép đỗ",
+    "l": [
+     "Xe bốc dỡ hàng hóa tối đa 30 phút",
+     "Xe người khuyết tật có giấy phép và biển báo",
+     "Taxi đón trả khách tối đa 3 phút"
+    ]
+   },
+   {
+    "t": "Xử lý vi phạm",
+    "l": [
+     "Xe đỗ trái phép sẽ bị phạt",
+     "Xe bị bỏ lại sẽ bị cẩu đi"
+    ]
+   },
+   {
+    "t": "Liên hệ hỗ trợ",
+    "l": [
+     "Văn phòng công trình công cộng quận Nishi",
+     "Số điện thoại 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.158,
+ "depense": 80.38,
+ "jetons2": [
+  254,
+  264
+ ]
+}

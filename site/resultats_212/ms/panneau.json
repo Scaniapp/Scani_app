@@ -1,0 +1,44 @@
+{
+ "ms": 2700,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Larangan meletak kenderaan",
+  "sections": [
+   {
+    "t": "Waktu larangan",
+    "l": [
+     "8:00 hingga 20:00",
+     "Kecuali hari Ahad dan cuti umum"
+    ]
+   },
+   {
+    "t": "Kenderaan dibenarkan",
+    "l": [
+     "Kenderaan memuat turun barang (maksimum 30 minit)",
+     "Kenderaan orang kurang upaya dengan pelekat khas",
+     "Teksi untuk mengambil atau menurunkan penumpang (maksimum 3 minit)"
+    ]
+   },
+   {
+    "t": "Tindakan undang-undang",
+    "l": [
+     "Kenderaan akan disaman",
+     "Kenderaan akan ditunda jika ditinggalkan"
+    ]
+   },
+   {
+    "t": "Hubungi pejabat",
+    "l": [
+     "Pejabat Kerja Raya Nishi-ku",
+     "06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.158,
+ "depense": 44.08,
+ "jetons2": [
+  254,
+  266
+ ]
+}

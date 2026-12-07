@@ -1,0 +1,44 @@
+{
+ "ms": 3077,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Park Yasağı Kuralları",
+  "sections": [
+   {
+    "t": "Yasak Kapsamı",
+    "l": [
+     "Burası park yasağı bölgesidir.",
+     "Kurallara uymayan araçlar çekilebilir."
+    ]
+   },
+   {
+    "t": "Yasak Saatleri",
+    "l": [
+     "08:00 - 20:00 saatleri arası yasaktır.",
+     "Pazar ve resmi tatil günleri hariçtir."
+    ]
+   },
+   {
+    "t": "İstisnai Durumlar",
+    "l": [
+     "Yük indirme bindirme yapan araçlar (30 dakika sınırı).",
+     "Engelli park izni olan araçlar (belgeyi göstermek şartıyla).",
+     "Taksi yolcu indirme bindirme (3 dakika sınırı)."
+    ]
+   },
+   {
+    "t": "İletişim Bilgileri",
+    "l": [
+     "Osaka Şehri İnşaat Bürosu Nishi Bölgesi Bayındırlık Ofisi",
+     "Telefon 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.167,
+ "depense": 75.26,
+ "jetons2": [
+  254,
+  302
+ ]
+}

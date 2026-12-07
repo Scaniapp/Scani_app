@@ -1,0 +1,83 @@
+{
+ "ms": 3257,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Airconditioning afstandsbediening",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "Aan- en uitknop"
+   },
+   {
+    "o": "冷房",
+    "t": "Koelstand"
+   },
+   {
+    "o": "暖房",
+    "t": "Verwarmingsstand"
+   },
+   {
+    "o": "除湿",
+    "t": "Ontvochtigingsstand"
+   },
+   {
+    "o": "送風",
+    "t": "Ventilatiestand"
+   },
+   {
+    "o": "温度",
+    "t": "Temperatuur instellen"
+   },
+   {
+    "o": "風向",
+    "t": "Luchtstroomrichting aanpassen"
+   },
+   {
+    "o": "風量",
+    "t": "Ventilatiesnelheid instellen"
+   },
+   {
+    "o": "スイング",
+    "t": "Luchtstroom laten bewegen"
+   },
+   {
+    "o": "タイマー",
+    "t": "Timer instellingen"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Inschakeltimer"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Uitschakeltimer"
+   },
+   {
+    "o": "取消",
+    "t": "Annuleren"
+   },
+   {
+    "o": "メニュー",
+    "t": "Menu openen"
+   },
+   {
+    "o": "快適",
+    "t": "Comfortstand"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Reiniging binnenzijde starten door twee seconden in te drukken"
+   }
+  ],
+  "notes": [
+   "De huidige instellingen worden op het scherm getoond.",
+   "Houd de knop voor interne reiniging twee seconden ingedrukt om deze functie te activeren."
+  ]
+ },
+ "yen": 0.196,
+ "depense": 51.52,
+ "jetons2": [
+  174,
+  518
+ ]
+}

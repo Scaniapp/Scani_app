@@ -1,0 +1,44 @@
+{
+ "ms": 3597,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Divieto di sosta",
+  "sections": [
+   {
+    "t": "Regole generali",
+    "l": [
+     "È vietato parcheggiare in quest'area.",
+     "La sosta irregolare comporta sanzioni."
+    ]
+   },
+   {
+    "t": "Orari vietati",
+    "l": [
+     "Dalle 8:00 alle 20:00",
+     "Esclusi domeniche e festivi"
+    ]
+   },
+   {
+    "t": "Veicoli ammessi",
+    "l": [
+     "Carico e scarico merci per 30 minuti",
+     "Veicoli autorizzati per disabili con contrassegno",
+     "Taxi per salita e discesa passeggeri per 3 minuti"
+    ]
+   },
+   {
+    "t": "Conseguenze e contatti",
+    "l": [
+     "I veicoli in sosta vietata saranno rimossi",
+     "Ufficio tecnico di Osaka Nishi 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.161,
+ "depense": 30.35,
+ "jetons2": [
+  254,
+  277
+ ]
+}

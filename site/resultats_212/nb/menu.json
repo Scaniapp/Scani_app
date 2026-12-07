@@ -1,0 +1,310 @@
+{
+ "ms": 7462,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Anbefalinger",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Dagens sashimi-tallerken",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Sesongens fiskecarpaccio",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Lettstekt wagyu-biff",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Japansk omelett",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Sesongens tempura-tallerken",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Frityrstekt",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Fritert kylling",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Fritert blekksprut",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Fritert kyllingbrusk",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Pommes frites",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Fritert østers",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Fritert hestemakrell",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Tempura-kylling",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Fritert tofu i kraft",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Ris og nudler",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Sjømatbolle",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Tunfiskbolle",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Kylling- og eggbolle",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Grillet risball (2 stk)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Ris med te (plomme, laks, torskerogn)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Kald bokhvetenudler",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Varm hvetenudelsuppe",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Stekte nudler",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Forretter",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Edamamebønner",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Kald tomat",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Knust agurk",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Vanedannende kål",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Hai-brusk med plomme",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Marinert ildflueblekksprut",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Kald tofu",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Syltede grønnsaker",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Grillet",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Grillet kyllinglår med salt",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Kyllingkjøttboller (saus eller salt)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Kullgrillet storfekjøtt",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Grillet makrell med salt",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Grillet atka-makrell",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Tørket blekksprut",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Grillet rokke-finne",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Smørstekt shiitake-sopp",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Dessert",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Vaniljeis",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Matcha-is",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Svart sesam-is",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Warabi-mochi",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Matcha warabi-mochi",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Hjemmelaget pudding",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Drikke",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Fatøl",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Flaskeøl",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Sake",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Shochu (potet eller bygg)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Highball",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Sitronsour",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Oolong-te med shochu",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Grønn te med shochu",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Alkoholfri drikke",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "yen": 0.65,
+ "depense": 47.07,
+ "jetons2": [
+  520,
+  1899
+ ]
+}

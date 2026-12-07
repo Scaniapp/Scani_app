@@ -1,0 +1,82 @@
+{
+ "ms": 3450,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Control remoto de aire acondicionado",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "Encender o apagar el equipo"
+   },
+   {
+    "o": "冷房",
+    "t": "Modo de enfriamiento"
+   },
+   {
+    "o": "暖房",
+    "t": "Modo de calefacción"
+   },
+   {
+    "o": "除湿",
+    "t": "Modo de deshumidificación"
+   },
+   {
+    "o": "送風",
+    "t": "Modo de ventilación"
+   },
+   {
+    "o": "温度",
+    "t": "Ajustar la temperatura"
+   },
+   {
+    "o": "風向",
+    "t": "Ajustar la dirección del aire"
+   },
+   {
+    "o": "風量",
+    "t": "Ajustar la velocidad del ventilador"
+   },
+   {
+    "o": "スイング",
+    "t": "Activar el movimiento de las rejillas"
+   },
+   {
+    "o": "タイマー",
+    "t": "Configurar el temporizador"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Programar hora de encendido"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Programar hora de apagado"
+   },
+   {
+    "o": "取消",
+    "t": "Cancelar la configuración"
+   },
+   {
+    "o": "メニュー",
+    "t": "Abrir el menú de opciones"
+   },
+   {
+    "o": "快適",
+    "t": "Activar modo de confort"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Limpieza interna al presionar dos segundos"
+   }
+  ],
+  "notes": [
+   "Mantenga presionado el botón de limpieza interna durante dos segundos para activarlo."
+  ]
+ },
+ "yen": 0.192,
+ "depense": 15.51,
+ "jetons2": [
+  174,
+  504
+ ]
+}

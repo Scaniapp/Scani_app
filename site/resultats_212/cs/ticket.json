@@ -1,0 +1,114 @@
+{
+ "ms": 4944,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "zelený čaj 500ml",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "zelený čaj 500ml",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "zelený čaj 500ml",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "rýžový trojúhelník s lososem",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "rýžový trojúhelník s lososem",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "rýžový trojúhelník s tuňákem a majonézou",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "smažené kuře",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "vaječný sendvič",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "kuřecí salát",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "instantní nudle se sójovou omáčkou",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "brambůrky solené",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "bílý jogurt",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "bílý jogurt",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "banán",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "vejce 6 kusů",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "mléko 1 litr",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "ledová káva bez cukru",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "mentolová žvýkačka",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "velká nákupní taška",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "členství T-point 1234567890123",
+   "v aplikaci jsou slevové kupóny"
+  ]
+ },
+ "yen": 0.364,
+ "depense": 7.91,
+ "jetons2": [
+  351,
+  900
+ ]
+}

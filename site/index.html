@@ -16,7 +16,10 @@
 <style>
 :root{
   --ink:#1C1C1E; --ink2:rgba(28,28,30,.62);
-  --teal:#0E7C90; --mist:#EAF3F5;   /* --mist : le SEUL fond du site, partout */
+  --teal:#09789A; --mist:#EAF3F5;   /* --mist : le SEUL fond du site, partout */
+  /* la teinte du logo 2.1 (S cyan #0BBAD3 → #0A7FA0), assombrie juste ce qu'il faut pour le texte blanc :
+     --teal 5,0:1 sous le blanc (4,5:1 sur --mist) ; la section bleue va de 4,6:1 (haut) à 6,1:1 (bas) */
+  --bleu-haut:#0A7FA0; --bleu-bas:#086A88;
   --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter",system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;
   --display:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter",system-ui,sans-serif;
   --hautpage:calc(env(safe-area-inset-top) + 8px);
@@ -103,22 +106,22 @@ a{color:inherit}
 .centre .in{width:100%;max-width:1100px;margin:0 auto}
 
 
-/* Neuf types */
+/* Dix types */
 /* la fin : turquoise, tout réuni (types, 50 langues, badge, pied de page) */
 /* Safari 26 teinte ses barres avec le fond de la PAGE : sur cette section, la page passe en turquoise
    (le carrousel a son propre fond, il ne change pas) */
-html.fond-turquoise,html.fond-turquoise body{background:var(--teal)}
+html.fond-turquoise,html.fond-turquoise body{background:var(--bleu-bas)}
 /* …mais il ne suit pas le fond en direct : il prend la couleur d'un élément FIXE collé au bas de l'écran
    (la « bande » d'avant). Ici on s'en sert : une bande turquoise, seulement sur cette section */
-.teinte{display:none;position:fixed;left:0;right:0;bottom:0;height:44px;background:var(--teal);pointer-events:none}
+.teinte{display:none;position:fixed;left:0;right:0;bottom:0;height:44px;background:var(--bleu-bas);pointer-events:none}
 html.fond-turquoise .teinte{display:block}
-.kinds{background:var(--teal);color:#fff;text-align:center;padding-bottom:var(--sous)}
+.kinds{background:linear-gradient(180deg,var(--bleu-haut),var(--bleu-bas));color:#fff;text-align:center;padding-bottom:var(--sous)}
 .kinds .in{margin-top:auto}
 .fin-store{margin-top:32px}
-.kinds .acc{color:rgba(255,255,255,.62)}
+.kinds .acc{color:rgba(255,255,255,.7)}   /* ≥ 3:1 en haut du dégradé (titre en grand) */
 .kinds .h{font-size:clamp(36px,5vw,64px)}
 .kinds .sous{font-size:clamp(17px,1.8vw,21px);font-weight:600;color:#fff;margin:12px auto 28px}
-/* les 9 types : une pastille d'un mot chacun (icône + nom), comme les puces de l'app */
+/* les 10 types : une pastille d'un mot chacun (icône + nom), comme les puces de l'app */
 .puces9{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:640px;margin:0 auto}
 .kind{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 16px 0 12px;border-radius:22px;background:#fff;color:var(--ink)}
 .kind svg{width:20px;height:20px;stroke:var(--teal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -127,7 +130,7 @@ html.fond-turquoise .teinte{display:block}
 /* Fin */
 /* au-dessus de la bande .teinte (fixe, 44 px, même turquoise) : dessous, les liens Privacy/Support
    étaient à l'écran mais invisibles (vu par Mathias le 2026-10-06) */
-footer{position:relative;z-index:2;margin-top:auto;color:rgba(255,255,255,.72);font-size:14px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:16px max(16px,4vw) calc(16px + env(safe-area-inset-bottom));border-top:1px solid rgba(255,255,255,.18)}
+footer{position:relative;z-index:2;margin-top:auto;color:rgba(255,255,255,.8);font-size:14px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:16px max(16px,4vw) calc(16px + env(safe-area-inset-bottom));border-top:1px solid rgba(255,255,255,.18)}
 footer nav{display:flex;gap:22px;flex-wrap:wrap}
 footer a{text-decoration:none}
 footer a:hover{color:#fff}
@@ -197,7 +200,7 @@ footer a:hover{color:#fff}
 
 <section class="centre kinds" id="types">
   <div class="in">
-    <h2 class="h"><span>If it's written,</span><span class="acc">Scani reads it.</span></h2>
+    <h2 class="h"><span>If you can see it,</span><span class="acc">Scani explains it.</span></h2>
     <p class="sous">50 languages.</p>
     <div class="puces9" id="puces9"></div>
     <a class="store fin-store" href="https://apps.apple.com/app/id6761646868" aria-label="Download on the App Store">
@@ -257,7 +260,7 @@ function poserCartes(L) {
 cadrer();
 addEventListener('resize', cadrer);
 
-/* ── Les neuf types (les cartes de l'onboarding) ── */
+/* ── Les dix types (les cartes de l'onboarding, puis Photo, la photo sans texte de la 2.1) ── */
 const ICONES = {
   menu: '<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>',
   ticket: '<path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/>',
@@ -267,13 +270,15 @@ const ICONES = {
   instructions: '<path d="M10 12h11M10 18h11M10 6h11"/><path d="M4 10h2M4 6h1v4"/><path d="M6 18H4c0-1 2-2 2-3s-1-1.5-2-1"/>',
   cours: '<path d="M21.42 10.92a1 1 0 0 0-.02-1.84L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.83l8.57 3.91a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>',
   quiz: '<rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/>',
-  appareil: '<rect width="18" height="20" x="3" y="2" rx="2"/><path d="M3 6h3M17 6h.01"/><circle cx="12" cy="13" r="5"/><path d="M12 18a2.5 2.5 0 0 0 0-5 2.5 2.5 0 0 1 0-5"/>'
+  appareil: '<rect width="18" height="20" x="3" y="2" rx="2"/><path d="M3 6h3M17 6h.01"/><circle cx="12" cy="13" r="5"/><path d="M12 18a2.5 2.5 0 0 0 0-5 2.5 2.5 0 0 1 0-5"/>',
+  photo: '<rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/>'
 };
-const TYPES = ['menu', 'ticket', 'produit', 'document', 'panneau', 'instructions', 'cours', 'quiz', 'appareil'];
+const TYPES = ['menu', 'ticket', 'produit', 'document', 'panneau', 'instructions', 'cours', 'quiz', 'appareil', 'photo'];
 // les pastilles sont de simples étiquettes : des liens vers le carrousel ont été essayés le 2026-10-02,
 // mais cours et quiz n'y ont pas d'écran (un bouton sur deux mort) et Safari ratait la remontée
 function remplirTypes(T) {
-  $('#puces9').innerHTML = TYPES.map((k, i) =>
+  // filtre : un ancien langues.js en cache (9 types) ne casse pas la page
+  $('#puces9').innerHTML = TYPES.filter((k, i) => T.types[i]).map((k, i) =>
     `<div class="kind"><svg viewBox="0 0 24 24" aria-hidden="true">${ICONES[k]}</svg><b>${esc(T.types[i][0])}</b></div>`).join('');
 }
 

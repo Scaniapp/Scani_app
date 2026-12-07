@@ -1,0 +1,312 @@
+{
+ "ms": 6893,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Rekomendacijos",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Šviežios žuvies rinkinys",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Sezoninės žuvies karpačas",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Jautienos kepsnys",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Japoniškas omletas",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Sezoninių daržovių tempura",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Kepti patiekalai",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Kepta vištiena",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Keptas aštuonkojis",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Kepta kremzlė",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Gruzdintos bulvytės",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Keptos austrės",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Kepta stauridė",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Vištienos tempura",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Keptas tofu",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Ryžiai ir makaronai",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Jūros gėrybių dubenėlis",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Tuno dubenėlis",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Vištienos ir kiaušinių dubenėlis",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Kepti ryžių rutuliukai (2 vnt.)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Ryžiai su arbata (slyva, lašiša, ikrai)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Šalti grikiai",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Udon makaronai",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Kepti makaronai",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Užkandžiai",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Edamame pupelės",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Šalti pomidorai",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Agurkai",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Kopūstai",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Ryklio kremzlė su slyvomis",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Marinuoti kalmarai",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Šaltas tofu",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Marinuotų daržovių rinkinys",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Grilio patiekalai",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Kepta vištiena su druska",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Vištienos kukuliai (padažas/druska)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Ant anglių kepta jautiena",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Kepta skumbrė",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Kepta žuvis",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Džiovintas kalmaras",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Kepta rajų pelekų džiovinta mėsa",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Kepti grybai su sviestu",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Desertai",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Vaniliniai ledai",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Žaliosios arbatos ledai",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Juodojo sezamo ledai",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Varabi mochi",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Žaliosios arbatos varabi mochi",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Naminis pudingas",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Gėrimai",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Pilstomas alus",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Butelinis alus",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Sakė",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Šočiu (bulvių/miežių)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Viskis su soda",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Citrinų kokteilis",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Ulongo arbata su alkoholiu",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Žalioji arbata su alkoholiu",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Gaivieji gėrimai",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "Kainos nurodytos jenomis."
+  ]
+ },
+ "yen": 0.67,
+ "depense": 38.45,
+ "jetons2": [
+  520,
+  1981
+ ]
+}

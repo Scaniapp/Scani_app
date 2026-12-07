@@ -1,0 +1,46 @@
+{
+ "ms": 3499,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Pysäköintikieltoalueen säännöt",
+  "sections": [
+   {
+    "t": "Kielto ja seuraukset",
+    "l": [
+     "Pysäköinti on kielletty.",
+     "Luvaton pysäköinti johtaa valvontatoimiin.",
+     "Hylätyt ajoneuvot hinataan pois."
+    ]
+   },
+   {
+    "t": "Kieltoajat",
+    "l": [
+     "Klo 8:00 - 20:00",
+     "Ei koske sunnuntaita tai pyhäpäiviä"
+    ]
+   },
+   {
+    "t": "Sallitut ajoneuvot",
+    "l": [
+     "Tavaroiden lastaus (enintään 30 minuuttia)",
+     "Vammaisten pysäköintiluvalla (lupa esillä)",
+     "Taksien matkustajien nousu (enintään 3 minuuttia)"
+    ]
+   },
+   {
+    "t": "Yhteystiedot",
+    "l": [
+     "Osakan kaupungin rakennusvirasto",
+     "Nishi-ku tekninen toimisto",
+     "Puhelin 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.175,
+ "depense": 16.7,
+ "jetons2": [
+  254,
+  336
+ ]
+}

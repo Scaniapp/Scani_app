@@ -1,0 +1,115 @@
+{
+ "ms": 4333,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "chá verde 500ml",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "chá verde 500ml",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "chá verde 500ml",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "bolinho de arroz com salmão",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "bolinho de arroz com salmão",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "bolinho de arroz com atum e maionese",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "frango frito",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "sanduíche de ovo",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "salada de frango",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "macarrão instantâneo sabor shoyu",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "batata frita salgada",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "iogurte",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "iogurte",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "banana",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "cartela com 6 ovos",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "leite 1 litro",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "café gelado sem açúcar",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "chiclete de menta",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "sacola plástica grande",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "Pagamento em dinheiro",
+   "Troco de 347 ienes",
+   "Cartão de fidelidade T usado"
+  ]
+ },
+ "yen": 0.352,
+ "depense": 57.88,
+ "jetons2": [
+  351,
+  854
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "ms": 8084,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Suositukset",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Päivän sashimi-lajitelma",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Kauden kalacarpaccio",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Wagyu-härän tataki",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Japanilainen munakas",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Kauden tempura-lajitelma",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Uppopaistetut",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Uppopaistettua kanaa",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Uppopaistettua mustekalaa",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Uppopaistettua rustoa",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Ranskalaiset perunat",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Uppopaistettuja ostereita",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Uppopaistettua piikkimakrillia",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Tempura-kanaa",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Uppopaistettua tofua",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Riisi ja nuudelit",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Mereneläväkulho",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Tonnikalakulho",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Kana-munakulho",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Paistettu riisipallo (2 kpl)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Teeriisipuuro (luumu, lohi tai mäti)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Kylmät tattarinuudelit",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Udon-nuudelikeitto",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Paistetut nuudelit",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Alkuruoat",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Edamame-pavut",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Kylmä tomaatti",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Murskattu kurkku",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Koukuttava kaali",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Hainrustoa luumulla",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Marinoitua kalmaria",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Kylmä tofu",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Suolakurkkulajitelma",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Grillatut",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Suolattua grillattua kanaa",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Kanapyörykät (kastikkeella tai suolalla)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Hiiligrillattua naudanlihaa",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Suolattua grillattua makrillia",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Grillattua hokke-kalaa",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Kuivattua grillattua kalmaria",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Grillattua rauskun evää",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Voissa paistettuja siitakesieniä",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Jälkiruoat",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Vaniljajäätelö",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Matchajäätelö",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Mustaseesamijäätelö",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Warabi-mochi",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Matcha-warabi-mochi",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Kotitekoinen vanukas",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Juomat",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Hanaolut",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Pullo-olut",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Sake",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Shochu (peruna tai ohra)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Highball-drinkki",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Sitruunasour",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Oolong-tee-drinkki",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Vihreä tee -drinkki",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Virvoitusjuomat",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "yen": 0.663,
+ "depense": 16.17,
+ "jetons2": [
+  520,
+  1953
+ ]
+}

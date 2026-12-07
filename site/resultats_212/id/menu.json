@@ -1,0 +1,310 @@
+{
+ "ms": 6635,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Rekomendasi",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Sashimi hari ini",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Carpaccio ikan musiman",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Daging sapi wagyu panggang setengah matang",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Telur dadar gulung kaldu",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Tempura musiman",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Gorengan",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Ayam goreng",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Gurita goreng",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Tulang rawan ayam goreng",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Kentang goreng",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Tiram goreng",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Ikan kembung goreng",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Tempura ayam",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Tahu goreng kuah kaldu",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Nasi dan Mie",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Nasi mangkuk seafood",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Nasi mangkuk tuna",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Nasi mangkuk ayam dan telur",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Nasi kepal panggang (2 buah)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Nasi kuah teh (plum, salmon, telur ikan)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Mie soba dingin",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Mie udon kuah",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Mie goreng",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Hidangan Pembuka",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Kacang kedelai Jepang",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Tomat dingin",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Timun geprek",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Kubis bumbu",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Tulang rawan hiu dengan plum",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Cumi kunang-kunang asin",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Tahu dingin",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Acar sayuran",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Panggangan",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Paha ayam panggang garam",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Bakso ayam (saus/garam)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Daging sapi panggang arang",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Ikan makarel panggang garam",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Ikan hokke kering panggang",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Cumi kering panggang",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Sirip ikan pari panggang",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Jamur shiitake panggang mentega",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Makanan Penutup",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Es krim vanila",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Es krim matcha",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Es krim wijen hitam",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Kue kenyal warabimochi",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Kue kenyal matcha",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Puding buatan sendiri",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Minuman",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Bir draft",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Bir botol",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Sake",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Shochu (ubi/gandum)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Highball",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Lemon sour",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Teh oolong campur shochu",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Teh hijau campur shochu",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Minuman ringan",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "yen": 0.639,
+ "depense": 28.15,
+ "jetons2": [
+  520,
+  1852
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "ms": 4302,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Bento ayam teriyaki panggang api",
+  "allergenes": [
+   "Gandum",
+   "Telur",
+   "Soya",
+   "Ayam"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "500W",
+      "v": "2 minit 30 saat"
+     },
+     {
+      "l": "600W",
+      "v": "2 minit 00 saat"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Amaran",
+      "v": "Panas selepas dipanaskan, berhati-hati supaya tidak melecur"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Bahan",
+      "v": "Beras Jepun, ayam, kicap, gula, mirin, perasa ditapai, kanji, minyak sayuran, daun bawang, halia, bawang putih, garam, rempah, ekstrak yis, pemekat, perasa, pewarna karamel, pengatur pH"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Kandungan",
+      "v": "1 hidangan"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Tarikh luput",
+      "v": "12 Mei 2024, 11 malam"
+     },
+     {
+      "l": "Penyimpanan",
+      "v": "Elakkan cahaya matahari terus, suhu tinggi dan kelembapan"
+     },
+     {
+      "l": "Pengilang",
+      "v": "Smile Foods Co., Ltd., Chiyoda-ku, Tokyo"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Tenaga",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Protein",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Lemak",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Karbohidrat",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Gula",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Serat",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Garam",
+      "v": "2.8 g"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.326,
+ "depense": 44.4,
+ "jetons2": [
+  443,
+  711
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "ms": 6658,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Aanraders",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Sashimi van de dag",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Carpaccio van seizoensvis",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Geschroeide Wagyu-rund",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Japanse omelet",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Tempura van seizoensgroenten",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Gefrituurd",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Gefrituurde kip",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Gefrituurde octopus",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Gefrituurd kraakbeen",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Friet",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Gefrituurde oesters",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Gefrituurde makreel",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Kip tempura",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Gefrituurde tofu",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Rijst en noedels",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Rijst met verse vis",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Rijst met tonijn",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Rijst met kip en ei",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Gegrilde rijstbal (2 stuks)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Rijst in thee (pruim, zalm of viskuit)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Koude boekweitnoedels",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Udon noedels in bouillon",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Gebakken noedels",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Voorgerechten",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Edamame bonen",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Gekoelde tomaat",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Gekneusde komkommer",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Verslavende kool",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Kraakbeen met pruim",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Gepekelde inktvis",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Koude tofu",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Gemengde ingelegde groenten",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Gegrild",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Gegrilde kippendij met zout",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Kippengehaktballetjes (saus of zout)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Gegrilde runderlende",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Gegrilde makreel met zout",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Gedroogde en gegrilde vis",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Gedroogde en gegrilde inktvis",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Gegrilde roggenvin",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Gegrilde shiitake met boter",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Nagerechten",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Vanille-ijs",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Matcha-ijs",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Zwarte sesam-ijs",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Warabi mochi",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Matcha warabi mochi",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Huisgemaakte pudding",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Dranken",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Bier van de tap",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Bier in fles",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Sake",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Shochu (aardappel of gerst)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Highball",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Citroen sour",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Oolong thee met shochu",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Groene thee met shochu",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Frisdrank",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "yen": 0.654,
+ "depense": 50.48,
+ "jetons2": [
+  520,
+  1915
+ ]
+}

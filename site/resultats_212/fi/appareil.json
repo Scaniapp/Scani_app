@@ -1,0 +1,83 @@
+{
+ "ms": 3467,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Ilmalämpöpumpun kaukosäädin",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "Käynnistys ja sammutus"
+   },
+   {
+    "o": "冷房",
+    "t": "Jäähdytystoiminto"
+   },
+   {
+    "o": "暖房",
+    "t": "Lämmitystoiminto"
+   },
+   {
+    "o": "除湿",
+    "t": "Kosteudenpoisto"
+   },
+   {
+    "o": "送風",
+    "t": "Tuuletustoiminto"
+   },
+   {
+    "o": "温度",
+    "t": "Lämpötilan säätö"
+   },
+   {
+    "o": "風向",
+    "t": "Ilman suuntaus"
+   },
+   {
+    "o": "風量",
+    "t": "Puhallusnopeus"
+   },
+   {
+    "o": "スイング",
+    "t": "Säleikön heilautus"
+   },
+   {
+    "o": "タイマー",
+    "t": "Ajastimen asetukset"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Käynnistysajastin"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Sammutusajastin"
+   },
+   {
+    "o": "取消",
+    "t": "Asetusten peruutus"
+   },
+   {
+    "o": "メニュー",
+    "t": "Valikko"
+   },
+   {
+    "o": "快適",
+    "t": "Mukavuustila"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Sisäpuhdistus pitkällä painalluksella"
+   }
+  ],
+  "notes": [
+   "Kaukosäädin ohjaa ilmalämpöpumppua langattomasti.",
+   "Sisäpuhdistus-toiminto vaatii kahden sekunnin painalluksen."
+  ]
+ },
+ "yen": 0.201,
+ "depense": 17.25,
+ "jetons2": [
+  174,
+  541
+ ]
+}

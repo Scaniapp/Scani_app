@@ -1,0 +1,111 @@
+{
+ "ms": 4757,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Gegrillte Teriyaki-Hähnchen-Bento-Box",
+  "allergenes": [
+   "Weizen",
+   "Ei",
+   "Soja",
+   "Hähnchen"
+  ],
+  "rubriques": [
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Zutaten",
+      "v": "Reis (japanisch), Hähnchen, Sojasauce, Zucker, Mirin, fermentiertes Würzmittel, Stärke, Pflanzenöl, Frühlingszwiebeln, Ingwer, Knoblauch, Salz, Gewürze, Hefeextrakt, Verdickungsmittel (modifizierte Stärke, Xanthan), Würzmittel (Aminosäuren), Karamellfarbe, pH-Regulator"
+     }
+    ]
+   },
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Mikrowelle 500W",
+      "v": "2 Minuten 30 Sekunden"
+     },
+     {
+      "l": "Mikrowelle 600W",
+      "v": "2 Minuten 00 Sekunden"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Warnung",
+      "v": "Nach dem Erhitzen heiß, Vorsicht vor Verbrennungen"
+     },
+     {
+      "l": "Lagerung",
+      "v": "Vor direktem Sonnenlicht, hoher Temperatur und Feuchtigkeit schützen"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energie",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Eiweiß",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Fett",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Kohlenhydrate",
+      "v": "88.7 g"
+     },
+     {
+      "l": "davon Zucker",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Ballaststoffe",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Salz",
+      "v": "2.8 g"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Inhalt",
+      "v": "1 Portion"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Verbrauchsdatum",
+      "v": "12.05.2024 23:00 Uhr"
+     },
+     {
+      "l": "Hersteller",
+      "v": "Smile Foods Co., Ltd., Chiyoda-ku, Tokio"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.336,
+ "depense": 11.82,
+ "jetons2": [
+  443,
+  755
+ ]
+}

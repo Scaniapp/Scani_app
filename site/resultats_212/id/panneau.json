@@ -1,0 +1,45 @@
+{
+ "ms": 2859,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Larangan parkir kendaraan",
+  "sections": [
+   {
+    "t": "Aturan parkir",
+    "l": [
+     "Dilarang parkir di area ini.",
+     "Pelanggaran akan ditindak tegas.",
+     "Kendaraan ilegal bisa diderek."
+    ]
+   },
+   {
+    "t": "Waktu larangan",
+    "l": [
+     "Jam 8:00 sampai 20:00.",
+     "Berlaku setiap hari kecuali Minggu dan hari libur."
+    ]
+   },
+   {
+    "t": "Pengecualian parkir",
+    "l": [
+     "Kendaraan bongkar muat maksimal 30 menit.",
+     "Kendaraan disabilitas dengan tanda izin resmi.",
+     "Taksi untuk naik turun penumpang maksimal 3 menit."
+    ]
+   },
+   {
+    "t": "Kontak pengelola",
+    "l": [
+     "Kantor Pekerjaan Umum Distrik Nishi.",
+     "Telepon 06-6531-7200."
+    ]
+   }
+  ]
+ },
+ "yen": 0.159,
+ "depense": 28.66,
+ "jetons2": [
+  254,
+  269
+ ]
+}

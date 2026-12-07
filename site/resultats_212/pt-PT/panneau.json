@@ -1,0 +1,44 @@
+{
+ "ms": 2825,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Proibição de estacionamento",
+  "sections": [
+   {
+    "t": "Regras de estacionamento",
+    "l": [
+     "É proibido estacionar nesta zona.",
+     "O estacionamento ilegal será multado ou o veículo será rebocado."
+    ]
+   },
+   {
+    "t": "Horário de restrição",
+    "l": [
+     "08:00 às 20:00",
+     "Exceto domingos e feriados"
+    ]
+   },
+   {
+    "t": "Veículos autorizados",
+    "l": [
+     "Carga e descarga até 30 minutos",
+     "Veículos com dístico de deficiente",
+     "Táxis para passageiros até 3 minutos"
+    ]
+   },
+   {
+    "t": "Contactos",
+    "l": [
+     "Gabinete de Obras Públicas de Osaka",
+     "Telefone 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.156,
+ "depense": 59.73,
+ "jetons2": [
+  259,
+  256
+ ]
+}

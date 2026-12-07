@@ -1,0 +1,115 @@
+{
+ "ms": 4646,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "Grüner Tee",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "Grüner Tee",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "Grüner Tee",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "Reisball mit Lachs",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "Reisball mit Lachs",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "Reisball mit Thunfisch-Mayo",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "Frittiertes Hähnchen",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "Eiersandwich",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "Hähnchensalat",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "Instant-Nudelsuppe Sojasoße",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "Kartoffelchips gesalzen",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "Joghurt",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "Joghurt",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "Banane",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "6 Eier",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "Milch 1 Liter",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "Eiskaffee ohne Zucker",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "Kaugummi Minze",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "Einkaufstüte groß",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "Barzahlung",
+   "Wechselgeld 347 Yen erhalten",
+   "App-Gutscheine verfügbar"
+  ]
+ },
+ "yen": 0.348,
+ "depense": 11.33,
+ "jetons2": [
+  351,
+  834
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "ms": 2935,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Telecomando per condizionatore d'aria",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "Accensione e spegnimento"
+   },
+   {
+    "o": "冷房",
+    "t": "Modalità raffreddamento"
+   },
+   {
+    "o": "暖房",
+    "t": "Modalità riscaldamento"
+   },
+   {
+    "o": "除湿",
+    "t": "Modalità deumidificazione"
+   },
+   {
+    "o": "送風",
+    "t": "Modalità sola ventilazione"
+   },
+   {
+    "o": "温度",
+    "t": "Regolazione della temperatura"
+   },
+   {
+    "o": "風向",
+    "t": "Direzione del flusso d'aria"
+   },
+   {
+    "o": "風量",
+    "t": "Intensità della ventilazione"
+   },
+   {
+    "o": "スイング",
+    "t": "Oscillazione automatica delle alette"
+   },
+   {
+    "o": "タイマー",
+    "t": "Impostazione orario"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Programmazione accensione"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Programmazione spegnimento"
+   },
+   {
+    "o": "取消",
+    "t": "Annullamento impostazioni"
+   },
+   {
+    "o": "メニュー",
+    "t": "Accesso al menu principale"
+   },
+   {
+    "o": "快適",
+    "t": "Modalità comfort automatico"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Pulizia interna premendo per due secondi"
+   }
+  ],
+  "notes": [
+   "Assicurarsi che il telecomando sia puntato verso l'unità interna",
+   "La funzione di pulizia richiede una pressione prolungata del tasto"
+  ]
+ },
+ "yen": 0.196,
+ "depense": 30.88,
+ "jetons2": [
+  174,
+  520
+ ]
+}

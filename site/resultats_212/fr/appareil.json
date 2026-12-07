@@ -1,0 +1,83 @@
+{
+ "ms": 4563,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Télécommande de climatiseur",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "Allumer ou éteindre l'appareil"
+   },
+   {
+    "o": "冷房",
+    "t": "Mode refroidissement"
+   },
+   {
+    "o": "暖房",
+    "t": "Mode chauffage"
+   },
+   {
+    "o": "除湿",
+    "t": "Mode déshumidification"
+   },
+   {
+    "o": "送風",
+    "t": "Mode ventilation seule"
+   },
+   {
+    "o": "温度",
+    "t": "Réglage de la température"
+   },
+   {
+    "o": "風向",
+    "t": "Réglage de la direction du souffle"
+   },
+   {
+    "o": "風量",
+    "t": "Réglage de la puissance du souffle"
+   },
+   {
+    "o": "スイング",
+    "t": "Activation du balayage automatique"
+   },
+   {
+    "o": "タイマー",
+    "t": "Réglage de la minuterie"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Programmer l'heure de démarrage"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Programmer l'heure d'arrêt"
+   },
+   {
+    "o": "取消",
+    "t": "Annuler la programmation"
+   },
+   {
+    "o": "メニュー",
+    "t": "Accéder aux réglages avancés"
+   },
+   {
+    "o": "快適",
+    "t": "Mode confort automatique"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Nettoyage interne en maintenant deux secondes"
+   }
+  ],
+  "notes": [
+   "L'écran affiche la température cible et l'heure actuelle.",
+   "Certaines fonctions nécessitent un appui prolongé."
+  ]
+ },
+ "yen": 0.195,
+ "depense": 18.93,
+ "jetons2": [
+  174,
+  516
+ ]
+}

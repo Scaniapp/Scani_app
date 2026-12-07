@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fi"><head><meta charset="utf-8"/>
+<style>
+html,body{margin:0;background:transparent!important;overflow:hidden}
+body{font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}
+svg{display:block;flex-shrink:0}
+.ecran{width:393px;height:852px;position:relative;overflow:hidden;background:#FFFFFF}
+/* la barre du haut des résultats : ✕ / vignette / … (y 59 → 103) */
+.barre{position:absolute;top:59px;left:0;right:0;height:44px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;z-index:6}
+.rond{width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.86);box-shadow:0 0 0 .5px rgba(0,0,0,.06),0 2px 10px rgba(0,0,0,.08)}
+.barre .rond:first-child{margin-inline-start:6px}
+.vignette{width:52px;height:52px;border-radius:13px;object-fit:cover;display:block;position:relative;z-index:6}
+.mention{position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:rgba(28,28,30,.65);white-space:nowrap;z-index:15}
+.pilule-place{position:absolute;left:0;right:0;display:flex;justify-content:center;z-index:8}
+.pilule{height:48px;padding:0 20px;border-radius:24px;background:#017293;color:#FFFFFF;display:flex;align-items:center;gap:6px;
+  font-size:15px;font-weight:600;white-space:nowrap;box-shadow:0 0 0 .5px rgba(255,255,255,.25) inset,0 4px 14px rgba(1,114,147,.25)}
+.pilule.calme{background:rgba(255,255,255,.9);color:#1C1C1E;box-shadow:0 0 0 .5px rgba(0,0,0,.08),0 3px 12px rgba(0,0,0,.10)}
+.pilule .pt{opacity:.6}
+.chiffres{font-variant-numeric:tabular-nums}
+.sans-etat .a-etat{visibility:hidden}
+/* ---- les animations (contrat du site) ---- */
+.a-cell,.a-fade{opacity:.18;transition:opacity .15s ease-out}
+.a-cell.on,.a-fade.on{opacity:1}
+.a-fade{transition-duration:.3s}
+.a-mot{opacity:.18;transition:opacity .3s ease-out}
+.a-mot[data-c]{transition:opacity .08s linear}
+.a-mot.on{opacity:1}
+.puce-rond.on{transition:none}
+.a-monte{transition:translate .5s cubic-bezier(.2,.9,.3,1)}
+.a-monte.bas{translate:0 105%}
+.a-voile{transition:opacity .3s ease-out}
+.a-voile.bas{opacity:0}
+@media (prefers-reduced-motion:reduce){.a-cell,.a-fade,.a-mot,.a-monte,.a-voile{transition:none!important}}
+
+.flux{position:absolute;top:129px;left:20px;right:20px;display:flex;flex-direction:column;align-items:stretch}
+.titre{font-size:26px;font-weight:700;line-height:31px;padding-bottom:10px}
+.alerte{font-size:17px;font-weight:600;line-height:20.3px;color:#B31721;padding-bottom:6px}
+.section{font-size:19px;font-weight:700;line-height:22.7px;padding:18px 0 6px}
+.paragraphe{font-size:17px;line-height:23.3px;padding:4px 0;margin:-1.5px 0}
+.puce{display:flex;gap:10px;font-size:17px;line-height:23.3px;padding:4px 0 4px 4px;margin:-1.5px 0}
+[dir=rtl] .puce{padding:4px 4px 4px 0}
+.puce-texte{flex:1;min-width:0}
+.a-mot.e{font-weight:600}
+</style></head>
+<body><div class="ecran" style="background:#FFFFFF">
+<div class="flux">
+<div class="titre"><span class="a-mot" data-c="0" data-n="10">Grillattu </span><span class="a-mot" data-c="10" data-n="18">teriyaki-kanabento</span></div>
+<div class="alerte"><span class="a-mot" data-c="28" data-n="3">⚠︎ </span><span class="a-mot" data-c="31" data-n="12">Allergeenit </span><span class="a-mot" data-c="43" data-n="2">: </span><span class="a-mot" data-c="45" data-n="7">vehnä, </span><span class="a-mot" data-c="52" data-n="11">kananmuna, </span><span class="a-mot" data-c="63" data-n="7">soija, </span><span class="a-mot" data-c="70" data-n="4">kana</span></div>
+<div class="section"><span class="a-mot" data-c="74" data-n="6">Käyttö</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="80" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="80" data-n="16">Mikroaaltouunin </span><span class="a-mot e" data-c="96" data-n="13">lämmitysohje </span><span class="a-mot e" data-c="109" data-n="5">500W </span><span class="a-mot" data-c="114" data-n="2">: </span><span class="a-mot" data-c="116" data-n="2">2 </span><span class="a-mot" data-c="118" data-n="10">minuuttia </span><span class="a-mot" data-c="128" data-n="3">30 </span><span class="a-mot" data-c="131" data-n="8">sekuntia</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="139" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="139" data-n="16">Mikroaaltouunin </span><span class="a-mot e" data-c="155" data-n="13">lämmitysohje </span><span class="a-mot e" data-c="168" data-n="5">600W </span><span class="a-mot" data-c="173" data-n="2">: </span><span class="a-mot" data-c="175" data-n="2">2 </span><span class="a-mot" data-c="177" data-n="10">minuuttia </span><span class="a-mot" data-c="187" data-n="3">00 </span><span class="a-mot" data-c="190" data-n="8">sekuntia</span></span></div>
+<div class="section"><span class="a-mot" data-c="198" data-n="10">Varotoimet</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="208" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="208" data-n="9">Varoitus </span><span class="a-mot" data-c="217" data-n="2">: </span><span class="a-mot" data-c="219" data-n="6">Tuote </span><span class="a-mot" data-c="225" data-n="3">on </span><span class="a-mot" data-c="228" data-n="6">kuuma </span><span class="a-mot" data-c="234" data-n="12">lämmityksen </span><span class="a-mot" data-c="246" data-n="9">jälkeen, </span><span class="a-mot" data-c="255" data-n="5">varo </span><span class="a-mot" data-c="260" data-n="11">palovammoja</span></span></div>
+<div class="section"><span class="a-mot" data-c="271" data-n="9">Koostumus</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="280" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="280" data-n="10">Ainesosat </span><span class="a-mot" data-c="290" data-n="2">: </span><span class="a-mot" data-c="292" data-n="7">Riisi, </span><span class="a-mot" data-c="299" data-n="6">kana, </span><span class="a-mot" data-c="305" data-n="14">soijakastike, </span><span class="a-mot" data-c="319" data-n="8">sokeri, </span><span class="a-mot" data-c="327" data-n="7">mirin, </span><span class="a-mot" data-c="334" data-n="12">fermentoitu </span><span class="a-mot" data-c="346" data-n="8">mauste, </span><span class="a-mot" data-c="354" data-n="11">tärkkelys, </span><span class="a-mot" data-c="365" data-n="11">kasviöljy, </span><span class="a-mot" data-c="376" data-n="13">kevätsipuli, </span><span class="a-mot" data-c="389" data-n="11">inkivääri, </span><span class="a-mot" data-c="400" data-n="13">valkosipuli, </span><span class="a-mot" data-c="413" data-n="7">suola, </span><span class="a-mot" data-c="420" data-n="10">mausteet, </span><span class="a-mot" data-c="430" data-n="11">hiivauute, </span><span class="a-mot" data-c="441" data-n="19">sakeuttamisaineet, </span><span class="a-mot" data-c="460" data-n="10">mausteet, </span><span class="a-mot" data-c="470" data-n="15">karamelliväri, </span><span class="a-mot" data-c="485" data-n="5">pH:n </span><span class="a-mot" data-c="490" data-n="9">säätöaine</span></span></div>
+<div class="section"><span class="a-mot" data-c="499" data-n="7">Sisältö</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="506" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="506" data-n="8">Sisältö </span><span class="a-mot" data-c="514" data-n="2">: </span><span class="a-mot" data-c="516" data-n="2">1 </span><span class="a-mot" data-c="518" data-n="5">annos</span></span></div>
+<div class="section"><span class="a-mot" data-c="523" data-n="5">Arvot</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="528" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="528" data-n="8">Energia </span><span class="a-mot" data-c="536" data-n="2">: </span><span class="a-mot" data-c="538" data-n="4">680 </span><span class="a-mot" data-c="542" data-n="4">kcal</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="546" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="546" data-n="10">Proteiini </span><span class="a-mot" data-c="556" data-n="2">: </span><span class="a-mot" data-c="558" data-n="5">28.4 </span><span class="a-mot" data-c="563" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="564" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="564" data-n="6">Rasva </span><span class="a-mot" data-c="570" data-n="2">: </span><span class="a-mot" data-c="572" data-n="5">22.1 </span><span class="a-mot" data-c="577" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="578" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="578" data-n="15">Hiilihydraatit </span><span class="a-mot" data-c="593" data-n="2">: </span><span class="a-mot" data-c="595" data-n="5">88.7 </span><span class="a-mot" data-c="600" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="601" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="601" data-n="7">Sokeri </span><span class="a-mot" data-c="608" data-n="2">: </span><span class="a-mot" data-c="610" data-n="5">84.1 </span><span class="a-mot" data-c="615" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="616" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="616" data-n="13">Ravintokuitu </span><span class="a-mot" data-c="629" data-n="2">: </span><span class="a-mot" data-c="631" data-n="4">4.6 </span><span class="a-mot" data-c="635" data-n="1">g</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="636" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="636" data-n="6">Suola </span><span class="a-mot" data-c="642" data-n="2">: </span><span class="a-mot" data-c="644" data-n="4">2.8 </span><span class="a-mot" data-c="648" data-n="1">g</span></span></div>
+<div class="section"><span class="a-mot" data-c="649" data-n="6">Tiedot</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="655" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="655" data-n="10">Viimeinen </span><span class="a-mot e" data-c="665" data-n="12">käyttöpäivä </span><span class="a-mot" data-c="677" data-n="2">: </span><span class="a-mot" data-c="679" data-n="10">12.5.2024 </span><span class="a-mot" data-c="689" data-n="4">klo </span><span class="a-mot" data-c="693" data-n="5">23.00</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="698" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="698" data-n="13">Säilytysohje </span><span class="a-mot" data-c="711" data-n="2">: </span><span class="a-mot" data-c="713" data-n="8">Säilytä </span><span class="a-mot" data-c="721" data-n="9">suoralta </span><span class="a-mot" data-c="730" data-n="17">auringonvalolta, </span><span class="a-mot" data-c="747" data-n="10">korkealta </span><span class="a-mot" data-c="757" data-n="13">lämpötilalta </span><span class="a-mot" data-c="770" data-n="3">ja </span><span class="a-mot" data-c="773" data-n="12">kosteudelta </span><span class="a-mot" data-c="785" data-n="10">suojattuna</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="795" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="795" data-n="11">Valmistaja </span><span class="a-mot" data-c="806" data-n="2">: </span><span class="a-mot" data-c="808" data-n="6">Smile </span><span class="a-mot" data-c="814" data-n="6">Foods </span><span class="a-mot" data-c="820" data-n="5">Co., </span><span class="a-mot" data-c="825" data-n="6">Ltd., </span><span class="a-mot" data-c="831" data-n="12">Chiyoda-ku, </span><span class="a-mot" data-c="843" data-n="5">Tokio</span></span></div>
+</div><div class="barre" style=""><div class="rond"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></div><img class="vignette" src="../../img/produit.jpg" alt=""/><div class="rond"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1C1C1E"><circle cx="4.5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19.5" cy="12" r="2"/></svg></div></div><div class="mention" style="background:#FFFFFF">Tekoälyn kääntämä — voi sisältää virheitä</div><div class="a-etat" dir="ltr" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#1C1C1E;z-index:20">
+<div style="position:absolute;top:11px;left:133.5px;width:126px;height:37px;border-radius:19px;background:#000"></div>
+<div style="position:absolute;top:0;left:52px;height:54px;display:flex;align-items:center;font-size:17px;font-weight:600">9:41</div>
+<div style="position:absolute;top:0;right:30px;height:54px;display:flex;align-items:center;gap:6px">
+<svg fill="#1C1C1E" height="12" viewBox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
+<svg fill="#1C1C1E" height="12" viewBox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
+<svg fill="#1C1C1E" height="13" viewBox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#1C1C1E" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
+</div></div>
+<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#1C1C1E;z-index:20"></div>
+</div><script>
+(function () {
+  const Q = s => [...document.querySelectorAll(s)];
+  const V = 520, F = 22;
+  const cells = Q('.a-cell'), fades = Q('.a-fade'), mots = Q('.a-mot'), tete = mots.filter(m => m.dataset.c != null),
+        libres = mots.filter(m => m.dataset.c == null), montes = Q('.a-monte,.a-voile');
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let minuteurs = [], boucle = null;
+  const plus = (el, d) => minuteurs.push(setTimeout(() => el.classList.add('on'), d));
+  const sec = (els, f) => { els.forEach(el => el.style.transition = 'none'); f(); document.body.offsetWidth; els.forEach(el => el.style.transition = ''); };
+  // AU REPOS : l'état final des feuilles (montées), les cellules et le texte en fantômes.
+  function reset() {
+    minuteurs.forEach(clearTimeout); minuteurs = [];
+    if (boucle) cancelAnimationFrame(boucle); boucle = null;
+    sec([...cells, ...fades, ...mots, ...montes], () => { [...cells, ...fades, ...mots].forEach(el => el.classList.remove('on')); montes.forEach(el => el.classList.remove('bas')); });
+  }
+  function jouer() {
+    reset();
+    if (calme) { [...cells, ...fades, ...mots].forEach(el => el.classList.add('on')); return; }
+    let t = 250;
+    if (montes.length) {
+      // la feuille repart d'en bas, puis monte (CarteSocle : ressort 0,3 / 0,9 ; feuille d'iOS)
+      sec(montes, () => montes.forEach(el => el.classList.add('bas')));
+      minuteurs.push(setTimeout(() => montes.forEach(el => el.classList.remove('bas')), 200));
+      t += 450;
+    }
+    cells.forEach((el, i) => plus(el, t + i * 90));
+    t += cells.length * 90;
+    libres.forEach((el, i) => plus(el, t + i * 160));
+    t += libres.length * 160;
+    fades.forEach((el, i) => plus(el, t + i * 300));
+    if (tete.length) {
+      // la tête d'écriture de TexteQuiCoule : chaque mot s'allume quand elle l'atteint, en fondu sur sa longueur + 22
+      const vus = tete.filter(el => el.getBoundingClientRect().top < innerHeight);
+      tete.filter(el => !vus.includes(el)).forEach(el => el.classList.add('on'));
+      vus.forEach(el => { if (!el.classList.contains('puce-rond')) el.style.transitionDuration = ((+el.dataset.n + F) / V).toFixed(3) + 's'; });
+      let i = 0; const t0 = performance.now() + 250;
+      const pas = now => {
+        const h = (now - t0) / 1000 * V;
+        while (i < vus.length && +vus[i].dataset.c <= h) vus[i++].classList.add('on');
+        boucle = i < vus.length ? requestAnimationFrame(pas) : null;
+      };
+      boucle = requestAnimationFrame(pas);
+    }
+  }
+  addEventListener('message', e => { if (e.data === 'jouer') jouer(); if (e.data === 'reset') reset(); });
+  parent.postMessage({pret: location.pathname}, '*');
+})();
+</script></body></html>

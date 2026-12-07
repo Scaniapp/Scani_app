@@ -1,0 +1,83 @@
+{
+ "ms": 3605,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Klimaanlagengerät",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "Gerät ein- oder ausschalten"
+   },
+   {
+    "o": "冷房",
+    "t": "Kühlmodus wählen"
+   },
+   {
+    "o": "暖房",
+    "t": "Heizmodus wählen"
+   },
+   {
+    "o": "除湿",
+    "t": "Entfeuchtungsmodus wählen"
+   },
+   {
+    "o": "送風",
+    "t": "Ventilatormodus wählen"
+   },
+   {
+    "o": "温度",
+    "t": "Zieltemperatur einstellen"
+   },
+   {
+    "o": "風向",
+    "t": "Luftstromrichtung anpassen"
+   },
+   {
+    "o": "風量",
+    "t": "Lüftergeschwindigkeit regeln"
+   },
+   {
+    "o": "スイング",
+    "t": "Luftklappe automatisch bewegen"
+   },
+   {
+    "o": "タイマー",
+    "t": "Zeitplan einstellen"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Einschaltzeit festlegen"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Ausschaltzeit festlegen"
+   },
+   {
+    "o": "取消",
+    "t": "Eingabe abbrechen"
+   },
+   {
+    "o": "メニュー",
+    "t": "Einstellungen öffnen"
+   },
+   {
+    "o": "快適",
+    "t": "Komfortmodus aktivieren"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Selbstreinigung durch langes Drücken starten"
+   }
+  ],
+  "notes": [
+   "Die Taste für die interne Reinigung muss für zwei Sekunden gedrückt gehalten werden.",
+   "Das Display zeigt aktuelle Einstellungen wie 27 Grad Celsius und die Uhrzeit an."
+  ]
+ },
+ "yen": 0.195,
+ "depense": 12.02,
+ "jetons2": [
+  174,
+  516
+ ]
+}

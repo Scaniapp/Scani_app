@@ -1,0 +1,107 @@
+{
+ "ms": 4384,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Vištienos teriyaki pietų dėžutė",
+  "allergenes": [
+   "Kviečiai",
+   "Kiaušiniai",
+   "Sojos",
+   "Vištiena"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Šildymas mikrobangų krosnelėje",
+      "v": "500W 2 min 30 sek, 600W 2 min 00 sek"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Įspėjimas",
+      "v": "Po šildymo pakuotė karšta, saugokitės nudegimų"
+     },
+     {
+      "l": "Laikymo sąlygos",
+      "v": "Saugoti nuo tiesioginių saulės spindulių, aukštos temperatūros ir drėgmės"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Sudedamosios dalys",
+      "v": "Ryžiai, vištiena, sojų padažas, cukrus, mirinas, fermentuotas prieskonis, krakmolas, augalinis aliejus, svogūnai, imbieras, česnakas, druska, prieskoniai, mielių ekstraktas, tirštikliai, aromato ir skonio stiprikliai, karamelės dažiklis, pH reguliatorius"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Grynasis kiekis",
+      "v": "1 porcija"
+     },
+     {
+      "l": "Tinka vartoti iki",
+      "v": "2024. 5. 12 23:00"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energinė vertė",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Baltymai",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Riebalai",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Angliavandeniai",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Angliavandeniai (cukrūs)",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Skaidulinės medžiagos",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Druska",
+      "v": "2.8 g"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Gamintojas",
+      "v": "Smile Foods Co., Ltd., 8-8 Nibancho, Chiyoda-ku, Tokijas"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.349,
+ "depense": 39.32,
+ "jetons2": [
+  443,
+  808
+ ]
+}

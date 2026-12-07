@@ -1,78 +1,117 @@
 <!DOCTYPE html>
 <html lang="gu"><head><meta charset="utf-8"/>
-<style>body{margin:0;font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}svg{display:block}
-.ligne{font-family:-apple-system,"SF Pro Display",system-ui,sans-serif;font-size:40px;font-weight:800;letter-spacing:-1px;line-height:1.08;white-space:nowrap;overflow:hidden}</style><style>
-html,body{background:transparent!important;overflow:hidden}
-.a-cell{opacity:.18;translate:0 8px;transition:opacity .3s ease-out,translate .3s ease-out}
-.a-cell.on{opacity:1;translate:0 0}
-.a-fade{opacity:.18;transition:opacity .35s ease-out}
-.a-fade.on{opacity:1}
-/* la phrase au serveur : chaque morceau devient net, au rythme des cellules (pas de translate sur du texte en ligne) */
-.a-mot{opacity:.18;filter:blur(6px);transition:opacity .45s cubic-bezier(.2,.8,.2,1),filter .45s cubic-bezier(.2,.8,.2,1)}
-.a-mot.on{opacity:1;filter:blur(0)}
-/* dans le bloc restaurant, la coque porte une barre d'état fixe : celle de l'écran s'efface */
+<style>
+html,body{margin:0;background:transparent!important;overflow:hidden}
+body{font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}
+svg{display:block;flex-shrink:0}
+.ecran{width:393px;height:852px;position:relative;overflow:hidden;background:#FFFFFF}
+/* la barre du haut des résultats : ✕ / vignette / … (y 59 → 103) */
+.barre{position:absolute;top:59px;left:0;right:0;height:44px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;z-index:6}
+.rond{width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.86);box-shadow:0 0 0 .5px rgba(0,0,0,.06),0 2px 10px rgba(0,0,0,.08)}
+.barre .rond:first-child{margin-inline-start:6px}
+.vignette{width:52px;height:52px;border-radius:13px;object-fit:cover;display:block;position:relative;z-index:6}
+.mention{position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:rgba(28,28,30,.65);white-space:nowrap;z-index:15}
+.pilule-place{position:absolute;left:0;right:0;display:flex;justify-content:center;z-index:8}
+.pilule{height:48px;padding:0 20px;border-radius:24px;background:#017293;color:#FFFFFF;display:flex;align-items:center;gap:6px;
+  font-size:15px;font-weight:600;white-space:nowrap;box-shadow:0 0 0 .5px rgba(255,255,255,.25) inset,0 4px 14px rgba(1,114,147,.25)}
+.pilule.calme{background:rgba(255,255,255,.9);color:#1C1C1E;box-shadow:0 0 0 .5px rgba(0,0,0,.08),0 3px 12px rgba(0,0,0,.10)}
+.pilule .pt{opacity:.6}
+.chiffres{font-variant-numeric:tabular-nums}
 .sans-etat .a-etat{visibility:hidden}
-.a-voile{opacity:0;transition:opacity .4s ease-out}
-.a-voile.on{opacity:1}
-.a-sheet{translate:0 105%;transition:translate .5s cubic-bezier(.2,.9,.3,1)}
-.a-sheet.on{translate:0 0}
-@media (prefers-reduced-motion:reduce){.a-cell,.a-mot,.a-fade,.a-voile,.a-sheet{transition:none!important}.a-shutter{animation:none}}
+/* ---- les animations (contrat du site) ---- */
+.a-cell,.a-fade{opacity:.18;transition:opacity .15s ease-out}
+.a-cell.on,.a-fade.on{opacity:1}
+.a-fade{transition-duration:.3s}
+.a-mot{opacity:.18;transition:opacity .3s ease-out}
+.a-mot[data-c]{transition:opacity .08s linear}
+.a-mot.on{opacity:1}
+.puce-rond.on{transition:none}
+.a-monte{transition:translate .5s cubic-bezier(.2,.9,.3,1)}
+.a-monte.bas{translate:0 105%}
+.a-voile{transition:opacity .3s ease-out}
+.a-voile.bas{opacity:0}
+@media (prefers-reduced-motion:reduce){.a-cell,.a-fade,.a-mot,.a-monte,.a-voile{transition:none!important}}
+
+.flux{position:absolute;top:129px;left:20px;right:20px;display:flex;flex-direction:column;align-items:stretch}
+.titre{font-size:26px;font-weight:700;line-height:31px;padding-bottom:10px}
+.alerte{font-size:17px;font-weight:600;line-height:20.3px;color:#B31721;padding-bottom:6px}
+.section{font-size:19px;font-weight:700;line-height:22.7px;padding:18px 0 6px}
+.paragraphe{font-size:17px;line-height:23.3px;padding:4px 0;margin:-1.5px 0}
+.puce{display:flex;gap:10px;font-size:17px;line-height:23.3px;padding:4px 0 4px 4px;margin:-1.5px 0}
+[dir=rtl] .puce{padding:4px 4px 4px 0}
+.puce-texte{flex:1;min-width:0}
+.a-mot.e{font-weight:600}
 </style></head>
-<body><div style="width:393px;height:852px;position:relative;overflow:hidden;background:#F8FBFC;">
-<div style="position:absolute;top:59px;left:8px;width:377px;height:44px">
-<div style="position:absolute;top:0;left:0;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><svg fill="none" height="22" stroke="#1C1C1E" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24" width="22"><path d="M6 6l12 12M18 6 6 18"></path></svg></div>
-<div style="position:absolute;top:3px;left:134.5px;width:108px;height:38px;border-radius:19px;background:#E7E7E8">
-<div style="position:absolute;top:3px;left:3px;width:48px;height:32px;border-radius:16px;background:#F8FBFC;box-shadow:0 1px 2px rgba(0,0,0,.10)"></div>
-<div style="position:absolute;top:0;left:0;width:54px;height:38px;display:flex;align-items:center;justify-content:center"><svg fill="none" height="16" stroke="#1C1C1E" stroke-linecap="round" stroke-width="2.4" viewbox="0 0 24 24" width="16"><path d="M9 6h11M9 12h11M9 18h11"></path><circle cx="4" cy="6" fill="#1C1C1E" r="1.4" stroke="none"></circle><circle cx="4" cy="12" fill="#1C1C1E" r="1.4" stroke="none"></circle><circle cx="4" cy="18" fill="#1C1C1E" r="1.4" stroke="none"></circle></svg></div>
-<div style="position:absolute;top:0;left:54px;width:54px;height:38px;display:flex;align-items:center;justify-content:center"><svg fill="none" height="16" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="16"><rect height="15" rx="2.5" width="18" x="3" y="4.5"></rect><circle cx="8.5" cy="9.5" r="1.6"></circle><path d="m21 16-5-5-9 8.5"></path></svg></div>
-</div>
-<div style="position:absolute;top:0;right:0;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><svg fill="#1C1C1E" height="22" viewbox="0 0 24 24" width="22"><circle cx="5" cy="12" r="1.7"></circle><circle cx="12" cy="12" r="1.7"></circle><circle cx="19" cy="12" r="1.7"></circle></svg></div>
-</div><div style="position:absolute;top:103px;left:0;width:393px;height:44px;box-sizing:border-box;padding:0 16px;display:flex;align-items:center;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">પાર્કિંગ પ્રતિબંધિત વિસ્તાર</div><div style="position:absolute;top:147px;left:0;width:393px;display:flex;flex-direction:column"><div class="a-cell" style="position:relative;padding:14px 16px;display:flex;flex-direction:column;gap:4px">
-<div style="font-size:11px;font-weight:700;letter-spacing:.7px;color:rgba(28,28,30,.45);text-transform:uppercase">પાર્કિંગ નિયમો</div>
-<div style="font-size:15px;line-height:20px">આ વિસ્તારમાં સવારે 8:00 થી સાંજે 20:00 સુધી પાર્કિંગ કરવાની મનાઈ છે.</div>
-<div style="position:absolute;left:16px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" style="position:relative;padding:14px 16px;display:flex;flex-direction:column;gap:4px">
-<div style="font-size:11px;font-weight:700;letter-spacing:.7px;color:rgba(28,28,30,.45);text-transform:uppercase">અપવાદરૂપ વાહનો</div>
-<div style="font-size:15px;line-height:20px">માલ સામાન ઉતારવા માટે 30 મિનિટ, વિકલાંગ વ્યક્તિઓ માટેના વાહનો અને 3 મિનિટ માટે TAXI (ટેક્સી) ને છૂટ છે.</div>
-<div style="position:absolute;left:16px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" style="position:relative;padding:14px 16px;display:flex;flex-direction:column;gap:4px">
-<div style="font-size:11px;font-weight:700;letter-spacing:.7px;color:rgba(28,28,30,.45);text-transform:uppercase">દંડની કાર્યવાહી</div>
-<div style="font-size:15px;line-height:20px">નિયમ તોડનાર વાહનોને કાયદેસરની કાર્યવાહી કરીને ટોઈંગ (રેકર) દ્વારા ખસેડવામાં આવશે.</div>
-<div style="position:absolute;left:16px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" style="position:relative;padding:14px 16px;display:flex;flex-direction:column;gap:4px">
-<div style="font-size:11px;font-weight:700;letter-spacing:.7px;color:rgba(28,28,30,.45);text-transform:uppercase">સંપર્ક માહિતી</div>
-<div style="font-size:15px;line-height:20px">વધુ માહિતી માટે ઓસાકા સિટી કન્સ્ટ્રક્શન બ્યુરો, નિશી વોર્ડ સિવિલ એન્જિનિયરિંગ ઓફિસનો 06-6531-7200 નંબર પર સંપર્ક કરો.</div>
-<div style="position:absolute;left:16px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div></div><div class="a-etat" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#1C1C1E">
+<body><div class="ecran" style="background:#FFFFFF">
+<div class="flux">
+<div class="titre"><span class="a-mot" data-c="0" data-n="9">પાર્કિંગ </span><span class="a-mot" data-c="9" data-n="11">પ્રતિબંધિત </span><span class="a-mot" data-c="20" data-n="7">વિસ્તાર</span></div>
+<div class="section"><span class="a-mot" data-c="27" data-n="6">નિયમો </span><span class="a-mot" data-c="33" data-n="4">અને </span><span class="a-mot" data-c="37" data-n="3">સમય</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="40" data-n="0">•</span><span class="puce-texte"><span class="a-mot" data-c="40" data-n="2">આ </span><span class="a-mot" data-c="42" data-n="11">વિસ્તારમાં </span><span class="a-mot" data-c="53" data-n="9">પાર્કિંગ </span><span class="a-mot" data-c="62" data-n="5">મનાઈ </span><span class="a-mot" data-c="67" data-n="3">છે.</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="70" data-n="0">•</span><span class="puce-texte"><span class="a-mot" data-c="70" data-n="5">સમય: </span><span class="a-mot" data-c="75" data-n="5">8:00 </span><span class="a-mot" data-c="80" data-n="3">થી </span><span class="a-mot" data-c="83" data-n="5">20:00</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="88" data-n="0">•</span><span class="puce-texte"><span class="a-mot" data-c="88" data-n="7">રવિવાર </span><span class="a-mot" data-c="95" data-n="4">અને </span><span class="a-mot" data-c="99" data-n="6">જાહેર </span><span class="a-mot" data-c="105" data-n="5">રજાઓ </span><span class="a-mot" data-c="110" data-n="5">સિવાય</span></span></div>
+<div class="section"><span class="a-mot" data-c="115" data-n="6">માન્ય </span><span class="a-mot" data-c="121" data-n="5">વાહનો</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="126" data-n="0">•</span><span class="puce-texte"><span class="a-mot" data-c="126" data-n="4">માલ </span><span class="a-mot" data-c="130" data-n="6">સામાન </span><span class="a-mot" data-c="136" data-n="7">ઉતારવા </span><span class="a-mot" data-c="143" data-n="6">માટે: </span><span class="a-mot" data-c="149" data-n="3">30 </span><span class="a-mot" data-c="152" data-n="6">મિનિટ </span><span class="a-mot" data-c="158" data-n="4">સુધી</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="162" data-n="0">•</span><span class="puce-texte"><span class="a-mot" data-c="162" data-n="9">દિવ્યાંગ </span><span class="a-mot" data-c="171" data-n="9">વ્યક્તિઓ </span><span class="a-mot" data-c="180" data-n="8">માટેનું </span><span class="a-mot" data-c="188" data-n="6">પરમિટ </span><span class="a-mot" data-c="194" data-n="4">વાહન</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="198" data-n="0">•</span><span class="puce-texte"><span class="a-mot" data-c="198" data-n="10">ટેક્સીમાં </span><span class="a-mot" data-c="208" data-n="8">મુસાફરો </span><span class="a-mot" data-c="216" data-n="8">બેસાડવા </span><span class="a-mot" data-c="224" data-n="3">કે </span><span class="a-mot" data-c="227" data-n="7">ઉતારવા </span><span class="a-mot" data-c="234" data-n="6">માટે: </span><span class="a-mot" data-c="240" data-n="2">3 </span><span class="a-mot" data-c="242" data-n="6">મિનિટ </span><span class="a-mot" data-c="248" data-n="4">સુધી</span></span></div>
+<div class="section"><span class="a-mot" data-c="252" data-n="4">દંડ </span><span class="a-mot" data-c="256" data-n="4">અને </span><span class="a-mot" data-c="260" data-n="6">સંપર્ક</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="266" data-n="0">•</span><span class="puce-texte"><span class="a-mot" data-c="266" data-n="9">ગેરકાયદે </span><span class="a-mot" data-c="275" data-n="9">પાર્કિંગ </span><span class="a-mot" data-c="284" data-n="5">માટે </span><span class="a-mot" data-c="289" data-n="5">વાહન </span><span class="a-mot" data-c="294" data-n="3">ટો </span><span class="a-mot" data-c="297" data-n="8">કરવામાં </span><span class="a-mot" data-c="305" data-n="5">આવશે.</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="310" data-n="0">•</span><span class="puce-texte"><span class="a-mot" data-c="310" data-n="6">ઓસાકા </span><span class="a-mot" data-c="316" data-n="5">સિટી </span><span class="a-mot" data-c="321" data-n="13">કન્સ્ટ્રક્શન </span><span class="a-mot" data-c="334" data-n="6">બ્યુરો</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="340" data-n="0">•</span><span class="puce-texte"><span class="a-mot" data-c="340" data-n="5">ફોન: </span><span class="a-mot" data-c="345" data-n="12">06-6531-7200</span></span></div>
+</div><div class="barre" style=""><div class="rond"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></div><img class="vignette" src="../../img/panneau.jpg" alt=""/><div class="rond"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1C1C1E"><circle cx="4.5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19.5" cy="12" r="2"/></svg></div></div><div class="mention" style="background:#FFFFFF">AI-અનુવાદિત — તેમાં ભૂલો હોઈ શકે</div><div class="a-etat" dir="ltr" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#1C1C1E;z-index:20">
 <div style="position:absolute;top:11px;left:133.5px;width:126px;height:37px;border-radius:19px;background:#000"></div>
 <div style="position:absolute;top:0;left:52px;height:54px;display:flex;align-items:center;font-size:17px;font-weight:600">9:41</div>
 <div style="position:absolute;top:0;right:30px;height:54px;display:flex;align-items:center;gap:6px">
-<svg fill="#1C1C1E" height="12" viewbox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
-<svg fill="#1C1C1E" height="12" viewbox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
-<svg fill="#1C1C1E" height="13" viewbox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#1C1C1E" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
+<svg fill="#1C1C1E" height="12" viewBox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
+<svg fill="#1C1C1E" height="12" viewBox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
+<svg fill="#1C1C1E" height="13" viewBox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#1C1C1E" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
 </div></div>
-<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#1C1C1E"></div>
+<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#1C1C1E;z-index:20"></div>
 </div><script>
 (function () {
   const Q = s => [...document.querySelectorAll(s)];
-  const tous = Q('.a-cell,.a-mot,.a-fade,.a-voile,.a-sheet');
+  const V = 520, F = 22;
+  const cells = Q('.a-cell'), fades = Q('.a-fade'), mots = Q('.a-mot'), tete = mots.filter(m => m.dataset.c != null),
+        libres = mots.filter(m => m.dataset.c == null), montes = Q('.a-monte,.a-voile');
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let minuteurs = [];
-  function montre(el, d) { minuteurs.push(setTimeout(() => el.classList.add('on'), d)); }
+  let minuteurs = [], boucle = null;
+  const plus = (el, d) => minuteurs.push(setTimeout(() => el.classList.add('on'), d));
+  const sec = (els, f) => { els.forEach(el => el.style.transition = 'none'); f(); document.body.offsetWidth; els.forEach(el => el.style.transition = ''); };
+  // AU REPOS : l'état final des feuilles (montées), les cellules et le texte en fantômes.
   function reset() {
     minuteurs.forEach(clearTimeout); minuteurs = [];
-    tous.forEach(el => { el.style.transition = 'none'; el.classList.remove('on'); });
-    document.body.offsetWidth;
-    tous.forEach(el => el.style.transition = '');
+    if (boucle) cancelAnimationFrame(boucle); boucle = null;
+    sec([...cells, ...fades, ...mots, ...montes], () => { [...cells, ...fades, ...mots].forEach(el => el.classList.remove('on')); montes.forEach(el => el.classList.remove('bas')); });
   }
   function jouer() {
     reset();
-    if (calme) { tous.forEach(el => el.classList.add('on')); return; }
+    if (calme) { [...cells, ...fades, ...mots].forEach(el => el.classList.add('on')); return; }
     let t = 250;
-    const avant = Q('.a-voile,.a-sheet');
-    avant.forEach(el => montre(el, 120));
-    if (avant.length) t += 380;
-    Q('.a-cell').forEach((el, i) => montre(el, t + i * 110));
-    t += Q('.a-cell').length * 110;
-    Q('.a-mot').forEach((el, i) => montre(el, t + i * 160));
-    t += Q('.a-mot').length * 160;
-    Q('.a-fade').forEach((el, i) => montre(el, t + i * 320));
+    if (montes.length) {
+      // la feuille repart d'en bas, puis monte (CarteSocle : ressort 0,3 / 0,9 ; feuille d'iOS)
+      sec(montes, () => montes.forEach(el => el.classList.add('bas')));
+      minuteurs.push(setTimeout(() => montes.forEach(el => el.classList.remove('bas')), 200));
+      t += 450;
+    }
+    cells.forEach((el, i) => plus(el, t + i * 90));
+    t += cells.length * 90;
+    libres.forEach((el, i) => plus(el, t + i * 160));
+    t += libres.length * 160;
+    fades.forEach((el, i) => plus(el, t + i * 300));
+    if (tete.length) {
+      // la tête d'écriture de TexteQuiCoule : chaque mot s'allume quand elle l'atteint, en fondu sur sa longueur + 22
+      const vus = tete.filter(el => el.getBoundingClientRect().top < innerHeight);
+      tete.filter(el => !vus.includes(el)).forEach(el => el.classList.add('on'));
+      vus.forEach(el => { if (!el.classList.contains('puce-rond')) el.style.transitionDuration = ((+el.dataset.n + F) / V).toFixed(3) + 's'; });
+      let i = 0; const t0 = performance.now() + 250;
+      const pas = now => {
+        const h = (now - t0) / 1000 * V;
+        while (i < vus.length && +vus[i].dataset.c <= h) vus[i++].classList.add('on');
+        boucle = i < vus.length ? requestAnimationFrame(pas) : null;
+      };
+      boucle = requestAnimationFrame(pas);
+    }
   }
   addEventListener('message', e => { if (e.data === 'jouer') jouer(); if (e.data === 'reset') reset(); });
   parent.postMessage({pret: location.pathname}, '*');

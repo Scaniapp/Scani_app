@@ -1,0 +1,310 @@
+{
+ "ms": 7302,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Consigliati",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Assortimento di sashimi del giorno",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Carpaccio di pesce di stagione",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Tataki di manzo wagyu",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Frittata giapponese",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Assortimento di tempura di stagione",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Fritti",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Pollo fritto",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Polpo fritto",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Cartilagine di pollo fritta",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Patatine fritte",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Ostriche fritte",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Sugarello fritto",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Tempura di pollo",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Tofu fritto in brodo",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Riso e pasta",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Ciotola di riso con pesce crudo",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Ciotola di riso con tonno",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Ciotola di riso con pollo e uova",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Onigiri grigliati (2 pezzi)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Riso in brodo (prugna, salmone, uova di merluzzo)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Spaghetti di grano saraceno freddi",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Udon in brodo",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Spaghetti saltati",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Antipasti",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Edamame",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Pomodoro freddo",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Cetriolo schiacciato",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Cavolo condito",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Cartilagine di squalo al prugna",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Calamari lucciola marinati",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Tofu freddo",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Assortimento di verdure sottaceto",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Grigliate",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Coscia di pollo grigliata al sale",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Polpette di pollo (salsa o sale)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Diaframma di manzo alla brace",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Sgombro grigliato al sale",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Pesce hokke essiccato",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Calamaro essiccato",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Pinna di razza grigliata",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Funghi shiitake al burro",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Dolci",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Gelato alla vaniglia",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Gelato al tè verde",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Gelato al sesamo nero",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Dolce di amido di felce",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Dolce di amido di felce al tè verde",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Budino fatto in casa",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Bevande",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Birra alla spina",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Birra in bottiglia",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Sake",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Shochu (patata o orzo)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Highball",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Sour al limone",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Shochu al tè oolong",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Shochu al tè verde",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Bevande analcoliche",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "yen": 0.653,
+ "depense": 29.84,
+ "jetons2": [
+  520,
+  1910
+ ]
+}

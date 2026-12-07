@@ -1,0 +1,83 @@
+{
+ "ms": 3734,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Comandament a distància d'aire condicionat",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "Encendre o apagar l'aparell"
+   },
+   {
+    "o": "冷房",
+    "t": "Mode de refrigeració"
+   },
+   {
+    "o": "暖房",
+    "t": "Mode de calefacció"
+   },
+   {
+    "o": "除湿",
+    "t": "Mode de deshumidificació"
+   },
+   {
+    "o": "送風",
+    "t": "Mode de ventilació"
+   },
+   {
+    "o": "温度",
+    "t": "Ajustar la temperatura"
+   },
+   {
+    "o": "風向",
+    "t": "Direcció del flux d'aire"
+   },
+   {
+    "o": "風量",
+    "t": "Intensitat del ventilador"
+   },
+   {
+    "o": "スイング",
+    "t": "Moviment automàtic de les pales"
+   },
+   {
+    "o": "タイマー",
+    "t": "Configuració del rellotge"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Programar l'encesa"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Programar l'apagada"
+   },
+   {
+    "o": "取消",
+    "t": "Cancel·lar l'operació"
+   },
+   {
+    "o": "メニュー",
+    "t": "Obrir el menú d'opcions"
+   },
+   {
+    "o": "快適",
+    "t": "Mode de confort automàtic"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Neteja interna prement dos segons"
+   }
+  ],
+  "notes": [
+   "Assegureu-vos que el comandament apunti directament a la unitat interior",
+   "Les piles esgotades poden impedir el funcionament correcte"
+  ]
+ },
+ "yen": 0.202,
+ "depense": 6.88,
+ "jetons2": [
+  174,
+  542
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "ms": 4573,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Luftkonditioneringsfjärrkontroll",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "Starta eller stoppa maskinen"
+   },
+   {
+    "o": "冷房",
+    "t": "Kyla"
+   },
+   {
+    "o": "暖房",
+    "t": "Värme"
+   },
+   {
+    "o": "除湿",
+    "t": "Avfuktning"
+   },
+   {
+    "o": "送風",
+    "t": "Fläktläge"
+   },
+   {
+    "o": "温度",
+    "t": "Justera värme"
+   },
+   {
+    "o": "風向",
+    "t": "Ändra luftriktning"
+   },
+   {
+    "o": "風量",
+    "t": "Ändra fläkthastighet"
+   },
+   {
+    "o": "スイング",
+    "t": "Aktivera svängande luftflöde"
+   },
+   {
+    "o": "タイマー",
+    "t": "Tidsinställning"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Starttid"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Stopptid"
+   },
+   {
+    "o": "取消",
+    "t": "Avbryt inställning"
+   },
+   {
+    "o": "メニュー",
+    "t": "Menyval"
+   },
+   {
+    "o": "快適",
+    "t": "Komfortläge"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Rengöring av insidan genom att hålla inne i två sekunder"
+   }
+  ],
+  "notes": [
+   "Skärmen visar aktuell temperatur på 27 grader och klockan 12:00",
+   "Håll knappen för intern rengöring intryckt i två sekunder för att aktivera funktionen"
+  ]
+ },
+ "yen": 0.2,
+ "depense": 68.91,
+ "jetons2": [
+  174,
+  533
+ ]
+}

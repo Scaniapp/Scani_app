@@ -1,0 +1,45 @@
+{
+ "ms": 3722,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Stovėjimo draudimo taisyklės",
+  "sections": [
+   {
+    "t": "Draudimo laikas",
+    "l": [
+     "Draudžiama statyti automobilius nuo 8:00 iki 20:00",
+     "Draudimas negalioja sekmadieniais ir švenčių dienomis"
+    ]
+   },
+   {
+    "t": "Leidžiamas sustojimas",
+    "l": [
+     "Krovinių pakrovimas ir iškrovimas iki 30 minučių",
+     "Neįgaliųjų transporto priemonės su specialiu leidimu",
+     "Taksi keleivių įlaipinimas ir išlaipinimas iki 3 minučių"
+    ]
+   },
+   {
+    "t": "Pažeidimų pasekmės",
+    "l": [
+     "Neteisėtai pastatyti automobiliai bus baudžiami",
+     "Transporto priemonės gali būti nutemptos"
+    ]
+   },
+   {
+    "t": "Kontaktinė informacija",
+    "l": [
+     "Osakos miesto statybos departamentas",
+     "Vakarų rajono inžinerijos biuras",
+     "Telefonas 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.174,
+ "depense": 38.97,
+ "jetons2": [
+  254,
+  332
+ ]
+}

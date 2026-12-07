@@ -1,0 +1,83 @@
+{
+ "ms": 3852,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Pilot zdalnego sterowania klimatyzatorem",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "Włączanie i wyłączanie urządzenia"
+   },
+   {
+    "o": "冷房",
+    "t": "Tryb chłodzenia"
+   },
+   {
+    "o": "暖房",
+    "t": "Tryb ogrzewania"
+   },
+   {
+    "o": "除湿",
+    "t": "Tryb osuszania powietrza"
+   },
+   {
+    "o": "送風",
+    "t": "Tryb wentylacji"
+   },
+   {
+    "o": "温度",
+    "t": "Regulacja temperatury"
+   },
+   {
+    "o": "風向",
+    "t": "Ustawienie kierunku nawiewu"
+   },
+   {
+    "o": "風量",
+    "t": "Regulacja siły nawiewu"
+   },
+   {
+    "o": "スイング",
+    "t": "Włączenie ruchu żaluzji"
+   },
+   {
+    "o": "タイマー",
+    "t": "Ustawienia zegara"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Ustawienie czasu włączenia"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Ustawienie czasu wyłączenia"
+   },
+   {
+    "o": "取消",
+    "t": "Anulowanie ustawień"
+   },
+   {
+    "o": "メニュー",
+    "t": "Otwarcie menu ustawień"
+   },
+   {
+    "o": "快適",
+    "t": "Tryb komfortowy"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Czyszczenie wnętrza urządzenia po przytrzymaniu przycisku przez dwie sekundy"
+   }
+  ],
+  "notes": [
+   "Przycisk czyszczenia wymaga dłuższego przytrzymania",
+   "Wyświetlacz pokazuje aktualną temperaturę, tryb pracy oraz czas"
+  ]
+ },
+ "yen": 0.202,
+ "depense": 56.88,
+ "jetons2": [
+  174,
+  544
+ ]
+}

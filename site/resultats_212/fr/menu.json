@@ -1,0 +1,310 @@
+{
+ "ms": 6743,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Recommandations",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Assortiment de sashimis du jour",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Carpaccio de poisson de saison",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Tataki de bœuf wagyu",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Omelette japonaise",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Assortiment de tempuras de saison",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Fritures",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Poulet frit",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Poulpe frit",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Cartilage de poulet frit",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Frites",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Huîtres frites",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Chinchard frit",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Beignets de poulet",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Tofu frit en bouillon",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Riz et Nouilles",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Bol de riz aux fruits de mer",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Bol de riz au thon",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Bol de riz au poulet et œuf",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Boule de riz grillée (2 pièces)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Riz au thé (prune, saumon ou morue)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Nouilles de sarrasin froides",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Nouilles de blé en bouillon",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Nouilles sautées",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Entrées",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Edamame",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Tomate fraîche",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Concombre écrasé",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Chou croquant",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Cartilage de requin à la prune",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Calmar luciole mariné",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Tofu froid",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Assortiment de légumes marinés",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Grillades",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Cuisse de poulet grillée au sel",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Boulettes de poulet (sauce ou sel)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Bavette de bœuf grillée au charbon",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Maquereau grillé au sel",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Maquereau atka séché",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Calmar séché",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Aileron de raie grillé",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Champignons shiitake au beurre",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Desserts",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Glace vanille",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Glace thé vert",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Glace sésame noir",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Mochi à la fougère",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Mochi à la fougère et thé vert",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Flan maison",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Boissons",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Bière pression",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Bière en bouteille",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Saké",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Shochu (patate ou orge)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Highball",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Sour au citron",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Shochu au thé oolong",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Shochu au thé vert",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Boissons sans alcool",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "yen": 0.645,
+ "depense": 17.89,
+ "jetons2": [
+  520,
+  1879
+ ]
+}

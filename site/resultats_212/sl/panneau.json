@@ -1,0 +1,44 @@
+{
+ "ms": 3307,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Prepoved parkiranja",
+  "sections": [
+   {
+    "t": "Pravila parkiranja",
+    "l": [
+     "Parkiranje je prepovedano.",
+     "Nezakonito parkirana vozila bodo odstranjena s pajkom."
+    ]
+   },
+   {
+    "t": "Časovne omejitve",
+    "l": [
+     "Velja od 8:00 do 20:00.",
+     "Ne velja ob nedeljah in praznikih."
+    ]
+   },
+   {
+    "t": "Dovoljena vozila",
+    "l": [
+     "Vozila za nakladanje in razkladanje blaga do 30 minut.",
+     "Vozila invalidov z dovoljenjem in oznako.",
+     "Taksiji za vkrcanje in izkrcanje potnikov do 3 minute."
+    ]
+   },
+   {
+    "t": "Kontaktne informacije",
+    "l": [
+     "Urad za gradbeništvo mesta Osaka, pisarna Nishi",
+     "Telefon 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.163,
+ "depense": 66.65,
+ "jetons2": [
+  254,
+  288
+ ]
+}

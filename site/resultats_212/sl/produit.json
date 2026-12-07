@@ -1,0 +1,116 @@
+{
+ "ms": 4469,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Bento s piščancem na žaru",
+  "allergenes": [
+   "pšenica",
+   "jajca",
+   "soja",
+   "piščanec"
+  ],
+  "rubriques": [
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Opis",
+      "v": "Piščanec pečen na odprtem ognju s posebno omako."
+     }
+    ]
+   },
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Segrevanje v mikrovalovni pečici",
+      "v": "500W 2 minuti 30 sekund, 600W 2 minuti 00 sekund"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Opozorilo",
+      "v": "Po segrevanju je izdelek vroč, pazite, da se ne opečete."
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Sestavine",
+      "v": "Riž (japonski), piščanec, sojina omaka, sladkor, mirin, fermentirana začimba, škrob, rastlinsko olje, mlada čebula, ingver, česen, sol, začimbe, kvasni ekstrakt, zgoščevalci (predelani škrob, ksantan), začimbe (aminokisline itd.), karamelno barvilo, regulator kislosti."
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Količina",
+      "v": "1 obrok"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Rok uporabnosti",
+      "v": "12. 5. 2024 ob 23:00"
+     },
+     {
+      "l": "Shranjevanje",
+      "v": "Hraniti stran od neposredne sončne svetlobe, visokih temperatur in vlage."
+     },
+     {
+      "l": "Proizvajalec",
+      "v": "Smile Foods Co., Ltd., 8-8 Nibancho, Chiyoda-ku, Tokio"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energijska vrednost",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Beljakovine",
+      "v": "28,4 g"
+     },
+     {
+      "l": "Maščobe",
+      "v": "22,1 g"
+     },
+     {
+      "l": "Ogljikovi hidrati",
+      "v": "88,7 g"
+     },
+     {
+      "l": "Sladkorji",
+      "v": "84,1 g"
+     },
+     {
+      "l": "Prehranske vlaknine",
+      "v": "4,6 g"
+     },
+     {
+      "l": "Sol",
+      "v": "2,8 g"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.36,
+ "depense": 67.01,
+ "jetons2": [
+  443,
+  853
+ ]
+}

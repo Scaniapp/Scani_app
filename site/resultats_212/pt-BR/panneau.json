@@ -1,0 +1,45 @@
+{
+ "ms": 2860,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Proibição de estacionamento",
+  "sections": [
+   {
+    "t": "Regras de estacionamento",
+    "l": [
+     "Proibido estacionar no local.",
+     "Estacionamento irregular sujeito a fiscalização.",
+     "Veículos irregulares podem ser removidos por guincho."
+    ]
+   },
+   {
+    "t": "Horários permitidos",
+    "l": [
+     "Horário de proibição: 8:00 às 20:00.",
+     "Exceto domingos e feriados."
+    ]
+   },
+   {
+    "t": "Exceções permitidas",
+    "l": [
+     "Carga e descarga: máximo 30 minutos.",
+     "Pessoas com deficiência com autorização e selo: permitido.",
+     "Táxis para embarque e desembarque: máximo 3 minutos."
+    ]
+   },
+   {
+    "t": "Contato oficial",
+    "l": [
+     "Departamento de Obras Públicas de Osaka, Escritório de Nishi-ku.",
+     "Telefone: 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.164,
+ "depense": 58.04,
+ "jetons2": [
+  259,
+  291
+ ]
+}

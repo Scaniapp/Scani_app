@@ -1,98 +1,124 @@
 <!DOCTYPE html>
 <html lang="lt"><head><meta charset="utf-8"/>
-<style>body{margin:0;font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}svg{display:block}
-.ligne{font-family:-apple-system,"SF Pro Display",system-ui,sans-serif;font-size:40px;font-weight:800;letter-spacing:-1px;line-height:1.08;white-space:nowrap;overflow:hidden}</style><style>
-html,body{background:transparent!important;overflow:hidden}
-.a-cell{opacity:.18;translate:0 8px;transition:opacity .3s ease-out,translate .3s ease-out}
-.a-cell.on{opacity:1;translate:0 0}
-.a-fade{opacity:.18;transition:opacity .35s ease-out}
-.a-fade.on{opacity:1}
-/* la phrase au serveur : chaque morceau devient net, au rythme des cellules (pas de translate sur du texte en ligne) */
-.a-mot{opacity:.18;filter:blur(6px);transition:opacity .45s cubic-bezier(.2,.8,.2,1),filter .45s cubic-bezier(.2,.8,.2,1)}
-.a-mot.on{opacity:1;filter:blur(0)}
-/* dans le bloc restaurant, la coque porte une barre d'état fixe : celle de l'écran s'efface */
+<style>
+html,body{margin:0;background:transparent!important;overflow:hidden}
+body{font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}
+svg{display:block;flex-shrink:0}
+.ecran{width:393px;height:852px;position:relative;overflow:hidden;background:#FFFFFF}
+/* la barre du haut des résultats : ✕ / vignette / … (y 59 → 103) */
+.barre{position:absolute;top:59px;left:0;right:0;height:44px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;z-index:6}
+.rond{width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.86);box-shadow:0 0 0 .5px rgba(0,0,0,.06),0 2px 10px rgba(0,0,0,.08)}
+.barre .rond:first-child{margin-inline-start:6px}
+.vignette{width:52px;height:52px;border-radius:13px;object-fit:cover;display:block;position:relative;z-index:6}
+.mention{position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:rgba(28,28,30,.65);white-space:nowrap;z-index:15}
+.pilule-place{position:absolute;left:0;right:0;display:flex;justify-content:center;z-index:8}
+.pilule{height:48px;padding:0 20px;border-radius:24px;background:#017293;color:#FFFFFF;display:flex;align-items:center;gap:6px;
+  font-size:15px;font-weight:600;white-space:nowrap;box-shadow:0 0 0 .5px rgba(255,255,255,.25) inset,0 4px 14px rgba(1,114,147,.25)}
+.pilule.calme{background:rgba(255,255,255,.9);color:#1C1C1E;box-shadow:0 0 0 .5px rgba(0,0,0,.08),0 3px 12px rgba(0,0,0,.10)}
+.pilule .pt{opacity:.6}
+.chiffres{font-variant-numeric:tabular-nums}
 .sans-etat .a-etat{visibility:hidden}
-.a-voile{opacity:0;transition:opacity .4s ease-out}
-.a-voile.on{opacity:1}
-.a-sheet{translate:0 105%;transition:translate .5s cubic-bezier(.2,.9,.3,1)}
-.a-sheet.on{translate:0 0}
-@media (prefers-reduced-motion:reduce){.a-cell,.a-mot,.a-fade,.a-voile,.a-sheet{transition:none!important}.a-shutter{animation:none}}
+/* ---- les animations (contrat du site) ---- */
+.a-cell,.a-fade{opacity:.18;transition:opacity .15s ease-out}
+.a-cell.on,.a-fade.on{opacity:1}
+.a-fade{transition-duration:.3s}
+.a-mot{opacity:.18;transition:opacity .3s ease-out}
+.a-mot[data-c]{transition:opacity .08s linear}
+.a-mot.on{opacity:1}
+.puce-rond.on{transition:none}
+.a-monte{transition:translate .5s cubic-bezier(.2,.9,.3,1)}
+.a-monte.bas{translate:0 105%}
+.a-voile{transition:opacity .3s ease-out}
+.a-voile.bas{opacity:0}
+@media (prefers-reduced-motion:reduce){.a-cell,.a-fade,.a-mot,.a-monte,.a-voile{transition:none!important}}
+
+.flux{position:absolute;top:129px;left:20px;right:20px;display:flex;flex-direction:column;align-items:stretch}
+.titre{font-size:26px;font-weight:700;line-height:31px;padding-bottom:10px}
+.alerte{font-size:17px;font-weight:600;line-height:20.3px;color:#B31721;padding-bottom:6px}
+.section{font-size:19px;font-weight:700;line-height:22.7px;padding:18px 0 6px}
+.paragraphe{font-size:17px;line-height:23.3px;padding:4px 0;margin:-1.5px 0}
+.puce{display:flex;gap:10px;font-size:17px;line-height:23.3px;padding:4px 0 4px 4px;margin:-1.5px 0}
+[dir=rtl] .puce{padding:4px 4px 4px 0}
+.puce-texte{flex:1;min-width:0}
+.a-mot.e{font-weight:600}
 </style></head>
-<body><div style="width:393px;height:852px;position:relative;overflow:hidden;background:#F8FBFC;">
-<div style="position:absolute;top:59px;left:8px;width:377px;height:44px">
-<div style="position:absolute;top:0;left:0;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><svg fill="none" height="22" stroke="#1C1C1E" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24" width="22"><path d="M6 6l12 12M18 6 6 18"></path></svg></div>
-<div style="position:absolute;top:3px;left:134.5px;width:108px;height:38px;border-radius:19px;background:#E7E7E8">
-<div style="position:absolute;top:3px;left:3px;width:48px;height:32px;border-radius:16px;background:#F8FBFC;box-shadow:0 1px 2px rgba(0,0,0,.10)"></div>
-<div style="position:absolute;top:0;left:0;width:54px;height:38px;display:flex;align-items:center;justify-content:center"><svg fill="none" height="16" stroke="#1C1C1E" stroke-linecap="round" stroke-width="2.4" viewbox="0 0 24 24" width="16"><path d="M9 6h11M9 12h11M9 18h11"></path><circle cx="4" cy="6" fill="#1C1C1E" r="1.4" stroke="none"></circle><circle cx="4" cy="12" fill="#1C1C1E" r="1.4" stroke="none"></circle><circle cx="4" cy="18" fill="#1C1C1E" r="1.4" stroke="none"></circle></svg></div>
-<div style="position:absolute;top:0;left:54px;width:54px;height:38px;display:flex;align-items:center;justify-content:center"><svg fill="none" height="16" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="16"><rect height="15" rx="2.5" width="18" x="3" y="4.5"></rect><circle cx="8.5" cy="9.5" r="1.6"></circle><path d="m21 16-5-5-9 8.5"></path></svg></div>
-</div>
-<div style="position:absolute;top:0;right:0;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><svg fill="#1C1C1E" height="22" viewbox="0 0 24 24" width="22"><circle cx="5" cy="12" r="1.7"></circle><circle cx="12" cy="12" r="1.7"></circle><circle cx="19" cy="12" r="1.7"></circle></svg></div>
-</div><div style="position:absolute;top:103px;left:0;width:393px;height:44px;box-sizing:border-box;padding:0 16px;display:flex;align-items:center;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Oro kondicionierius</div><div style="position:absolute;top:147px;left:0;width:393px;display:flex;flex-direction:column"><div class="a-cell" style="padding:8px 16px 4px 16px"><div style="background:#F2F2F6;border-radius:12px;padding:14px 12px;display:flex;align-items:flex-start;gap:8px"><svg height="14" style="margin-top:1.5px;flex-shrink:0" viewbox="0 0 24 24" width="14"><circle cx="12" cy="12" fill="rgba(28,28,30,0.65)" r="11"></circle><path d="M12 11v6" stroke="#F2F2F6" stroke-linecap="round" stroke-width="2.6"></path><circle cx="12" cy="7.3" fill="#F2F2F6" r="1.6"></circle></svg>
-<div style="flex-grow:1;min-width:0;font-size:13px;line-height:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Vidiniam valymui palaikykite mygtuką 2 sekundes · Naudokite laikmačius įrenginio veikimo trukmei riboti</div><svg fill="none" height="12" stroke="rgba(28,28,30,0.45)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" style="margin-top:3px;flex-shrink:0" viewbox="0 0 24 24" width="12"><path d="m6 9 6 6 6-6"></path></svg></div></div><div class="a-cell" lang="ja" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:14px">
-<div class="orig" style="width:96px;flex-shrink:0;font-size:16px;font-weight:600;line-height:21px;overflow:hidden">運転/停止</div>
-<div lang="lt" style="flex-grow:1;min-width:0;font-size:15px;line-height:21px;color:rgba(28,28,30,.65)">Įjungti arba išjungti įrenginį</div>
-<div style="position:absolute;left:126px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" lang="ja" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:14px">
-<div class="orig" style="width:96px;flex-shrink:0;font-size:16px;font-weight:600;line-height:21px;overflow:hidden">冷房</div>
-<div lang="lt" style="flex-grow:1;min-width:0;font-size:15px;line-height:21px;color:rgba(28,28,30,.65)">Šaldymo režimas</div>
-<div style="position:absolute;left:126px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" lang="ja" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:14px">
-<div class="orig" style="width:96px;flex-shrink:0;font-size:16px;font-weight:600;line-height:21px;overflow:hidden">暖房</div>
-<div lang="lt" style="flex-grow:1;min-width:0;font-size:15px;line-height:21px;color:rgba(28,28,30,.65)">Šildymo režimas</div>
-<div style="position:absolute;left:126px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" lang="ja" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:14px">
-<div class="orig" style="width:96px;flex-shrink:0;font-size:16px;font-weight:600;line-height:21px;overflow:hidden">除湿</div>
-<div lang="lt" style="flex-grow:1;min-width:0;font-size:15px;line-height:21px;color:rgba(28,28,30,.65)">Drėgmės surinkimas</div>
-<div style="position:absolute;left:126px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" lang="ja" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:14px">
-<div class="orig" style="width:96px;flex-shrink:0;font-size:16px;font-weight:600;line-height:21px;overflow:hidden">送風</div>
-<div lang="lt" style="flex-grow:1;min-width:0;font-size:15px;line-height:21px;color:rgba(28,28,30,.65)">Ventiliatoriaus režimas</div>
-<div style="position:absolute;left:126px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" lang="ja" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:14px">
-<div class="orig" style="width:96px;flex-shrink:0;font-size:16px;font-weight:600;line-height:21px;overflow:hidden">温度</div>
-<div lang="lt" style="flex-grow:1;min-width:0;font-size:15px;line-height:21px;color:rgba(28,28,30,.65)">Temperatūros nustatymas</div>
-<div style="position:absolute;left:126px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" lang="ja" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:14px">
-<div class="orig" style="width:96px;flex-shrink:0;font-size:16px;font-weight:600;line-height:21px;overflow:hidden">風量</div>
-<div lang="lt" style="flex-grow:1;min-width:0;font-size:15px;line-height:21px;color:rgba(28,28,30,.65)">Oro srauto stiprumas</div>
-<div style="position:absolute;left:126px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" lang="ja" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:14px">
-<div class="orig" style="width:96px;flex-shrink:0;font-size:16px;font-weight:600;line-height:21px;overflow:hidden">風向</div>
-<div lang="lt" style="flex-grow:1;min-width:0;font-size:15px;line-height:21px;color:rgba(28,28,30,.65)">Oro srauto kryptis</div>
-<div style="position:absolute;left:126px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" lang="ja" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:14px">
-<div class="orig" style="width:96px;flex-shrink:0;font-size:16px;font-weight:600;line-height:21px;overflow:hidden">スイング</div>
-<div lang="lt" style="flex-grow:1;min-width:0;font-size:15px;line-height:21px;color:rgba(28,28,30,.65)">Automatinis oro srauto judėjimas</div>
-<div style="position:absolute;left:126px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div><div class="a-cell" lang="ja" style="position:relative;padding:12px 16px;display:flex;align-items:flex-start;gap:14px">
-<div class="orig" style="width:96px;flex-shrink:0;font-size:16px;font-weight:600;line-height:21px;overflow:hidden">タイマー</div>
-<div lang="lt" style="flex-grow:1;min-width:0;font-size:15px;line-height:21px;color:rgba(28,28,30,.65)">Laikmačio nustatymas</div>
-<div style="position:absolute;left:126px;right:0;bottom:0;height:.5px;background:#E7E7E8"></div></div></div><div class="a-etat" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#1C1C1E">
+<body><div class="ecran" style="background:#FFFFFF">
+<div class="flux">
+<div class="titre"><span class="a-mot" data-c="0" data-n="4">Oro </span><span class="a-mot" data-c="4" data-n="17">kondicionieriaus </span><span class="a-mot" data-c="21" data-n="11">nuotolinio </span><span class="a-mot" data-c="32" data-n="8">valdymo </span><span class="a-mot" data-c="40" data-n="6">pultas</span></div>
+<div class="section"><span class="a-mot" data-c="46" data-n="10">Valdikliai</span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="56" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="56" data-n="1">冷</span><span class="a-mot e" data-c="57" data-n="2">房 </span><span class="a-mot" data-c="59" data-n="2">: </span><span class="a-mot" data-c="61" data-n="9">vėsinimo </span><span class="a-mot" data-c="70" data-n="7">režimas</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="77" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="77" data-n="5">27°C </span><span class="a-mot" data-c="82" data-n="2">: </span><span class="a-mot" data-c="84" data-n="13">temperatūros </span><span class="a-mot" data-c="97" data-n="6">rodmuo</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="103" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="103" data-n="1">風</span><span class="a-mot e" data-c="104" data-n="2">量 </span><span class="a-mot" data-c="106" data-n="2">: </span><span class="a-mot" data-c="108" data-n="4">oro </span><span class="a-mot" data-c="112" data-n="7">srauto </span><span class="a-mot" data-c="119" data-n="9">stiprumas</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="128" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="128" data-n="1">風</span><span class="a-mot e" data-c="129" data-n="2">向 </span><span class="a-mot" data-c="131" data-n="2">: </span><span class="a-mot" data-c="133" data-n="4">oro </span><span class="a-mot" data-c="137" data-n="7">srauto </span><span class="a-mot" data-c="144" data-n="7">kryptis</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="151" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="151" data-n="6">12:00 </span><span class="a-mot" data-c="157" data-n="2">: </span><span class="a-mot" data-c="159" data-n="11">laikrodžio </span><span class="a-mot" data-c="170" data-n="6">rodmuo</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="176" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="176" data-n="1">運</span><span class="a-mot e" data-c="177" data-n="1">転</span><span class="a-mot e" data-c="178" data-n="1">/</span><span class="a-mot e" data-c="179" data-n="1">停</span><span class="a-mot e" data-c="180" data-n="2">止 </span><span class="a-mot" data-c="182" data-n="2">: </span><span class="a-mot" data-c="184" data-n="10">įjungimas </span><span class="a-mot" data-c="194" data-n="3">ir </span><span class="a-mot" data-c="197" data-n="10">išjungimas</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="207" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="207" data-n="1">暖</span><span class="a-mot e" data-c="208" data-n="2">房 </span><span class="a-mot" data-c="210" data-n="2">: </span><span class="a-mot" data-c="212" data-n="8">šildymo </span><span class="a-mot" data-c="220" data-n="7">režimas</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="227" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="227" data-n="1">除</span><span class="a-mot e" data-c="228" data-n="2">湿 </span><span class="a-mot" data-c="230" data-n="2">: </span><span class="a-mot" data-c="232" data-n="4">oro </span><span class="a-mot" data-c="236" data-n="10">sausinimo </span><span class="a-mot" data-c="246" data-n="7">režimas</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="253" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="253" data-n="1">送</span><span class="a-mot e" data-c="254" data-n="2">風 </span><span class="a-mot" data-c="256" data-n="2">: </span><span class="a-mot" data-c="258" data-n="16">ventiliatoriaus </span><span class="a-mot" data-c="274" data-n="7">režimas</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="281" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="281" data-n="1">温</span><span class="a-mot e" data-c="282" data-n="2">度 </span><span class="a-mot" data-c="284" data-n="2">: </span><span class="a-mot" data-c="286" data-n="13">temperatūros </span><span class="a-mot" data-c="299" data-n="10">nustatymas</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="309" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="309" data-n="1">ス</span><span class="a-mot e" data-c="310" data-n="1">イ</span><span class="a-mot e" data-c="311" data-n="1">ン</span><span class="a-mot e" data-c="312" data-n="2">グ </span><span class="a-mot" data-c="314" data-n="2">: </span><span class="a-mot" data-c="316" data-n="4">oro </span><span class="a-mot" data-c="320" data-n="7">srauto </span><span class="a-mot" data-c="327" data-n="10">svyravimas</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="337" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="337" data-n="1">タ</span><span class="a-mot e" data-c="338" data-n="1">イ</span><span class="a-mot e" data-c="339" data-n="1">マ</span><span class="a-mot e" data-c="340" data-n="2">ー </span><span class="a-mot" data-c="342" data-n="2">: </span><span class="a-mot" data-c="344" data-n="10">laikmačio </span><span class="a-mot" data-c="354" data-n="10">nustatymas</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="364" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="364" data-n="1">入</span><span class="a-mot e" data-c="365" data-n="1">タ</span><span class="a-mot e" data-c="366" data-n="1">イ</span><span class="a-mot e" data-c="367" data-n="1">マ</span><span class="a-mot e" data-c="368" data-n="2">ー </span><span class="a-mot" data-c="370" data-n="2">: </span><span class="a-mot" data-c="372" data-n="9">įjungimo </span><span class="a-mot" data-c="381" data-n="9">laikmatis</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="390" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="390" data-n="1">切</span><span class="a-mot e" data-c="391" data-n="1">タ</span><span class="a-mot e" data-c="392" data-n="1">イ</span><span class="a-mot e" data-c="393" data-n="1">マ</span><span class="a-mot e" data-c="394" data-n="2">ー </span><span class="a-mot" data-c="396" data-n="2">: </span><span class="a-mot" data-c="398" data-n="10">išjungimo </span><span class="a-mot" data-c="408" data-n="9">laikmatis</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="417" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="417" data-n="1">取</span><span class="a-mot e" data-c="418" data-n="2">消 </span><span class="a-mot" data-c="420" data-n="2">: </span><span class="a-mot" data-c="422" data-n="10">atšaukimas</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="432" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="432" data-n="1">メ</span><span class="a-mot e" data-c="433" data-n="1">ニ</span><span class="a-mot e" data-c="434" data-n="1">ュ</span><span class="a-mot e" data-c="435" data-n="2">ー </span><span class="a-mot" data-c="437" data-n="2">: </span><span class="a-mot" data-c="439" data-n="6">meniu </span><span class="a-mot" data-c="445" data-n="12">pasirinkimas</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="457" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="457" data-n="1">快</span><span class="a-mot e" data-c="458" data-n="2">適 </span><span class="a-mot" data-c="460" data-n="2">: </span><span class="a-mot" data-c="462" data-n="9">komforto </span><span class="a-mot" data-c="471" data-n="7">režimas</span></span></div>
+<div class="puce"><span class="a-mot puce-rond" data-c="478" data-n="0">•</span><span class="puce-texte"><span class="a-mot e" data-c="478" data-n="1">内</span><span class="a-mot e" data-c="479" data-n="1">部</span><span class="a-mot e" data-c="480" data-n="1">ク</span><span class="a-mot e" data-c="481" data-n="1">リ</span><span class="a-mot e" data-c="482" data-n="1">ー</span><span class="a-mot e" data-c="483" data-n="2">ン </span><span class="a-mot e" data-c="485" data-n="2">(2</span><span class="a-mot e" data-c="487" data-n="1">秒</span><span class="a-mot e" data-c="488" data-n="1">押</span><span class="a-mot e" data-c="489" data-n="1">し</span><span class="a-mot e" data-c="490" data-n="2">) </span><span class="a-mot" data-c="492" data-n="2">: </span><span class="a-mot" data-c="494" data-n="8">vidinis </span><span class="a-mot" data-c="502" data-n="8">valymas </span><span class="a-mot" data-c="510" data-n="10">palaikius </span><span class="a-mot" data-c="520" data-n="2">2 </span><span class="a-mot" data-c="522" data-n="8">sekundes</span></span></div>
+</div><div class="barre" style=""><div class="rond"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></div><img class="vignette" src="../../img/appareil.jpg" alt=""/><div class="rond"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1C1C1E"><circle cx="4.5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19.5" cy="12" r="2"/></svg></div></div><div class="mention" style="background:#FFFFFF">Išversta AI — gali būti klaidų</div><div class="a-etat" dir="ltr" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#1C1C1E;z-index:20">
 <div style="position:absolute;top:11px;left:133.5px;width:126px;height:37px;border-radius:19px;background:#000"></div>
 <div style="position:absolute;top:0;left:52px;height:54px;display:flex;align-items:center;font-size:17px;font-weight:600">9:41</div>
 <div style="position:absolute;top:0;right:30px;height:54px;display:flex;align-items:center;gap:6px">
-<svg fill="#1C1C1E" height="12" viewbox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
-<svg fill="#1C1C1E" height="12" viewbox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
-<svg fill="#1C1C1E" height="13" viewbox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#1C1C1E" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
+<svg fill="#1C1C1E" height="12" viewBox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
+<svg fill="#1C1C1E" height="12" viewBox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
+<svg fill="#1C1C1E" height="13" viewBox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#1C1C1E" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
 </div></div>
-<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#1C1C1E"></div><script>for(const o of document.querySelectorAll('.orig')){let t=16;
-while((o.scrollWidth>o.clientWidth+.5||o.scrollHeight>44)&&t>8.8){t-=.5;o.style.fontSize=t+'px';o.style.lineHeight=(t*1.3)+'px';}}</script>
+<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#1C1C1E;z-index:20"></div>
 </div><script>
 (function () {
   const Q = s => [...document.querySelectorAll(s)];
-  const tous = Q('.a-cell,.a-mot,.a-fade,.a-voile,.a-sheet');
+  const V = 520, F = 22;
+  const cells = Q('.a-cell'), fades = Q('.a-fade'), mots = Q('.a-mot'), tete = mots.filter(m => m.dataset.c != null),
+        libres = mots.filter(m => m.dataset.c == null), montes = Q('.a-monte,.a-voile');
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let minuteurs = [];
-  function montre(el, d) { minuteurs.push(setTimeout(() => el.classList.add('on'), d)); }
+  let minuteurs = [], boucle = null;
+  const plus = (el, d) => minuteurs.push(setTimeout(() => el.classList.add('on'), d));
+  const sec = (els, f) => { els.forEach(el => el.style.transition = 'none'); f(); document.body.offsetWidth; els.forEach(el => el.style.transition = ''); };
+  // AU REPOS : l'état final des feuilles (montées), les cellules et le texte en fantômes.
   function reset() {
     minuteurs.forEach(clearTimeout); minuteurs = [];
-    tous.forEach(el => { el.style.transition = 'none'; el.classList.remove('on'); });
-    document.body.offsetWidth;
-    tous.forEach(el => el.style.transition = '');
+    if (boucle) cancelAnimationFrame(boucle); boucle = null;
+    sec([...cells, ...fades, ...mots, ...montes], () => { [...cells, ...fades, ...mots].forEach(el => el.classList.remove('on')); montes.forEach(el => el.classList.remove('bas')); });
   }
   function jouer() {
     reset();
-    if (calme) { tous.forEach(el => el.classList.add('on')); return; }
+    if (calme) { [...cells, ...fades, ...mots].forEach(el => el.classList.add('on')); return; }
     let t = 250;
-    const avant = Q('.a-voile,.a-sheet');
-    avant.forEach(el => montre(el, 120));
-    if (avant.length) t += 380;
-    Q('.a-cell').forEach((el, i) => montre(el, t + i * 110));
-    t += Q('.a-cell').length * 110;
-    Q('.a-mot').forEach((el, i) => montre(el, t + i * 160));
-    t += Q('.a-mot').length * 160;
-    Q('.a-fade').forEach((el, i) => montre(el, t + i * 320));
+    if (montes.length) {
+      // la feuille repart d'en bas, puis monte (CarteSocle : ressort 0,3 / 0,9 ; feuille d'iOS)
+      sec(montes, () => montes.forEach(el => el.classList.add('bas')));
+      minuteurs.push(setTimeout(() => montes.forEach(el => el.classList.remove('bas')), 200));
+      t += 450;
+    }
+    cells.forEach((el, i) => plus(el, t + i * 90));
+    t += cells.length * 90;
+    libres.forEach((el, i) => plus(el, t + i * 160));
+    t += libres.length * 160;
+    fades.forEach((el, i) => plus(el, t + i * 300));
+    if (tete.length) {
+      // la tête d'écriture de TexteQuiCoule : chaque mot s'allume quand elle l'atteint, en fondu sur sa longueur + 22
+      const vus = tete.filter(el => el.getBoundingClientRect().top < innerHeight);
+      tete.filter(el => !vus.includes(el)).forEach(el => el.classList.add('on'));
+      vus.forEach(el => { if (!el.classList.contains('puce-rond')) el.style.transitionDuration = ((+el.dataset.n + F) / V).toFixed(3) + 's'; });
+      let i = 0; const t0 = performance.now() + 250;
+      const pas = now => {
+        const h = (now - t0) / 1000 * V;
+        while (i < vus.length && +vus[i].dataset.c <= h) vus[i++].classList.add('on');
+        boucle = i < vus.length ? requestAnimationFrame(pas) : null;
+      };
+      boucle = requestAnimationFrame(pas);
+    }
   }
   addEventListener('message', e => { if (e.data === 'jouer') jouer(); if (e.data === 'reset') reset(); });
   parent.postMessage({pret: location.pathname}, '*');

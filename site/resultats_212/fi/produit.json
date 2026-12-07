@@ -1,0 +1,111 @@
+{
+ "ms": 4984,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Grillattu teriyaki-kanabento",
+  "allergenes": [
+   "vehnä",
+   "kananmuna",
+   "soija",
+   "kana"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Mikroaaltouunin lämmitysohje 500W",
+      "v": "2 minuuttia 30 sekuntia"
+     },
+     {
+      "l": "Mikroaaltouunin lämmitysohje 600W",
+      "v": "2 minuuttia 00 sekuntia"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Varoitus",
+      "v": "Tuote on kuuma lämmityksen jälkeen, varo palovammoja"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Ainesosat",
+      "v": "Riisi, kana, soijakastike, sokeri, mirin, fermentoitu mauste, tärkkelys, kasviöljy, kevätsipuli, inkivääri, valkosipuli, suola, mausteet, hiivauute, sakeuttamisaineet, mausteet, karamelliväri, pH:n säätöaine"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Sisältö",
+      "v": "1 annos"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energia",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Proteiini",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Rasva",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Hiilihydraatit",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Sokeri",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Ravintokuitu",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Suola",
+      "v": "2.8 g"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Viimeinen käyttöpäivä",
+      "v": "12.5.2024 klo 23.00"
+     },
+     {
+      "l": "Säilytysohje",
+      "v": "Säilytä suoralta auringonvalolta, korkealta lämpötilalta ja kosteudelta suojattuna"
+     },
+     {
+      "l": "Valmistaja",
+      "v": "Smile Foods Co., Ltd., Chiyoda-ku, Tokio"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.35,
+ "depense": 17.05,
+ "jetons2": [
+  443,
+  812
+ ]
+}

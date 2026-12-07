@@ -1,0 +1,111 @@
+{
+ "ms": 5640,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Grillezett csirke teriyaki ebéd",
+  "allergenes": [
+   "búza",
+   "tojás",
+   "szója",
+   "csirkehús"
+  ],
+  "rubriques": [
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Összetevők",
+      "v": "rizs, csirkehús, szójaszósz, cukor, mirin, fermentált fűszerek, keményítő, növényi olaj, újhagyma, gyömbér, fokhagyma, só, fűszerek, élesztőkivonat, sűrítőanyagok, ízfokozók, karamell színezék, pH-szabályozó"
+     }
+    ]
+   },
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Mikrohullámú sütő 500W",
+      "v": "2 perc 30 másodperc"
+     },
+     {
+      "l": "Mikrohullámú sütő 600W",
+      "v": "2 perc 00 másodperc"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Figyelmeztetés",
+      "v": "melegítés után forró, vigyázzon az égési sérülésekkel"
+     },
+     {
+      "l": "Tárolás",
+      "v": "közvetlen napfénytől, magas hőmérséklettől és páratartalomtól távol tartandó"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energia",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Fehérje",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Zsír",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Szénhidrát",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Cukor",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Élelmi rost",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Só",
+      "v": "2.8 g"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Mennyiség",
+      "v": "1 adag"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Lejárati idő",
+      "v": "2024. 05. 12. 23:00"
+     },
+     {
+      "l": "Gyártó",
+      "v": "Smile Foods Co., Ltd., Tokió, Chiyoda-ku, Nibancho 8-8"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.35,
+ "depense": 27.31,
+ "jetons2": [
+  443,
+  810
+ ]
+}

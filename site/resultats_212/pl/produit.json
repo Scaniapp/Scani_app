@@ -1,0 +1,111 @@
+{
+ "ms": 4495,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Bento z kurczakiem teriyaki z grilla",
+  "allergenes": [
+   "pszenica",
+   "jaja",
+   "soja",
+   "kurczak"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Podgrzewanie w kuchence mikrofalowej 500W",
+      "v": "2 minuty 30 sekund"
+     },
+     {
+      "l": "Podgrzewanie w kuchence mikrofalowej 600W",
+      "v": "2 minuty 00 sekund"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Uwaga",
+      "v": "po podgrzaniu produkt jest gorący, ryzyko poparzenia"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Składniki",
+      "v": "ryż, kurczak, sos sojowy, cukier, mirin, przyprawy fermentowane, skrobia, olej roślinny, szczypiorek, imbir, czosnek, sól, przyprawy, ekstrakt drożdżowy, zagęstniki, przyprawy (aminokwasy), barwnik karmelowy, regulator kwasowości"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Zawartość",
+      "v": "1 porcja"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Termin przydatności",
+      "v": "2024. 5. 12 godzina 23:00"
+     },
+     {
+      "l": "Przechowywanie",
+      "v": "chronić przed bezpośrednim światłem słonecznym, wysoką temperaturą i wilgocią"
+     },
+     {
+      "l": "Producent",
+      "v": "Smile Foods Co., Ltd., Tokio, Chiyoda-ku, Nibancho 8-8"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Wartość energetyczna",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Białko",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Tłuszcz",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Węglowodany",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Cukry",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Błonnik",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Sól",
+      "v": "2.8 g"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.345,
+ "depense": 56.68,
+ "jetons2": [
+  443,
+  791
+ ]
+}

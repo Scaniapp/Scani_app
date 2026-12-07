@@ -1,0 +1,310 @@
+{
+ "ms": 6671,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Cadangan",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Sashimi hari ini",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Carpaccio ikan bermusim",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Wagyu separuh masak",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Telur dadar gulung",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Tempura bermusim",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Gorengan",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Ayam goreng",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Sotong goreng",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Tulang rawan ayam goreng",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Kentang goreng",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Tiram goreng",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Ikan kembung goreng",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Tempura ayam",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Tauhu goreng",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Nasi Mi",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Nasi makanan laut",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Nasi tuna",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Nasi ayam dan telur",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Nasi kepal bakar (2 biji)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Nasi sup teh (plum, salmon, telur ikan)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Mi soba sejuk",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Mi udon sup",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Mi goreng",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Pembuka Selera",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Kacang soya",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Tomato sejuk",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Timun hancur",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Kobis perasa",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Rawan ikan plum",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Sotong kunang-kunang jeruk",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Tauhu sejuk",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Acar sayur",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Panggang",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Paha ayam bakar garam",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Bebola ayam (sos/garam)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Daging lembu bakar arang",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Ikan kembung bakar garam",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Ikan hokke kering",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Sotong kering",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Sirip ikan pari bakar",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Cendawan bakar mentega",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Manisan",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Ais krim vanila",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Ais krim teh hijau",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Ais krim bijan hitam",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Kuih warabimochi",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Kuih warabimochi teh hijau",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Puding buatan sendiri",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Minuman",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Bir draf",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Bir botol",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Sake",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Shochu (keledek/barli)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Highball",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Lemon sour",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Oolong high",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Teh hijau high",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Minuman ringan",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "yen": 0.631,
+ "depense": 43.57,
+ "jetons2": [
+  520,
+  1819
+ ]
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="my"><head><meta charset="utf-8"/>
+<style>
+html,body{margin:0;background:transparent!important;overflow:hidden}
+body{font-family:-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#1C1C1E}
+svg{display:block;flex-shrink:0}
+.ecran{width:393px;height:852px;position:relative;overflow:hidden;background:#FFFFFF}
+/* la barre du haut des résultats : ✕ / vignette / … (y 59 → 103) */
+.barre{position:absolute;top:59px;left:0;right:0;height:44px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;z-index:6}
+.rond{width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.86);box-shadow:0 0 0 .5px rgba(0,0,0,.06),0 2px 10px rgba(0,0,0,.08)}
+.barre .rond:first-child{margin-inline-start:6px}
+.vignette{width:52px;height:52px;border-radius:13px;object-fit:cover;display:block;position:relative;z-index:6}
+.mention{position:absolute;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:rgba(28,28,30,.65);white-space:nowrap;z-index:15}
+.pilule-place{position:absolute;left:0;right:0;display:flex;justify-content:center;z-index:8}
+.pilule{height:48px;padding:0 20px;border-radius:24px;background:#017293;color:#FFFFFF;display:flex;align-items:center;gap:6px;
+  font-size:15px;font-weight:600;white-space:nowrap;box-shadow:0 0 0 .5px rgba(255,255,255,.25) inset,0 4px 14px rgba(1,114,147,.25)}
+.pilule.calme{background:rgba(255,255,255,.9);color:#1C1C1E;box-shadow:0 0 0 .5px rgba(0,0,0,.08),0 3px 12px rgba(0,0,0,.10)}
+.pilule .pt{opacity:.6}
+.chiffres{font-variant-numeric:tabular-nums}
+.sans-etat .a-etat{visibility:hidden}
+/* ---- les animations (contrat du site) ---- */
+.a-cell,.a-fade{opacity:.18;transition:opacity .15s ease-out}
+.a-cell.on,.a-fade.on{opacity:1}
+.a-fade{transition-duration:.3s}
+.a-mot{opacity:.18;transition:opacity .3s ease-out}
+.a-mot[data-c]{transition:opacity .08s linear}
+.a-mot.on{opacity:1}
+.puce-rond.on{transition:none}
+.a-monte{transition:translate .5s cubic-bezier(.2,.9,.3,1)}
+.a-monte.bas{translate:0 105%}
+.a-voile{transition:opacity .3s ease-out}
+.a-voile.bas{opacity:0}
+@media (prefers-reduced-motion:reduce){.a-cell,.a-fade,.a-mot,.a-monte,.a-voile{transition:none!important}}
+
+.art{position:relative}
+.art-l{display:flex;align-items:center;gap:12px;padding:9px 12px 9px 16px}
+.art.carte .art-l{padding-left:12px}
+.art-v{width:56px;height:56px;border-radius:12px;background:#DEDEE2;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.art-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.art-titre{font-size:15px;font-weight:500;line-height:17.9px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.art-st{font-size:13px;line-height:15.5px;color:rgba(28,28,30,.45);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.art-prix{font-size:15px;font-weight:600;line-height:17.9px;padding-top:2px}
+.art.carte{margin:0 16px;background:#FFFFFF}
+.art.carte.milieu::after{content:"";position:absolute;left:80px;right:0;bottom:0;height:.5px;background:#DEDEE2}
+.art.carte.milieu{padding-bottom:.33px}
+.art.carte.bas{padding-bottom:4px;border-radius:0 0 22px 22px}
+
+.t-liste{position:absolute;top:115px;left:0;right:0}
+.t-tete{margin:0 16px;background:#FFFFFF;border-radius:22px 22px 0 0;padding:12px 16px 0}
+.t-rangee{display:flex;align-items:center;height:24px}
+.t-i{width:48px;height:48px;margin:-12px 6px -12px -13px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.t-lib{font-size:15px;font-weight:600;line-height:17.9px;flex:1}
+.t-total{font-size:20px;font-weight:700;line-height:23.9px;margin-left:8px}
+.t-notes{padding-top:12px;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:17.9px;color:rgba(28,28,30,.65)}
+.souche{position:relative;margin:0 16px;height:24px;background:#FFFFFF}
+.souche-trait{position:absolute;left:22px;right:22px;top:11.25px;height:1.5px;background:repeating-linear-gradient(90deg,#DEDEE2 0 6px,transparent 6px 11px)}
+.souche::before,.souche::after{content:"";position:absolute;top:0;width:24px;height:24px;border-radius:12px;background:#F2F2F7}
+.souche::before{left:-12px}.souche::after{right:-12px}
+.case44{width:44px;height:44px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.pastille{position:absolute;left:11.8px;top:-6px;min-width:18px;height:18px;border-radius:9px;background:#017293;color:#FFF;
+  font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center}
+</style></head>
+<body><div class="ecran" style="background:#F2F2F7">
+<div class="barre" style=""><div class="rond"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1C1C1E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></div><img class="vignette" src="../../img/ticket.jpg" alt=""/><div class="rond"><svg width="20" height="20" viewBox="0 0 24 24" fill="#1C1C1E"><circle cx="4.5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19.5" cy="12" r="2"/></svg></div></div><div class="t-liste"><div class="t-tete"><div class="t-rangee"><div class="t-i a-fade"><div style="position:relative"><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="#1C1C1E"/><path d="M12 10.6v6.2" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="7.3" r="1.4" fill="#FFFFFF"/></svg><div class="pastille chiffres" style="box-shadow:0 0 0 2px #FFFFFF">2</div></div></div><div class="t-lib">စုစုပေါင်း</div><div class="t-total chiffres a-fade">¥3653</div></div><div class="t-notes a-fade"><div>ငွေသားဖြင့် ပေးချေသည်</div><div>အမ်းငွေ ၃၄၇ ယန်း</div></div></div><div class="souche"><div class="souche-trait"></div></div><div class="art carte milieu a-cell"><div class="art-l"><div class="art-v"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.1625)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 8h13.6l-.9 12.2a1 1 0 0 1-1 .9H7.1a1 1 0 0 1-1-.9L5.2 8Z"/><path d="M8.8 10.5V7a3.2 3.2 0 0 1 6.4 0v3.5"/></svg></div><div class="art-t"><div class="art-titre">လက်ဖက်ရည်စိမ်း</div><div class="art-prix chiffres">¥150</div></div><div class="case44"><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="#017293"/><path d="M7.4 12.4l3.2 3.2 6-6.6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></div><div class="art carte milieu a-cell"><div class="art-l"><div class="art-v"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.1625)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 8h13.6l-.9 12.2a1 1 0 0 1-1 .9H7.1a1 1 0 0 1-1-.9L5.2 8Z"/><path d="M8.8 10.5V7a3.2 3.2 0 0 1 6.4 0v3.5"/></svg></div><div class="art-t"><div class="art-titre">လက်ဖက်ရည်စိမ်း</div><div class="art-prix chiffres">¥150</div></div><div class="case44"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.45)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10.2"/></svg></div></div></div><div class="art carte milieu a-cell"><div class="art-l"><div class="art-v"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.1625)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 8h13.6l-.9 12.2a1 1 0 0 1-1 .9H7.1a1 1 0 0 1-1-.9L5.2 8Z"/><path d="M8.8 10.5V7a3.2 3.2 0 0 1 6.4 0v3.5"/></svg></div><div class="art-t"><div class="art-titre">လက်ဖက်ရည်စိမ်း</div><div class="art-prix chiffres">¥150</div></div><div class="case44"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.45)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10.2"/></svg></div></div></div><div class="art carte milieu a-cell"><div class="art-l"><div class="art-v"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.1625)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 8h13.6l-.9 12.2a1 1 0 0 1-1 .9H7.1a1 1 0 0 1-1-.9L5.2 8Z"/><path d="M8.8 10.5V7a3.2 3.2 0 0 1 6.4 0v3.5"/></svg></div><div class="art-t"><div class="art-titre">ဆယ်လ်မွန်ငါးထမင်းလုံး</div><div class="art-prix chiffres">¥130</div></div><div class="case44"><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="#017293"/><path d="M7.4 12.4l3.2 3.2 6-6.6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></div><div class="art carte milieu a-cell"><div class="art-l"><div class="art-v"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.1625)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 8h13.6l-.9 12.2a1 1 0 0 1-1 .9H7.1a1 1 0 0 1-1-.9L5.2 8Z"/><path d="M8.8 10.5V7a3.2 3.2 0 0 1 6.4 0v3.5"/></svg></div><div class="art-t"><div class="art-titre">ဆယ်လ်မွန်ငါးထမင်းလုံး</div><div class="art-prix chiffres">¥130</div></div><div class="case44"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.45)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10.2"/></svg></div></div></div><div class="art carte milieu a-cell"><div class="art-l"><div class="art-v"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.1625)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 8h13.6l-.9 12.2a1 1 0 0 1-1 .9H7.1a1 1 0 0 1-1-.9L5.2 8Z"/><path d="M8.8 10.5V7a3.2 3.2 0 0 1 6.4 0v3.5"/></svg></div><div class="art-t"><div class="art-titre">တူနာငါးမယိုနိစ်ထမင်းလုံး</div><div class="art-prix chiffres">¥130</div></div><div class="case44"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.45)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10.2"/></svg></div></div></div><div class="art carte milieu a-cell"><div class="art-l"><div class="art-v"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.1625)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 8h13.6l-.9 12.2a1 1 0 0 1-1 .9H7.1a1 1 0 0 1-1-.9L5.2 8Z"/><path d="M8.8 10.5V7a3.2 3.2 0 0 1 6.4 0v3.5"/></svg></div><div class="art-t"><div class="art-titre">ကြက်ကြော်</div><div class="art-prix chiffres">¥248</div></div><div class="case44"><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="#017293"/><path d="M7.4 12.4l3.2 3.2 6-6.6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></div><div class="art carte milieu a-cell"><div class="art-l"><div class="art-v"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.1625)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 8h13.6l-.9 12.2a1 1 0 0 1-1 .9H7.1a1 1 0 0 1-1-.9L5.2 8Z"/><path d="M8.8 10.5V7a3.2 3.2 0 0 1 6.4 0v3.5"/></svg></div><div class="art-t"><div class="art-titre">ဥအသားညှပ်ပေါင်မုန့်</div><div class="art-prix chiffres">¥298</div></div><div class="case44"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.45)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10.2"/></svg></div></div></div><div class="art carte milieu a-cell"><div class="art-l"><div class="art-v"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.1625)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 8h13.6l-.9 12.2a1 1 0 0 1-1 .9H7.1a1 1 0 0 1-1-.9L5.2 8Z"/><path d="M8.8 10.5V7a3.2 3.2 0 0 1 6.4 0v3.5"/></svg></div><div class="art-t"><div class="art-titre">ကြက်သားသုပ်</div><div class="art-prix chiffres">¥258</div></div><div class="case44"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.45)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10.2"/></svg></div></div></div><div class="art carte milieu a-cell"><div class="art-l"><div class="art-v"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.1625)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 8h13.6l-.9 12.2a1 1 0 0 1-1 .9H7.1a1 1 0 0 1-1-.9L5.2 8Z"/><path d="M8.8 10.5V7a3.2 3.2 0 0 1 6.4 0v3.5"/></svg></div><div class="art-t"><div class="art-titre">ခေါက်ဆွဲခြောက်</div><div class="art-prix chiffres">¥236</div></div><div class="case44"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.45)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10.2"/></svg></div></div></div><div class="art carte milieu a-cell"><div class="art-l"><div class="art-v"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.1625)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 8h13.6l-.9 12.2a1 1 0 0 1-1 .9H7.1a1 1 0 0 1-1-.9L5.2 8Z"/><path d="M8.8 10.5V7a3.2 3.2 0 0 1 6.4 0v3.5"/></svg></div><div class="art-t"><div class="art-titre">အာလူးကြော်</div><div class="art-prix chiffres">¥160</div></div><div class="case44"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.45)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10.2"/></svg></div></div></div><div class="art carte milieu a-cell"><div class="art-l"><div class="art-v"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.1625)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 8h13.6l-.9 12.2a1 1 0 0 1-1 .9H7.1a1 1 0 0 1-1-.9L5.2 8Z"/><path d="M8.8 10.5V7a3.2 3.2 0 0 1 6.4 0v3.5"/></svg></div><div class="art-t"><div class="art-titre">ဒိန်ချဉ်</div><div class="art-prix chiffres">¥138</div></div><div class="case44"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(28,28,30,.45)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10.2"/></svg></div></div></div></div><div class="a-fade pilule-place" style="bottom:42px"><div class="pilule"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h7.5l4.5 4.5V20a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"/><path d="M14 3v4.5h4.5M8.5 12.5h7M8.5 16h7"/></svg><span>ဝန်ထမ်းကို ပြပါ</span><span class="pt">·</span><span class="chiffres">¥528</span></div></div><div class="mention" style="background:#F2F2F7">AI ဘာသာပြန် — အမှားများ ရှိနိုင်သည်</div><div class="a-etat" dir="ltr" style="position:absolute;top:0;left:0;width:393px;height:54px;color:#1C1C1E;z-index:20">
+<div style="position:absolute;top:11px;left:133.5px;width:126px;height:37px;border-radius:19px;background:#000"></div>
+<div style="position:absolute;top:0;left:52px;height:54px;display:flex;align-items:center;font-size:17px;font-weight:600">9:41</div>
+<div style="position:absolute;top:0;right:30px;height:54px;display:flex;align-items:center;gap:6px">
+<svg fill="#1C1C1E" height="12" viewBox="0 0 18 12" width="18"><rect height="4" rx="1" width="3" x="0" y="8"></rect><rect height="6.5" rx="1" width="3" x="5" y="5.5"></rect><rect height="9" rx="1" width="3" x="10" y="3"></rect><rect height="12" rx="1" width="3" x="15" y="0"></rect></svg>
+<svg fill="#1C1C1E" height="12" viewBox="0 0 16 12" width="16"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0L8 11.5Z"></path><path d="M3.3 6.8a6.7 6.7 0 0 1 9.4 0l-1.3 1.3a4.9 4.9 0 0 0-6.8 0L3.3 6.8Z"></path><path d="M1 4.5a10 10 0 0 1 14 0l-1.3 1.3a8.2 8.2 0 0 0-11.4 0L1 4.5Z"></path></svg>
+<svg fill="#1C1C1E" height="13" viewBox="0 0 27 13" width="27"><rect fill="none" height="12" opacity="0.4" rx="3.5" stroke="#1C1C1E" width="23" x="0.5" y="0.5"></rect><rect height="9" rx="2" width="20" x="2" y="2"></rect><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity="0.4"></path></svg>
+</div></div>
+<div style="position:absolute;bottom:8px;left:129.5px;width:134px;height:5px;border-radius:3px;background:#1C1C1E;z-index:20"></div>
+</div><script>
+(function () {
+  const Q = s => [...document.querySelectorAll(s)];
+  const V = 520, F = 22;
+  const cells = Q('.a-cell'), fades = Q('.a-fade'), mots = Q('.a-mot'), tete = mots.filter(m => m.dataset.c != null),
+        libres = mots.filter(m => m.dataset.c == null), montes = Q('.a-monte,.a-voile');
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let minuteurs = [], boucle = null;
+  const plus = (el, d) => minuteurs.push(setTimeout(() => el.classList.add('on'), d));
+  const sec = (els, f) => { els.forEach(el => el.style.transition = 'none'); f(); document.body.offsetWidth; els.forEach(el => el.style.transition = ''); };
+  // AU REPOS : l'état final des feuilles (montées), les cellules et le texte en fantômes.
+  function reset() {
+    minuteurs.forEach(clearTimeout); minuteurs = [];
+    if (boucle) cancelAnimationFrame(boucle); boucle = null;
+    sec([...cells, ...fades, ...mots, ...montes], () => { [...cells, ...fades, ...mots].forEach(el => el.classList.remove('on')); montes.forEach(el => el.classList.remove('bas')); });
+  }
+  function jouer() {
+    reset();
+    if (calme) { [...cells, ...fades, ...mots].forEach(el => el.classList.add('on')); return; }
+    let t = 250;
+    if (montes.length) {
+      // la feuille repart d'en bas, puis monte (CarteSocle : ressort 0,3 / 0,9 ; feuille d'iOS)
+      sec(montes, () => montes.forEach(el => el.classList.add('bas')));
+      minuteurs.push(setTimeout(() => montes.forEach(el => el.classList.remove('bas')), 200));
+      t += 450;
+    }
+    cells.forEach((el, i) => plus(el, t + i * 90));
+    t += cells.length * 90;
+    libres.forEach((el, i) => plus(el, t + i * 160));
+    t += libres.length * 160;
+    fades.forEach((el, i) => plus(el, t + i * 300));
+    if (tete.length) {
+      // la tête d'écriture de TexteQuiCoule : chaque mot s'allume quand elle l'atteint, en fondu sur sa longueur + 22
+      const vus = tete.filter(el => el.getBoundingClientRect().top < innerHeight);
+      tete.filter(el => !vus.includes(el)).forEach(el => el.classList.add('on'));
+      vus.forEach(el => { if (!el.classList.contains('puce-rond')) el.style.transitionDuration = ((+el.dataset.n + F) / V).toFixed(3) + 's'; });
+      let i = 0; const t0 = performance.now() + 250;
+      const pas = now => {
+        const h = (now - t0) / 1000 * V;
+        while (i < vus.length && +vus[i].dataset.c <= h) vus[i++].classList.add('on');
+        boucle = i < vus.length ? requestAnimationFrame(pas) : null;
+      };
+      boucle = requestAnimationFrame(pas);
+    }
+  }
+  addEventListener('message', e => { if (e.data === 'jouer') jouer(); if (e.data === 'reset') reset(); });
+  parent.postMessage({pret: location.pathname}, '*');
+})();
+</script></body></html>

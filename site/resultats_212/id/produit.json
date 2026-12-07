@@ -1,0 +1,111 @@
+{
+ "ms": 4040,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Kotak bekal ayam teriyaki panggang api",
+  "allergenes": [
+   "Gandum",
+   "Telur",
+   "Kedelai",
+   "Ayam"
+  ],
+  "rubriques": [
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Bahan",
+      "v": "Beras (Jepang), ayam, kecap, gula, mirin, bumbu fermentasi, pati, minyak nabati, daun bawang, jahe, bawang putih, garam, rempah-rempah, ekstrak ragi, pengental (pati olahan, xanthan), bumbu (asam amino, dll), pewarna karamel, pengatur keasaman"
+     }
+    ]
+   },
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Panduan pemanasan microwave",
+      "v": "500W 2 menit 30 detik, 600W 2 menit 00 detik"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Peringatan",
+      "v": "Hati-hati terhadap luka bakar karena produk akan panas setelah dipanaskan"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energi",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Protein",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Lemak",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Karbohidrat",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Gula",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Serat pangan",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Setara garam",
+      "v": "2.8 g"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Isi",
+      "v": "1 porsi"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Nama produk",
+      "v": "Kotak bekal"
+     },
+     {
+      "l": "Batas konsumsi",
+      "v": "2024. 5. 12 pukul 23.00"
+     },
+     {
+      "l": "Cara penyimpanan",
+      "v": "Hindari sinar matahari langsung, suhu tinggi, dan kelembapan tinggi"
+     },
+     {
+      "l": "Produsen",
+      "v": "Smile Foods Co., Ltd., 8-8 Nibancho, Chiyoda-ku, Tokyo"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.338,
+ "depense": 28.99,
+ "jetons2": [
+  443,
+  762
+ ]
+}

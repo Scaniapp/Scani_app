@@ -1,0 +1,115 @@
+{
+ "ms": 5454,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Bento s grilovaným kuřecím masem teriyaki",
+  "allergenes": [
+   "pšenice",
+   "vejce",
+   "sója",
+   "kuřecí maso"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Ohřev v mikrovlnné troubě 500W",
+      "v": "2 minuty 30 sekund"
+     },
+     {
+      "l": "Ohřev v mikrovlnné troubě 600W",
+      "v": "2 minuty 00 sekund"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Varování",
+      "v": "Po ohřevu je pokrm horký, pozor na popálení"
+     },
+     {
+      "l": "Skladování",
+      "v": "Chraňte před přímým sluncem, vysokou teplotou a vlhkostí"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Složení",
+      "v": "rýže, kuřecí maso, sójová omáčka, cukr, mirin, fermentované dochucovadlo, škrob, rostlinný olej, jarní cibulka, zázvor, česnek, sůl, koření, kvasnicový extrakt, zahušťovadla, dochucovadla, barvivo karamel, regulátor kyselosti"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Název",
+      "v": "Bento"
+     },
+     {
+      "l": "Obsah",
+      "v": "1 porce"
+     },
+     {
+      "l": "Spotřebujte do",
+      "v": "12. 5. 2024 23:00"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Energetická hodnota",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Bílkoviny",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Tuky",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Sacharidy",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Cukry",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Vláknina",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Sůl",
+      "v": "2.8 g"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Výrobce",
+      "v": "Smile Foods Co., Ltd., Tokio, Čijoda, Nibančó 8-8"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.354,
+ "depense": 8.43,
+ "jetons2": [
+  443,
+  830
+ ]
+}

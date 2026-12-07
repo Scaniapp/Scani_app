@@ -1,0 +1,45 @@
+{
+ "ms": 2902,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Parkolási tilalom szabályai",
+  "sections": [
+   {
+    "t": "Tilalom időszaka",
+    "l": [
+     "8:00 - 20:00",
+     "Vasárnap és ünnepnap kivételével"
+    ]
+   },
+   {
+    "t": "Kivételes megállás",
+    "l": [
+     "Áruszállítás: maximum 30 perc",
+     "Mozgáskorlátozottak: engedéllyel és jelzéssel",
+     "Taxi utasfelvétel: maximum 3 perc"
+    ]
+   },
+   {
+    "t": "Szabályszegés következménye",
+    "l": [
+     "Bírság kiszabása",
+     "Elszállítás"
+    ]
+   },
+   {
+    "t": "Kapcsolattartó iroda",
+    "l": [
+     "Oszaka Város Építési Hivatala",
+     "Nisi kerületi mérnöki iroda",
+     "Telefonszám: 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.165,
+ "depense": 26.96,
+ "jetons2": [
+  254,
+  295
+ ]
+}

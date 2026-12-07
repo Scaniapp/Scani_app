@@ -1,0 +1,83 @@
+{
+ "ms": 3317,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Fjernkontroll for klimaanlegg",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "Slå av eller på"
+   },
+   {
+    "o": "冷房",
+    "t": "Kjølemodus"
+   },
+   {
+    "o": "暖房",
+    "t": "Varmemodus"
+   },
+   {
+    "o": "除湿",
+    "t": "Avfukting"
+   },
+   {
+    "o": "送風",
+    "t": "Kun vifte"
+   },
+   {
+    "o": "温度",
+    "t": "Juster temperatur"
+   },
+   {
+    "o": "風向",
+    "t": "Juster luftretning"
+   },
+   {
+    "o": "風量",
+    "t": "Juster viftehastighet"
+   },
+   {
+    "o": "スイング",
+    "t": "Bevegelig luftstrøm"
+   },
+   {
+    "o": "タイマー",
+    "t": "Tidsinnstilling"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Starttidspunkt"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Stopptidspunkt"
+   },
+   {
+    "o": "取消",
+    "t": "Avbryt valg"
+   },
+   {
+    "o": "メニュー",
+    "t": "Åpne meny"
+   },
+   {
+    "o": "快適",
+    "t": "Komfortmodus"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Rengjøring av innsiden ved å holde inne i to sekunder"
+   }
+  ],
+  "notes": [
+   "Skjermen viser gjeldende innstillinger som temperatur og klokkeslett.",
+   "Hold inne knappen for intern rengjøring i to sekunder for å aktivere funksjonen."
+  ]
+ },
+ "yen": 0.196,
+ "depense": 48.13,
+ "jetons2": [
+  180,
+  518
+ ]
+}

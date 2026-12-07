@@ -1,0 +1,111 @@
+{
+ "ms": 4753,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Izgara Tavuk Teriyaki Bento",
+  "allergenes": [
+   "Buğday",
+   "Yumurta",
+   "Soya",
+   "Tavuk"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Mikrodalga 500W",
+      "v": "2 dakika 30 saniye"
+     },
+     {
+      "l": "Mikrodalga 600W",
+      "v": "2 dakika 00 saniye"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Uyarı",
+      "v": "Isıtıldıktan sonra sıcak olacağı için yanıklara karşı dikkatli olun"
+     },
+     {
+      "l": "Saklama",
+      "v": "Doğrudan güneş ışığından, yüksek sıcaklıktan ve nemden kaçının"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "İçindekiler",
+      "v": "Pirinç (yerli), tavuk eti, soya sosu, şeker, mirin, fermente çeşni, nişasta, bitkisel yağ, yeşil soğan, zencefil, sarımsak, tuz, baharat, maya özü, kıvam artırıcı (işlenmiş nişasta, ksantan), çeşni (amino asit vb.), karamel renklendirici, pH düzenleyici"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Miktar",
+      "v": "1 porsiyon"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Enerji",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Protein",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Yağ",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Karbonhidrat",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Şeker",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Lif",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Tuz eşdeğeri",
+      "v": "2.8 g"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Son Tüketim Tarihi",
+      "v": "2024. 5. 12 23:00"
+     },
+     {
+      "l": "Üretici",
+      "v": "Smile Foods Co., Ltd. Tokyo, Chiyoda-ku, Nibancho 8-8"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.343,
+ "depense": 75.6,
+ "jetons2": [
+  443,
+  783
+ ]
+}

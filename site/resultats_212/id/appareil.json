@@ -1,0 +1,83 @@
+{
+ "ms": 3019,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Pengendali jarak jauh pendingin ruangan",
+  "commandes": [
+   {
+    "o": "運転/停止",
+    "t": "Menyalakan atau mematikan mesin"
+   },
+   {
+    "o": "冷房",
+    "t": "Mode pendingin ruangan"
+   },
+   {
+    "o": "暖房",
+    "t": "Mode pemanas ruangan"
+   },
+   {
+    "o": "除湿",
+    "t": "Mode pengurang kelembapan"
+   },
+   {
+    "o": "送風",
+    "t": "Mode kipas angin saja"
+   },
+   {
+    "o": "温度",
+    "t": "Mengatur suhu"
+   },
+   {
+    "o": "風向",
+    "t": "Mengatur arah hembusan angin"
+   },
+   {
+    "o": "風量",
+    "t": "Mengatur kekuatan hembusan angin"
+   },
+   {
+    "o": "スイング",
+    "t": "Menggerakkan kisi angin secara otomatis"
+   },
+   {
+    "o": "タイマー",
+    "t": "Pengaturan waktu"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Mengatur waktu mesin menyala"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Mengatur waktu mesin mati"
+   },
+   {
+    "o": "取消",
+    "t": "Membatalkan pengaturan"
+   },
+   {
+    "o": "メニュー",
+    "t": "Membuka menu pilihan"
+   },
+   {
+    "o": "快適",
+    "t": "Mode kenyamanan otomatis"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Membersihkan bagian dalam mesin dengan menekan selama dua detik"
+   }
+  ],
+  "notes": [
+   "Pastikan baterai terpasang dengan benar",
+   "Arahkan remote langsung ke unit pendingin saat menekan tombol"
+  ]
+ },
+ "yen": 0.195,
+ "depense": 29.19,
+ "jetons2": [
+  174,
+  513
+ ]
+}

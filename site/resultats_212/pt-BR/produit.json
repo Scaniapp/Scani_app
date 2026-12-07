@@ -1,0 +1,111 @@
+{
+ "ms": 5101,
+ "type": "PRODUCT",
+ "obj": {
+  "produit": "Marmita de frango grelhado no fogo com molho teriyaki",
+  "allergenes": [
+   "Trigo",
+   "Ovo",
+   "Soja",
+   "Frango"
+  ],
+  "rubriques": [
+   {
+    "genre": "utilisation",
+    "lignes": [
+     {
+      "l": "Aquecimento no micro-ondas 500W",
+      "v": "2 minutos e 30 segundos"
+     },
+     {
+      "l": "Aquecimento no micro-ondas 600W",
+      "v": "2 minutos"
+     }
+    ]
+   },
+   {
+    "genre": "precautions",
+    "lignes": [
+     {
+      "l": "Aviso",
+      "v": "Cuidado com queimaduras após o aquecimento"
+     },
+     {
+      "l": "Armazenamento",
+      "v": "Evite luz solar direta, alta temperatura e umidade"
+     }
+    ]
+   },
+   {
+    "genre": "composition",
+    "lignes": [
+     {
+      "l": "Ingredientes",
+      "v": "Arroz japonês, frango, molho de soja, açúcar, mirin, tempero fermentado, amido, óleo vegetal, cebolinha, gengibre, alho, sal, especiarias, extrato de levedura, espessantes, temperos, corante caramelo, regulador de pH"
+     }
+    ]
+   },
+   {
+    "genre": "valeurs",
+    "lignes": [
+     {
+      "l": "Valor energético",
+      "v": "680 kcal"
+     },
+     {
+      "l": "Proteínas",
+      "v": "28.4 g"
+     },
+     {
+      "l": "Gorduras",
+      "v": "22.1 g"
+     },
+     {
+      "l": "Carboidratos",
+      "v": "88.7 g"
+     },
+     {
+      "l": "Açúcares",
+      "v": "84.1 g"
+     },
+     {
+      "l": "Fibra alimentar",
+      "v": "4.6 g"
+     },
+     {
+      "l": "Equivalente de sal",
+      "v": "2.8 g"
+     }
+    ]
+   },
+   {
+    "genre": "contenu",
+    "lignes": [
+     {
+      "l": "Quantidade",
+      "v": "1 porção"
+     },
+     {
+      "l": "Data de validade",
+      "v": "12 de maio de 2024, 23:00"
+     }
+    ]
+   },
+   {
+    "genre": "autre",
+    "lignes": [
+     {
+      "l": "Fabricante",
+      "v": "Smile Foods Co., Ltd., Chiyoda-ku, Tóquio"
+     }
+    ]
+   }
+  ]
+ },
+ "yen": 0.333,
+ "depense": 58.38,
+ "jetons2": [
+  448,
+  740
+ ]
+}

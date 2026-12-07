@@ -1,0 +1,44 @@
+{
+ "ms": 3157,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Reguli parcare interzisă",
+  "sections": [
+   {
+    "t": "Restricții parcare",
+    "l": [
+     "Parcarea este interzisă în această zonă.",
+     "Vehiculele parcate ilegal pot fi ridicate de platformă."
+    ]
+   },
+   {
+    "t": "Program restricții",
+    "l": [
+     "Interval orar: 8:00 - 20:00",
+     "Excepții: Duminica și sărbătorile legale"
+    ]
+   },
+   {
+    "t": "Excepții permise",
+    "l": [
+     "Încărcare și descărcare mărfuri: maxim 30 minute",
+     "Vehicule pentru persoane cu dizabilități: necesită afișarea permisului",
+     "Taxiuri pentru pasageri: maxim 3 minute"
+    ]
+   },
+   {
+    "t": "Contact autoritate",
+    "l": [
+     "Biroul de lucrări publice Nishi-ku",
+     "Telefon: 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.164,
+ "depense": 61.43,
+ "jetons2": [
+  254,
+  291
+ ]
+}

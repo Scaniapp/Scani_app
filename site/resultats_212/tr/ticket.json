@@ -1,0 +1,114 @@
+{
+ "ms": 4414,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "yeşil çay",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "yeşil çay",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "yeşil çay",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "somonlu pirinç topu",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "somonlu pirinç topu",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "ton balıklı mayonezli pirinç topu",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "tavuk kızartması",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "yumurtalı sandviç",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "tavuklu salata",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "soya soslu hazır çorba",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "tuzlu patates cipsi",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "yoğurt",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "yoğurt",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "muz",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "6'lı yumurta",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "süt",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "şekersiz soğuk kahve",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "naneli sakız",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "büyük poşet",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "4000 yen verildi, 347 yen para üstü alındı",
+   "T puan kartı kullanıldı"
+  ]
+ },
+ "yen": 0.35,
+ "depense": 75.09,
+ "jetons2": [
+  351,
+  842
+ ]
+}

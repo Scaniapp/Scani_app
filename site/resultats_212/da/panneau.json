@@ -1,0 +1,44 @@
+{
+ "ms": 3148,
+ "type": "SIGN",
+ "obj": {
+  "titre": "Parkering forbudt skilt",
+  "sections": [
+   {
+    "t": "Regler for parkering",
+    "l": [
+     "Parkering er forbudt i området.",
+     "Ulovlig parkering medfører bøde eller fjernelse med kranvogn."
+    ]
+   },
+   {
+    "t": "Tidsrum for forbud",
+    "l": [
+     "8:00 til 20:00",
+     "Gælder alle dage undtagen søndage og helligdage."
+    ]
+   },
+   {
+    "t": "Tilladte køretøjer",
+    "l": [
+     "Varebiler til af- og pålæsning i højst 30 minutter.",
+     "Køretøjer med handicaptilladelse og synligt skilt.",
+     "Taxaer til af- og påstigning i højst 3 minutter."
+    ]
+   },
+   {
+    "t": "Kontaktinformation",
+    "l": [
+     "Osaka Byggeafdeling, Nishi Distrikt",
+     "Telefon 06-6531-7200"
+    ]
+   }
+  ]
+ },
+ "yen": 0.166,
+ "depense": 9.79,
+ "jetons2": [
+  254,
+  299
+ ]
+}

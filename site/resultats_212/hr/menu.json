@@ -1,0 +1,310 @@
+{
+ "ms": 7039,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Preporuke",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Dnevna plata svježe ribe",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Carpaccio od sezonske ribe",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Govedina Wagyu na naglo",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Japanski omlet",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Sezonska tempura",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Pržena jela",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Pržena piletina",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Pržena hobotnica",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Pržena hrskavica",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Pomfrit",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "Pržene kamenice",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "Prženi šnjur",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Piletina u tempuri",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Prženi tofu u umaku",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Riža i rezanci",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Zdjela s plodovima mora",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Zdjela s tunom",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Zdjela s piletinom i jajima",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Pržena rižina kuglica (2 kom)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Riža u čaju (šljiva, losos, ikra)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Hladni rezanci od heljde",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Udon rezanci u juhi",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Prženi rezanci",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Predjela",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Edamame grah",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Hladna rajčica",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Tučeni krastavci",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Zarazni kupus",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Hrskava morska hrskavica sa šljivom",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Ukiseljene lignje",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Hladni tofu",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Plata ukiseljenog povrća",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Jela s roštilja",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Pileći batak sa soli",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Pileće okruglice (umak ili sol)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Goveđi odrezak na žaru",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Skuša sa soli",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Sušena riba hoke",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Sušene lignje",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Žarena peraja raže",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Shiitake gljive s maslacem",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Desert",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Sladoled od vanilije",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Sladoled od matche",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Sladoled od crnog sezama",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Warabi mochi kolač",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Warabi mochi s matchom",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Domaći puding",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Pića",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Točeno pivo",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Pivo u boci",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Sake",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Shochu (krumpir ili ječam)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Highball",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Limun sour",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Shochu s čajem oolong",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Shochu sa zelenim čajem",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Bezalkoholna pića",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "yen": 0.654,
+ "depense": 24.71,
+ "jetons2": [
+  520,
+  1916
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "ms": 7029,
+ "type": "MENU",
+ "obj": {
+  "categories": [
+   {
+    "c": "Öneriler",
+    "items": [
+     {
+      "o": "本日の刺身盛り合わせ",
+      "t": "Günün çiğ balık tabağı",
+      "p": "1680"
+     },
+     {
+      "o": "旬の魚のカルパッチョ",
+      "t": "Mevsim balığı karpaçyo",
+      "p": "980"
+     },
+     {
+      "o": "和牛のたたき",
+      "t": "Japon bifteği (hafif pişmiş)",
+      "p": "1280"
+     },
+     {
+      "o": "だし巻き玉子",
+      "t": "Japon usulü omlet",
+      "p": "680"
+     },
+     {
+      "o": "季節の天ぷら盛り合わせ",
+      "t": "Mevsim sebzeli kızartma tabağı",
+      "p": "1280"
+     }
+    ]
+   },
+   {
+    "c": "Kızartmalar",
+    "items": [
+     {
+      "o": "若鶏の唐揚げ",
+      "t": "Tavuk kızartması",
+      "p": "680"
+     },
+     {
+      "o": "タコの唐揚げ",
+      "t": "Ahtapot kızartması",
+      "p": "680"
+     },
+     {
+      "o": "なんこつの唐揚げ",
+      "t": "Tavuk kıkırdağı kızartması",
+      "p": "580"
+     },
+     {
+      "o": "ポテトフライ",
+      "t": "Patates kızartması",
+      "p": "480"
+     },
+     {
+      "o": "カキフライ",
+      "t": "İstiridye kızartması",
+      "p": "780"
+     },
+     {
+      "o": "アジフライ",
+      "t": "İstavrit kızartması",
+      "p": "680"
+     },
+     {
+      "o": "鶏天",
+      "t": "Tavuk tempura",
+      "p": "680"
+     },
+     {
+      "o": "揚げ出し豆腐",
+      "t": "Kızarmış tofu",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Pilav ve Erişte",
+    "items": [
+     {
+      "o": "海鮮丼",
+      "t": "Deniz ürünleri kasesi",
+      "p": "1280"
+     },
+     {
+      "o": "まぐろ丼",
+      "t": "Ton balığı kasesi",
+      "p": "1180"
+     },
+     {
+      "o": "親子丼",
+      "t": "Tavuklu yumurtalı pilav",
+      "p": "880"
+     },
+     {
+      "o": "焼きおにぎり(2個)",
+      "t": "Izgara pirinç topu (2 adet)",
+      "p": "480"
+     },
+     {
+      "o": "お茶漬け(梅・鮭・明太子)",
+      "t": "Çaylı pilav (erik, somon veya balık yumurtalı)",
+      "p": "580"
+     },
+     {
+      "o": "ざるそば",
+      "t": "Soğuk karabuğday eriştesi",
+      "p": "780"
+     },
+     {
+      "o": "かけうどん",
+      "t": "Sıcak kalın erişte",
+      "p": "680"
+     },
+     {
+      "o": "焼きそば",
+      "t": "Tavada kızarmış erişte",
+      "p": "780"
+     }
+    ]
+   },
+   {
+    "c": "Başlangıçlar",
+    "items": [
+     {
+      "o": "枝豆",
+      "t": "Soya fasulyesi",
+      "p": "380"
+     },
+     {
+      "o": "冷やしトマト",
+      "t": "Soğuk domates",
+      "p": "480"
+     },
+     {
+      "o": "たたききゅうり",
+      "t": "Ezilmiş salatalık",
+      "p": "480"
+     },
+     {
+      "o": "やみつきキャベツ",
+      "t": "Lahana salatası",
+      "p": "480"
+     },
+     {
+      "o": "梅水晶",
+      "t": "Erikli köpekbalığı kıkırdağı",
+      "p": "580"
+     },
+     {
+      "o": "ホタルイカの沖漬け",
+      "t": "Marine edilmiş ateşböceği mürekkep balığı",
+      "p": "580"
+     },
+     {
+      "o": "冷奴",
+      "t": "Soğuk tofu",
+      "p": "380"
+     },
+     {
+      "o": "漬物盛り合わせ",
+      "t": "Turşu tabağı",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "Izgaralar",
+    "items": [
+     {
+      "o": "鶏もも肉の塩焼き",
+      "t": "Tuzlu tavuk but ızgara",
+      "p": "680"
+     },
+     {
+      "o": "鶏つくね(タレ・塩)",
+      "t": "Tavuk köftesi (soslu veya tuzlu)",
+      "p": "680"
+     },
+     {
+      "o": "牛ハラミの炭火焼き",
+      "t": "Kömürde dana etli ızgara",
+      "p": "1280"
+     },
+     {
+      "o": "サバの塩焼き",
+      "t": "Tuzlu uskumru ızgara",
+      "p": "780"
+     },
+     {
+      "o": "ホッケの開き",
+      "t": "Izgara hokke balığı",
+      "p": "980"
+     },
+     {
+      "o": "イカの一夜干し",
+      "t": "Kurutulmuş kalamar ızgara",
+      "p": "780"
+     },
+     {
+      "o": "エイヒレの炙り焼き",
+      "t": "Izgara vatoz yüzgeci",
+      "p": "680"
+     },
+     {
+      "o": "しいたけのバター焼き",
+      "t": "Tereyağlı mantar ızgara",
+      "p": "580"
+     }
+    ]
+   },
+   {
+    "c": "Tatlılar",
+    "items": [
+     {
+      "o": "バニラアイス",
+      "t": "Vanilyalı dondurma",
+      "p": "380"
+     },
+     {
+      "o": "抹茶アイス",
+      "t": "Yeşil çaylı dondurma",
+      "p": "380"
+     },
+     {
+      "o": "黒ごまアイス",
+      "t": "Siyah susamlı dondurma",
+      "p": "380"
+     },
+     {
+      "o": "わらび餅",
+      "t": "Jöleli tatlı",
+      "p": "480"
+     },
+     {
+      "o": "抹茶わらび餅",
+      "t": "Yeşil çaylı jöleli tatlı",
+      "p": "580"
+     },
+     {
+      "o": "自家製プリン",
+      "t": "Ev yapımı puding",
+      "p": "480"
+     }
+    ]
+   },
+   {
+    "c": "İçecekler",
+    "items": [
+     {
+      "o": "生ビール",
+      "t": "Fıçı bira",
+      "p": "580"
+     },
+     {
+      "o": "瓶ビール",
+      "t": "Şişe bira",
+      "p": "680"
+     },
+     {
+      "o": "日本酒",
+      "t": "Japon pirinç şarabı (sake)",
+      "p": "680"
+     },
+     {
+      "o": "焼酎(芋・麦)",
+      "t": "Japon içkisi (patates veya arpa)",
+      "p": "580"
+     },
+     {
+      "o": "ハイボール",
+      "t": "Viski soda",
+      "p": "480"
+     },
+     {
+      "o": "レモンサワー",
+      "t": "Limonlu kokteyl",
+      "p": "480"
+     },
+     {
+      "o": "ウーロンハイ",
+      "t": "Oolong çaylı kokteyl",
+      "p": "480"
+     },
+     {
+      "o": "緑茶ハイ",
+      "t": "Yeşil çaylı kokteyl",
+      "p": "480"
+     },
+     {
+      "o": "ソフトドリンク",
+      "t": "Alkolsüz içecekler",
+      "p": "380"
+     }
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "yen": 0.67,
+ "depense": 74.74,
+ "jetons2": [
+  520,
+  1979
+ ]
+}

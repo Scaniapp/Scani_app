@@ -1,0 +1,114 @@
+{
+ "ms": 4257,
+ "type": "RECEIPT",
+ "obj": {
+  "achats": [
+   {
+    "o": "緑茶 500ml",
+    "t": "teh hijau 500ml",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "teh hijau 500ml",
+    "p": "150"
+   },
+   {
+    "o": "緑茶 500ml",
+    "t": "teh hijau 500ml",
+    "p": "150"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "nasi kepal salmon",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり 鮭",
+    "t": "nasi kepal salmon",
+    "p": "130"
+   },
+   {
+    "o": "おにぎり ツナマヨ",
+    "t": "nasi kepal tuna mayonis",
+    "p": "130"
+   },
+   {
+    "o": "唐揚げ レギュラー",
+    "t": "ayam goreng",
+    "p": "248"
+   },
+   {
+    "o": "サンドイッチ たまご",
+    "t": "sandwich telur",
+    "p": "298"
+   },
+   {
+    "o": "サラダ チキン",
+    "t": "salad ayam",
+    "p": "258"
+   },
+   {
+    "o": "カップ麺 しょうゆ",
+    "t": "mi cawan perisa kicap",
+    "p": "236"
+   },
+   {
+    "o": "ポテトチップス うすしお",
+    "t": "kerepek kentang masin",
+    "p": "160"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "yogurt",
+    "p": "138"
+   },
+   {
+    "o": "ヨーグルト ブルガリア",
+    "t": "yogurt",
+    "p": "138"
+   },
+   {
+    "o": "バナナ",
+    "t": "pisang",
+    "p": "128"
+   },
+   {
+    "o": "たまご 6個入",
+    "t": "telur 6 biji",
+    "p": "238"
+   },
+   {
+    "o": "牛乳 1L",
+    "t": "susu 1 liter",
+    "p": "278"
+   },
+   {
+    "o": "アイスコーヒー 無糖",
+    "t": "kopi ais tanpa gula",
+    "p": "198"
+   },
+   {
+    "o": "ガム フレッシュミント",
+    "t": "gula-gula getah pudina",
+    "p": "118"
+   },
+   {
+    "o": "レジ袋 (大)",
+    "t": "beg plastik besar",
+    "p": "5"
+   }
+  ],
+  "total": "3653",
+  "notes": [
+   "Bayar tunai 4000 yen, baki 347 yen",
+   "Ada kupon dalam aplikasi"
+  ]
+ },
+ "yen": 0.347,
+ "depense": 43.92,
+ "jetons2": [
+  351,
+  832
+ ]
+}

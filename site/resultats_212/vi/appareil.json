@@ -1,0 +1,91 @@
+{
+ "ms": 3658,
+ "type": "DEVICE",
+ "obj": {
+  "appareil": "Điều khiển từ xa máy điều hòa không khí",
+  "commandes": [
+   {
+    "o": "冷房",
+    "t": "Chế độ làm mát"
+   },
+   {
+    "o": "27°C",
+    "t": "Nhiệt độ cài đặt"
+   },
+   {
+    "o": "風量",
+    "t": "Điều chỉnh tốc độ gió"
+   },
+   {
+    "o": "風向",
+    "t": "Điều chỉnh hướng gió"
+   },
+   {
+    "o": "12:00",
+    "t": "Hiển thị thời gian"
+   },
+   {
+    "o": "運転/停止",
+    "t": "Bật hoặc tắt máy"
+   },
+   {
+    "o": "暖房",
+    "t": "Chế độ sưởi ấm"
+   },
+   {
+    "o": "除湿",
+    "t": "Chế độ hút ẩm"
+   },
+   {
+    "o": "送風",
+    "t": "Chế độ quạt gió"
+   },
+   {
+    "o": "温度",
+    "t": "Nút tăng giảm nhiệt độ"
+   },
+   {
+    "o": "スイング",
+    "t": "Đảo gió tự động"
+   },
+   {
+    "o": "タイマー",
+    "t": "Cài đặt hẹn giờ"
+   },
+   {
+    "o": "入タイマー",
+    "t": "Hẹn giờ bật máy"
+   },
+   {
+    "o": "切タイマー",
+    "t": "Hẹn giờ tắt máy"
+   },
+   {
+    "o": "取消",
+    "t": "Hủy cài đặt"
+   },
+   {
+    "o": "メニュー",
+    "t": "Mở menu tùy chọn"
+   },
+   {
+    "o": "快適",
+    "t": "Chế độ thoải mái"
+   },
+   {
+    "o": "内部クリーン (2秒押し)",
+    "t": "Làm sạch bên trong máy, nhấn giữ 2 giây"
+   }
+  ],
+  "notes": [
+   "Nhấn giữ nút làm sạch trong 2 giây để kích hoạt tính năng vệ sinh máy",
+   "Sử dụng các nút hẹn giờ để tiết kiệm điện năng"
+  ]
+ },
+ "yen": 0.211,
+ "depense": 80.94,
+ "jetons2": [
+  174,
+  581
+ ]
+}
